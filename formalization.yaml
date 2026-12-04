@@ -1,0 +1,80 @@
+version: "v0.4"
+project:
+  name: A logarithmic gain for unrestricted prime coverings
+  description: >-
+    Let Y(x) be the longest interval covered by choosing one residue class for
+    each prime up to x. We prove Y(x) = O(x²/(log x)^(2+1/8)). For positive
+    integers with at most k distinct prime factors, the maximal Jacobsthal
+    function satisfies h(k) = O(k²/(log k)^(1/8)). Both estimates hold
+    unconditionally as their natural-number arguments tend to infinity.
+  authors: [Rahil Banthia]
+  responsible_maintainers: [Rahil Banthia]
+  license: Apache-2.0
+classification:
+  arxiv: [math.NT]
+  msc2020: [11N35, 11N36]
+sources:
+  - title: A logarithmic gain for unrestricted prime coverings
+    authors: [Rahil Banthia]
+    type: paper
+    id: https://github.com/anotb/erdos-687-log-gain/blob/v0.2.0/note.pdf
+    relationship: formalizes
+  - title: A quadratic bound for Jacobsthal's function
+    authors: [OpenAI]
+    type: paper
+    id: https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf
+    relationship: adapts
+    note: The quantitative survivor argument in Theorem 1.2 supplies the initial count.
+  - title: Large prime gaps and probabilistic models
+    authors: [William Banks, Kevin Ford, Terence Tao]
+    type: paper
+    id: https://doi.org/10.1007/s00222-023-01199-0
+    relationship: adapts
+    note: Section 2.3 estimates the number removed by each subsequent prime class.
+related_formalizations:
+  - id: https://github.com/anotb/erdos-687-log-gain/tree/v0.2.0/lean434
+    relationship: adapts
+    note: >-
+      Original Lean 4.34.1 proofs of the two bounds (release v0.2.0). JacobsthalLogGain/
+      is the same code with module-system headers and two proof-step updates for Mathlib
+      065356127.
+  - id: https://github.com/openai/math/tree/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/NumberTheory/Jacobsthal
+    relationship: builds-on
+    note: >-
+      Provides the quantitative reference count and the associated sieving and asymptotic
+      estimates. The 841-module import closure used by the proof is included in deps/,
+      ported from these original sources to the Lean module system for Lean v4.35.0-rc2;
+      deps/README.md lists every change, none of which alters a statement.
+  - id: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/BrunTitchmarsh.lean
+    relationship: builds-on
+    note: Arend Mellendijk's adjustable Selberg bound supplies the estimate on a progression.
+  - id: https://github.com/google-deepmind/formal-conjectures/tree/8f228f29e9b56002251133eb417e1e2019265d63/FormalConjectures/ErdosProblems
+    relationship: adapts
+    note: Problems 687 and 970 supply the covering and signed-interval definitions.
+  - id: https://github.com/30k30/scholia/tree/b072c89c3edac06521868e32cc15b2bc91bd8533/erdos-687
+    relationship: other
+    note: H. J. van Veen gives the earlier bound with an iterated-logarithm saving.
+status:
+  scope: Both theorems allow arbitrary choices of the covering classes or modulus. The order of growth in Erdős problem 687 remains open.
+  sorry_count: 0
+  sorry_in_definitions: false
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      framework: OpenAI Codex
+      tool_setup: Codex assisted with the derivation, the manuscript, the Lean formalization and the module-system port.
+    - method: agent
+      models: [Anthropic Claude]
+      framework: Claude Code
+      tool_setup: Claude sharpened the numerical constants, formalized the exponent 1/8, regenerated the dependency port from the original sources and prepared this registry package.
+    - method: agent
+      models: [Google Gemini 4 Neon]
+      framework: Antigravity
+      tool_setup: Gemini refereed the manuscript and the Lean proofs.
+  notes: Rahil Banthia directed the investigation.
+fidelity:
+  divergences: The manuscript uses the Banks-Ford-Tao progression constant 2 and survivor coefficient 0.127; the Lean proof uses a Selberg sieve bound with constant 2.001 and survivor coefficient 0.1251. Both give exponent 1/8.
+review:
+  status: agent-reviewed
+  notes: The original Lean 4.34.1 proofs have published kernel-checking receipts and transitive axiom reports. Priority and independent human review have not been established.

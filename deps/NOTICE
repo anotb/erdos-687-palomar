@@ -1,0 +1,18 @@
+This directory contains the import closure of the Lean proofs that the solution uses
+from OpenAI's mathematical development and three upstream libraries, ported to the Lean
+module system for Lean v4.35.0-rc2 and Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55.
+
+OpenAI sources: https://github.com/openai/math at fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb
+(lean/OAI), Apache-2.0. Copyright OpenAI.
+PrimeNumberTheoremAnd: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd at
+c39a751132c88b6e8080b74c74023fd95b3d8be0 with OpenAI's lean4341 patch, Apache-2.0.
+AbsorptionCutoff: https://github.com/BennyAvelin/AbsorptionCutoff at
+41c45c6d72e979419e46224bb7b4be5cee31f2b5 with OpenAI's lean4341 patch, Apache-2.0.
+StrongPNT: https://github.com/math-inc/strongpnt at 2f5835c322314f55f1026ec2f139d704b7c45c69;
+only the seven files added by OpenAI's Apache-2.0 lean4341 patch are included. Those files
+credit Math Inc.'s Gauss agent and the PrimeNumberTheoremAnd project. The upstream
+StrongPNT repository has no licence file.
+
+Upstream licences and notices are in attribution/. The changes made here are listed in
+README.md; they alter Lean syntax, proof scripts and declaration visibility, not
+theorem statements.

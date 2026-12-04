@@ -1,0 +1,14 @@
+A logarithmic gain for unrestricted prime coverings
+Copyright 2026 Rahil Banthia
+
+The covering and signed-interval definitions are adapted from Google DeepMind's
+Formal Conjectures, copyright 2026 The Formal Conjectures Authors, Apache-2.0.
+Source: https://github.com/google-deepmind/formal-conjectures/tree/8f228f29e9b56002251133eb417e1e2019265d63/FormalConjectures
+
+The development adapts parts of OpenAI's Jacobsthal proof, released under
+Apache-2.0, and builds on PrimeNumberTheoremAnd and other proof libraries.
+The dependency sources, their revisions and original notices are documented in
+deps/provenance.json, deps/attribution/ and deps/NOTICE.
+
+Original proof release:
+https://github.com/anotb/erdos-687-log-gain/tree/v0.2.0/lean434
