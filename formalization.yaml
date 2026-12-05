@@ -17,7 +17,7 @@ sources:
   - title: A logarithmic gain for unrestricted prime coverings
     authors: [Rahil Banthia]
     type: paper
-    id: https://github.com/anotb/erdos-687-log-gain/blob/v0.2.0/note.pdf
+    id: https://github.com/anotb/erdos-687-log-gain/blob/v0.2.1/note.pdf
     relationship: formalizes
   - title: A quadratic bound for Jacobsthal's function
     authors: [OpenAI]
@@ -35,9 +35,9 @@ related_formalizations:
   - id: https://github.com/anotb/erdos-687-log-gain/tree/v0.2.0/lean434
     relationship: adapts
     note: >-
-      Original Lean 4.34.1 proofs of the two bounds (release v0.2.0). JacobsthalLogGain/
-      is the same code with module-system headers and two proof-step updates for Mathlib
-      065356127.
+      Original Lean 4.34.1 proofs of the two bounds (imported from release v0.2.0;
+      unchanged in v0.2.1). JacobsthalLogGain/ is the same code with module-system headers
+      and two proof-step updates for Mathlib 065356127.
   - id: https://github.com/openai/math/tree/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/NumberTheory/Jacobsthal
     relationship: builds-on
     note: >-
@@ -53,7 +53,9 @@ related_formalizations:
     note: Problems 687 and 970 supply the covering and signed-interval definitions.
   - id: https://github.com/30k30/scholia/tree/b072c89c3edac06521868e32cc15b2bc91bd8533/erdos-687
     relationship: other
-    note: H. J. van Veen gives the earlier bound with an iterated-logarithm saving.
+    note: >-
+      H. J. van Veen deduced Y(x) = O(x²/((log x)²(log log x)²)) from OpenAI's Jacobsthal
+      bound via the Chinese remainder theorem and formalized Y(x) = o(x²) in Lean.
 status:
   scope: Both theorems allow arbitrary choices of the covering classes or modulus. The order of growth in Erdős problem 687 remains open.
   sorry_count: 0
