@@ -18,6 +18,7 @@ The proof builds on OpenAI's quantitative survivor theorem, using the [progressi
 
 - [Research note and original Lean proofs](https://github.com/anotb/erdos-687-log-gain/releases/tag/v0.2.1): the companion manuscript and Lean 4.34.1 release.
 - [PALOMAR-2026-12-04-000091](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000091): the registered Palomar entry (pinned at commit `448df91`).
+- Formal Conjectures: [`erdos_687.variants.logarithmic_gain`](https://github.com/google-deepmind/formal-conjectures/blob/1395422585c3a28bde1474d7229bac59fa253b0c/FormalConjectures/ErdosProblems/687.lean#L204-L211) and [`erdos_970.variants.logarithmic_gain`](https://github.com/google-deepmind/formal-conjectures/blob/1395422585c3a28bde1474d7229bac59fa253b0c/FormalConjectures/ErdosProblems/970.lean#L77-L85), with the formal proof linked to the Palomar entry.
 - [Challenge.lean](Challenge.lean): both theorem statements and their Mathlib definitions.
 - [Solution.lean](Solution.lean): the formal proof entry point.
 - [Analytic dependencies](deps/README.md): the imported libraries and module-system port.
