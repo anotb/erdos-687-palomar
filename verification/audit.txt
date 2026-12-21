@@ -1,0 +1,52 @@
+def PrimeCovering.Y : ℕ → ℕ :=
+fun x => sSup {y | PrimeCovering.Covered x y}
+def PrimeCovering.h : ℕ → ℕ :=
+fun k => sInf {m | PrimeCovering.IsJacobsthalBound k m}
+def BanksFordTao.sifted : ℝ → (ℕ → ℕ) → Finset ℕ :=
+fun y a => {n ∈ Finset.Icc 0 ⌊y⌋₊ | ∀ (p : ℕ), Nat.Prime p → ↑p ≤ √(y / Real.log y) → ¬n ≡ a p [MOD p]}
+def BanksFordTao.W : ℝ → ℕ :=
+fun y => sInf (Set.range fun a => (BanksFordTao.sifted y a).card)
+PrimeCovering.covering_bound :
+  (fun x => ↑(PrimeCovering.Y x)) =O[Filter.atTop] fun x => ↑x ^ 2 / Real.log ↑x ^ (2 + 1 / 8)
+'PrimeCovering.covering_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeCovering.jacobsthal_bound :
+  (fun k => ↑(PrimeCovering.h k)) =O[Filter.atTop] fun k => ↑k ^ 2 / Real.log ↑k ^ (1 / 8)
+'PrimeCovering.jacobsthal_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeCovering.covering_rate :
+  ∃ c, 0 < c ∧ ∀ᶠ (x : ℕ) in Filter.atTop, ↑(PrimeCovering.Y x) ≤ ↑x ^ 2 * Real.exp (-c * Real.log (Real.log ↑x) ^ 2)
+'PrimeCovering.covering_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+PrimeCovering.jacobsthal_rate :
+  ∃ c, 0 < c ∧ ∀ᶠ (k : ℕ) in Filter.atTop, ↑(PrimeCovering.h k) ≤ ↑k ^ 2 * Real.exp (-c * Real.log (Real.log ↑k) ^ 2)
+'PrimeCovering.jacobsthal_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+BanksFordTao.W_attained (y : ℝ) : ∃ a, (BanksFordTao.sifted y a).card = BanksFordTao.W y
+'BanksFordTao.W_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+BanksFordTao.W_le (y : ℝ) (a : ℕ → ℕ) : BanksFordTao.W y ≤ (BanksFordTao.sifted y a).card
+'BanksFordTao.W_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+BanksFordTao.W_lower :
+  ∃ c, 0 < c ∧ ∀ᶠ (y : ℝ) in Filter.atTop, c * y * Real.log (Real.log y) ^ 2 / Real.log y ^ 2 ≤ ↑(BanksFordTao.W y)
+'BanksFordTao.W_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+BanksFordTao.tendsto_W :
+  Filter.Tendsto (fun y => ↑(BanksFordTao.W y) * Real.log y ^ 2 / (y * Real.log (Real.log y))) Filter.atTop Filter.atTop
+'BanksFordTao.tendsto_W' depends on axioms: [propext, Classical.choice, Quot.sound]
+BanksFordTao.survivor_count :
+  ∃ δ,
+    0 < δ ∧
+      ∀ᶠ (m : ℕ) in Filter.atTop,
+        ∀ (a : ℕ → ℕ),
+          δ * ↑m * Real.log (Real.log ↑m) ^ 2 / Real.log ↑m ^ 2 ≤
+            ↑{n ∈ Finset.range m |
+                  ∀ (p : ℕ), Nat.Prime p → ↑p < √↑m * Real.exp (δ * Real.log (Real.log ↑m) ^ 2) → n % p ≠ a p % p}.card
+'BanksFordTao.survivor_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+IntervalRate.arbitrary_primes :
+  ∃ c,
+    0 < c ∧
+      ∀ᶠ (k : ℕ) in Filter.atTop,
+        ∀ (m : ℕ),
+          ↑k ^ 2 * Real.exp (-c * Real.log (Real.log ↑k) ^ 2) ≤ ↑m →
+            ∀ (P : Finset ℕ),
+              (∀ p ∈ P, Nat.Prime p) →
+                P.card ≤ k →
+                  ∀ (r : ℕ → ℕ),
+                    c * ↑m * Real.log (Real.log ↑m) ^ 2 / Real.log ↑m ^ 2 ≤
+                      ↑{n ∈ Finset.range m | ∀ p ∈ P, n % p ≠ r p % p}.card
+'IntervalRate.arbitrary_primes' depends on axioms: [propext, Classical.choice, Quot.sound]

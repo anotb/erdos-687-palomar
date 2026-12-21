@@ -1,0 +1,48 @@
+{
+  "AnalyticNumberTheory.SieveMethods.BuchstabFunction": {
+    "before": [
+      "private def c : ℝ"
+    ],
+    "after": [
+      "def c : ℝ"
+    ]
+  },
+  "AnalyticNumberTheory.SieveMethods.DickmanFunction": {
+    "before": [
+      "private def c : ℝ"
+    ],
+    "after": [
+      "def c : ℝ"
+    ]
+  },
+  "AnalyticNumberTheory.SieveMethods.LinearSieveFunctions": {
+    "before": [
+      "private def seed (upper : Bool) : ℝ",
+      "private def stage : ℕ → Bool → ℝ → ℝ | 0,b,_ => seed b | n+1,b,u => seed b+∫ v in (2:ℝ)..max 2 u, stage n (!b) (v-1)/max 1 (v-1)",
+      "private def weighted (b : Bool) (u : ℝ)"
+    ],
+    "after": [
+      "def seed (upper : Bool) : ℝ",
+      "def stage : ℕ → Bool → ℝ → ℝ | 0,b,_ => seed b | n+1,b,u => seed b+∫ v in (2:ℝ)..max 2 u, stage n (!b) (v-1)/max 1 (v-1)",
+      "def weighted (b : Bool) (u : ℝ)"
+    ]
+  },
+  "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedHilbertMatrix": {
+    "before": [
+      "private noncomputable def poleSum (x w : ι→ℝ) (s : ι) : ℝ",
+      "private noncomputable def poleDiagonal (x w : ι→ℝ) : Matrix ι ι ℂ"
+    ],
+    "after": [
+      "noncomputable def poleSum (x w : ι→ℝ) (s : ι) : ℝ",
+      "noncomputable def poleDiagonal (x w : ι→ℝ) : Matrix ι ι ℂ"
+    ]
+  },
+  "H2ANT.DirichletLFunctions.FunctionalEquation": {
+    "before": [
+      "private def partialCharSum {q : ℕ} (χ : DirichletCharacter ℂ q) (n : ℕ) : ℂ"
+    ],
+    "after": [
+      "def partialCharSum {q : ℕ} (χ : DirichletCharacter ℂ q) (n : ℕ) : ℂ"
+    ]
+  }
+}

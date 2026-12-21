@@ -1,0 +1,1923 @@
+{
+  "release_sha256": "3903ca5e74b4bc6df386f9435287b9af3d199f6686fb582a72dc40329331436f",
+  "roots": [
+    "JacobsthalRoot",
+    "JacobsthalScarcity",
+    "JacobsthalPageProfile",
+    "JacobsthalConcrete",
+    "EffectiveCenter",
+    "EffectiveLayer"
+  ],
+  "files": {
+    "AnalyticNumberTheory.AnalyticTools.ExponentialIntegral": {
+      "path": "vendor/AnalyticNumberTheory/AnalyticTools/ExponentialIntegral.lean",
+      "sha256": "cfbebb42eea2641a7a7c7bafa635afebc2af33ad57fa9cdf4638ef2dc4d596e3",
+      "normalized_sha256": "cfbebb42eea2641a7a7c7bafa635afebc2af33ad57fa9cdf4638ef2dc4d596e3"
+    },
+    "AnalyticNumberTheory.AnalyticTools.ExponentialIntegralReal": {
+      "path": "vendor/AnalyticNumberTheory/AnalyticTools/ExponentialIntegralReal.lean",
+      "sha256": "9e23daeae86e3bb939d0129cc1c12b6e25d2d6ffeec3fc129bdcfdad4ddedfe2",
+      "normalized_sha256": "9e23daeae86e3bb939d0129cc1c12b6e25d2d6ffeec3fc129bdcfdad4ddedfe2"
+    },
+    "AnalyticNumberTheory.SieveMethods.BuchstabFunction": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/BuchstabFunction.lean",
+      "sha256": "6f8dc968d0358711f90bdd1a378411240d52466f8260a6f024f3604535cc94c1",
+      "normalized_sha256": "6f8dc968d0358711f90bdd1a378411240d52466f8260a6f024f3604535cc94c1"
+    },
+    "AnalyticNumberTheory.SieveMethods.BuchstabLaplace": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/BuchstabLaplace.lean",
+      "sha256": "6d0834f64d329ad8c76af50a10651011d399a5b33fa28b9d5e19dd4c6dd3c8b1",
+      "normalized_sha256": "6d0834f64d329ad8c76af50a10651011d399a5b33fa28b9d5e19dd4c6dd3c8b1"
+    },
+    "AnalyticNumberTheory.SieveMethods.BuchstabNormalization": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/BuchstabNormalization.lean",
+      "sha256": "9dfcf7a1a7a50edfe0b26b4e73eb705687ab04efc2e708646d867a289a474876",
+      "normalized_sha256": "9dfcf7a1a7a50edfe0b26b4e73eb705687ab04efc2e708646d867a289a474876"
+    },
+    "AnalyticNumberTheory.SieveMethods.DickmanFunction": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/DickmanFunction.lean",
+      "sha256": "20d60d76a05a74857d927faf62de1a90f7cf6e1f3e25585982681ea6141d037b",
+      "normalized_sha256": "20d60d76a05a74857d927faf62de1a90f7cf6e1f3e25585982681ea6141d037b"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveFunctions": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveFunctions.lean",
+      "sha256": "beb76497cac601cfb7df47758158147eaf4ea956e2028cd89ca27bfb9589565b",
+      "normalized_sha256": "beb76497cac601cfb7df47758158147eaf4ea956e2028cd89ca27bfb9589565b"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveMonotonicity": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveMonotonicity.lean",
+      "sha256": "0c3a4c754b84ddc796d640d6ae8a3bebdc2b08269f2529e71708325f5608c762",
+      "normalized_sha256": "0c3a4c754b84ddc796d640d6ae8a3bebdc2b08269f2529e71708325f5608c762"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveQuadrature": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveQuadrature.lean",
+      "sha256": "d74cf04f846fee76f060c4d07435ebe8e93c3961d4ed07035aac16da6c9aedae",
+      "normalized_sha256": "d74cf04f846fee76f060c4d07435ebe8e93c3961d4ed07035aac16da6c9aedae"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveTransition": {
+      "path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveTransition.lean",
+      "sha256": "f1ec2cdfd3cebcc36ae379819c6072a12da582cf569a5cd819aec3c22ff84e20",
+      "normalized_sha256": "f1ec2cdfd3cebcc36ae379819c6072a12da582cf569a5cd819aec3c22ff84e20"
+    },
+    "Conjectures.Erdos.EpsMrtMajorArc.P002": {
+      "path": "vendor/Conjectures/Erdos/EpsMrtMajorArc/P002.lean",
+      "sha256": "1cea2774c7335065d46bdc610f5d689583380df02aa628cf3e1b0366727237fd",
+      "normalized_sha256": "1cea2774c7335065d46bdc610f5d689583380df02aa628cf3e1b0366727237fd"
+    },
+    "Conjectures.Erdos.EpsMrtMajorArc.P008": {
+      "path": "vendor/Conjectures/Erdos/EpsMrtMajorArc/P008.lean",
+      "sha256": "f9deffbd7f731eec888460e76d23bde687d734aca9ff0626338af1ab6a32f196",
+      "normalized_sha256": "f9deffbd7f731eec888460e76d23bde687d734aca9ff0626338af1ab6a32f196"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.Abel": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/Abel.lean",
+      "sha256": "1eab70f0f52b3b1bac27ab3d9777958c322fec1541ab9df470278c8820ba92c2",
+      "normalized_sha256": "1eab70f0f52b3b1bac27ab3d9777958c322fec1541ab9df470278c8820ba92c2"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.ArithmeticProgressions": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/ArithmeticProgressions.lean",
+      "sha256": "42b0dbc554ad7e5140b8aaef848726a78fed6b79b3b2a23f5eb3be197e36a30c",
+      "normalized_sha256": "42b0dbc554ad7e5140b8aaef848726a78fed6b79b3b2a23f5eb3be197e36a30c"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.HarmonicRemainder": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HarmonicRemainder.lean",
+      "sha256": "35f5f626b8957163f2af55abf18c0b2549eee20295da826af1c201604cb96fe7",
+      "normalized_sha256": "35f5f626b8957163f2af55abf18c0b2549eee20295da826af1c201604cb96fe7"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.HilbertKernelEstimates": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertKernelEstimates.lean",
+      "sha256": "51b05788270354ce63d04c8e51e6a1102b827b7f1455aca0550db69a470180a2",
+      "normalized_sha256": "51b05788270354ce63d04c8e51e6a1102b827b7f1455aca0550db69a470180a2"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.HilbertMixedForm": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertMixedForm.lean",
+      "sha256": "90784a697c25e7e8a85f76eeda899bc2187cf882d296c0743a812028edc36817",
+      "normalized_sha256": "90784a697c25e7e8a85f76eeda899bc2187cf882d296c0743a812028edc36817"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.LargeSieve": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/LargeSieve.lean",
+      "sha256": "746408cfab6a106a217f06cbc341e33ed6e6c9015ac7b64df8b2c9b6f083040f",
+      "normalized_sha256": "746408cfab6a106a217f06cbc341e33ed6e6c9015ac7b64df8b2c9b6f083040f"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.PeriodizedKernel": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/PeriodizedKernel.lean",
+      "sha256": "3893213a2a6a11c0b97f882fe596fc11486e4e267a7dac0159b94ad7d5771b95",
+      "normalized_sha256": "3893213a2a6a11c0b97f882fe596fc11486e4e267a7dac0159b94ad7d5771b95"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergDenominatorConstant": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorConstant.lean",
+      "sha256": "12844bcd7a94417af959535217315ed4ec2cac5ea8d5f1310ee3b408a7e469b3",
+      "normalized_sha256": "12844bcd7a94417af959535217315ed4ec2cac5ea8d5f1310ee3b408a7e469b3"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergDenominatorFinite": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorFinite.lean",
+      "sha256": "5352ef40f9531c1dc6ac4e8209511952592a779f0df1293ddbcb0db332167327",
+      "normalized_sha256": "5352ef40f9531c1dc6ac4e8209511952592a779f0df1293ddbcb0db332167327"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergEffectiveLower": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergEffectiveLower.lean",
+      "sha256": "f4e567415b91320da56e7f1fd7a8340ae6a18ee716ee302fbbd2a8a123605245",
+      "normalized_sha256": "f4e567415b91320da56e7f1fd7a8340ae6a18ee716ee302fbbd2a8a123605245"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergSharpInterval": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSharpInterval.lean",
+      "sha256": "d46a2e8d587858090f59af99c79d59aa5a2421df04db4ad6b0ccae9e41f627bc",
+      "normalized_sha256": "d46a2e8d587858090f59af99c79d59aa5a2421df04db4ad6b0ccae9e41f627bc"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergSixHarmonics": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSixHarmonics.lean",
+      "sha256": "8a34746cd3725b2f1289ee83357cb91b9ed4c9fc87502057e3ebf9cb2dd6dd1f",
+      "normalized_sha256": "8a34746cd3725b2f1289ee83357cb91b9ed4c9fc87502057e3ebf9cb2dd6dd1f"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergSmallPrimeComparison": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSmallPrimeComparison.lean",
+      "sha256": "0089df01eaf24e9f94480d0086893961b36c25bb838dcf371097b7159d69be15",
+      "normalized_sha256": "0089df01eaf24e9f94480d0086893961b36c25bb838dcf371097b7159d69be15"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergWeightedDenominator": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergWeightedDenominator.lean",
+      "sha256": "d50f74a4d5ff8cffd4432d301e89ef158d8914356be576e80d1f166405f280d0",
+      "normalized_sha256": "d50f74a4d5ff8cffd4432d301e89ef158d8914356be576e80d1f166405f280d0"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SeparatedInversePowerSums": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedInversePowerSums.lean",
+      "sha256": "2a4ddba8466d59473acfee777e0f0348313766afb08440ddbda723a261c631ca",
+      "normalized_sha256": "2a4ddba8466d59473acfee777e0f0348313766afb08440ddbda723a261c631ca"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SeparatedLaplaceSums": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedLaplaceSums.lean",
+      "sha256": "1d19cf2e744d8e1e10684d2e00cad628e1c67c1a47321b0a3876b4218b439be5",
+      "normalized_sha256": "1d19cf2e744d8e1e10684d2e00cad628e1c67c1a47321b0a3876b4218b439be5"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SharpMixedHilbertKernel": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SharpMixedHilbertKernel.lean",
+      "sha256": "8c0f663ab3a64ea4bf06960e654ac91a4e25e7db5ad3f9741b1ef64200a7123a",
+      "normalized_sha256": "8c0f663ab3a64ea4bf06960e654ac91a4e25e7db5ad3f9741b1ef64200a7123a"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedFareySieve": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedFareySieve.lean",
+      "sha256": "1003b29d559f2ff7de294576b7244ec2c4cea7e45093d6a5b143c30e62017cb3",
+      "normalized_sha256": "1003b29d559f2ff7de294576b7244ec2c4cea7e45093d6a5b143c30e62017cb3"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedHilbertInequality": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertInequality.lean",
+      "sha256": "3352185e4ee1fe399580ec20c9eae34ef001b2167e3ddaa62cf7d0ef14670a8d",
+      "normalized_sha256": "3352185e4ee1fe399580ec20c9eae34ef001b2167e3ddaa62cf7d0ef14670a8d"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedHilbertMatrix": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertMatrix.lean",
+      "sha256": "3f2c4d4d5d32915feda4b4247716cc31047ab39134d575b4b81bfc18d7509a84",
+      "normalized_sha256": "3f2c4d4d5d32915feda4b4247716cc31047ab39134d575b4b81bfc18d7509a84"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedLargeSieve": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedLargeSieve.lean",
+      "sha256": "cb321b920be63690db091cc68c22b8feccad40e809cd2555d15e42ae5c13df51",
+      "normalized_sha256": "cb321b920be63690db091cc68c22b8feccad40e809cd2555d15e42ae5c13df51"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedPeriodicHilbert": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedPeriodicHilbert.lean",
+      "sha256": "b366a34a4cb970639776742a805946ed9f87565de74bac983a6a77a8d2d57340",
+      "normalized_sha256": "b366a34a4cb970639776742a805946ed9f87565de74bac983a6a77a8d2d57340"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedRoughSieve": {
+      "path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedRoughSieve.lean",
+      "sha256": "c5ec3479377c9b958cd3ff3f14774f266b23cb45377741e70d3b3261a245bd38",
+      "normalized_sha256": "c5ec3479377c9b958cd3ff3f14774f266b23cb45377741e70d3b3261a245bd38"
+    },
+    "EffectiveAbel": {
+      "path": "src/EffectiveAbel.lean",
+      "sha256": "65a9aeef77433832faa6c55f697064d465b06c50d053c5a8f91f51c2949aaeca",
+      "normalized_sha256": "65a9aeef77433832faa6c55f697064d465b06c50d053c5a8f91f51c2949aaeca"
+    },
+    "EffectiveCenter": {
+      "path": "src/EffectiveCenter.lean",
+      "sha256": "11d5e65b6bce43d88269d7ed605a59a9a701eda4184644d06be492745213eb24",
+      "normalized_sha256": "11d5e65b6bce43d88269d7ed605a59a9a701eda4184644d06be492745213eb24"
+    },
+    "EffectiveConvolution": {
+      "path": "src/EffectiveConvolution.lean",
+      "sha256": "51a1626fc10f193af8f6432f59c7a13a541c091aed174ff2e3011c73e6c8b08a",
+      "normalized_sha256": "51a1626fc10f193af8f6432f59c7a13a541c091aed174ff2e3011c73e6c8b08a"
+    },
+    "EffectiveGap": {
+      "path": "src/EffectiveGap.lean",
+      "sha256": "fe6f7208d82886e5cec0c9ca34db051be606fedf26c1cf372a7b0369a9bef0d5",
+      "normalized_sha256": "fe6f7208d82886e5cec0c9ca34db051be606fedf26c1cf372a7b0369a9bef0d5"
+    },
+    "EffectiveKernel": {
+      "path": "src/EffectiveKernel.lean",
+      "sha256": "859bcb8068433007f599e2ca68f81edf90b7e912f51df7fb9d2c37c729607cae",
+      "normalized_sha256": "859bcb8068433007f599e2ca68f81edf90b7e912f51df7fb9d2c37c729607cae"
+    },
+    "EffectiveKernelDefs": {
+      "path": "src/EffectiveKernelDefs.lean",
+      "sha256": "baf535f42fc32b44eacfaf9fc75a472717d4a6cc7e417cc6c666ae70355103a4",
+      "normalized_sha256": "baf535f42fc32b44eacfaf9fc75a472717d4a6cc7e417cc6c666ae70355103a4"
+    },
+    "EffectiveLayer": {
+      "path": "src/EffectiveLayer.lean",
+      "sha256": "7f233e1876c64a7d16a43f2b19097e801994aa35c5a068bd27735d9e0c309e2f",
+      "normalized_sha256": "7f233e1876c64a7d16a43f2b19097e801994aa35c5a068bd27735d9e0c309e2f"
+    },
+    "EffectiveRealGap": {
+      "path": "src/EffectiveRealGap.lean",
+      "sha256": "6dd80c1d65ca313eea1d85c2084a910e7587c47c46a11b765ce35b41be79da50",
+      "normalized_sha256": "6dd80c1d65ca313eea1d85c2084a910e7587c47c46a11b765ce35b41be79da50"
+    },
+    "EffectiveRoutes": {
+      "path": "src/EffectiveRoutes.lean",
+      "sha256": "dd32cbb62b45fb112438361b5994a1ceeb495812aff39885bb73dc6dcf83c911",
+      "normalized_sha256": "dd32cbb62b45fb112438361b5994a1ceeb495812aff39885bb73dc6dcf83c911"
+    },
+    "EffectiveSeries": {
+      "path": "src/EffectiveSeries.lean",
+      "sha256": "ed27f551fd2a0c247a8ba04fabb169fc40dd46aa0773bd9b0989b5b338c465b2",
+      "normalized_sha256": "ed27f551fd2a0c247a8ba04fabb169fc40dd46aa0773bd9b0989b5b338c465b2"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.BorelCaratheodory": {
+      "path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/BorelCaratheodory.lean",
+      "sha256": "0d4d5ba4deb52a7f1a82c73bc4de178810947adac027f5a931c58dcc2c4f691e",
+      "normalized_sha256": "0d4d5ba4deb52a7f1a82c73bc4de178810947adac027f5a931c58dcc2c4f691e"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.EntireZeroFactors": {
+      "path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/EntireZeroFactors.lean",
+      "sha256": "72937c8c13b7fd345af0d3a6b4be521b3d8c82a52bad5e79751dcdfdac89df99",
+      "normalized_sha256": "72937c8c13b7fd345af0d3a6b4be521b3d8c82a52bad5e79751dcdfdac89df99"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.Jensen": {
+      "path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/Jensen.lean",
+      "sha256": "6fef80a46dac243e75f2a926b09c75048e4197ca01f3ee32f720ead392fc7f31",
+      "normalized_sha256": "6fef80a46dac243e75f2a926b09c75048e4197ca01f3ee32f720ead392fc7f31"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.PhragmenLindelof": {
+      "path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+      "sha256": "e7578db5d5b238843ef19b1e956060c79d9b967751c31a2168a46e7ac1930e77",
+      "normalized_sha256": "e7578db5d5b238843ef19b1e956060c79d9b967751c31a2168a46e7ac1930e77"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.RectangleIntegrals": {
+      "path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/RectangleIntegrals.lean",
+      "sha256": "7d931eae6966f3560bea3860e560de9de17bc1fe2652952c1bcab1a82955e4ca",
+      "normalized_sha256": "7d931eae6966f3560bea3860e560de9de17bc1fe2652952c1bcab1a82955e4ca"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.WeightedArgumentPrinciple": {
+      "path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/WeightedArgumentPrinciple.lean",
+      "sha256": "40c4ae299c48154470b087f044daf4364e9957b363ff5adfe7d194c838f02feb",
+      "normalized_sha256": "40c4ae299c48154470b087f044daf4364e9957b363ff5adfe7d194c838f02feb"
+    },
+    "H2ANT.AnalyticTools.EntireFunctions.HadamardFactorization": {
+      "path": "vendor/H2ANT/AnalyticTools/EntireFunctions/HadamardFactorization.lean",
+      "sha256": "55d0456b8d7c803a87f90a54a3e87d2d720a0f7605cc831dc8431212c685f0a3",
+      "normalized_sha256": "55d0456b8d7c803a87f90a54a3e87d2d720a0f7605cc831dc8431212c685f0a3"
+    },
+    "H2ANT.AnalyticTools.EntireFunctions.Order": {
+      "path": "vendor/H2ANT/AnalyticTools/EntireFunctions/Order.lean",
+      "sha256": "fee885a91c9407c3397a9e8479b3491515b9441d5b413d1543df81d8db7b7ad0",
+      "normalized_sha256": "fee885a91c9407c3397a9e8479b3491515b9441d5b413d1543df81d8db7b7ad0"
+    },
+    "H2ANT.AnalyticTools.Gamma.Basic": {
+      "path": "vendor/H2ANT/AnalyticTools/Gamma/Basic.lean",
+      "sha256": "049155f581e6a54e3848a714040effbf86d44329de00c43853b422bb099d097e",
+      "normalized_sha256": "049155f581e6a54e3848a714040effbf86d44329de00c43853b422bb099d097e"
+    },
+    "H2ANT.AnalyticTools.Gamma.InfiniteProducts": {
+      "path": "vendor/H2ANT/AnalyticTools/Gamma/InfiniteProducts.lean",
+      "sha256": "b11c8d47deb850a1bdc4e6ad22f4efb10ff2a11c7e7388da90380d7510f406e3",
+      "normalized_sha256": "b11c8d47deb850a1bdc4e6ad22f4efb10ff2a11c7e7388da90380d7510f406e3"
+    },
+    "H2ANT.AnalyticTools.Gamma.Stirling": {
+      "path": "vendor/H2ANT/AnalyticTools/Gamma/Stirling.lean",
+      "sha256": "4621e13c03e67ce6021092729309e287c1ed87438dc4cee639c20341d5fcc4dc",
+      "normalized_sha256": "4621e13c03e67ce6021092729309e287c1ed87438dc4cee639c20341d5fcc4dc"
+    },
+    "H2ANT.AnalyticTools.Summation.Abel": {
+      "path": "vendor/H2ANT/AnalyticTools/Summation/Abel.lean",
+      "sha256": "fa297eb2e291b927bad9ceedcffe60f177f185728937abea53add922d89699ad",
+      "normalized_sha256": "fa297eb2e291b927bad9ceedcffe60f177f185728937abea53add922d89699ad"
+    },
+    "H2ANT.AnalyticTools.Summation.EulerMaclaurin": {
+      "path": "vendor/H2ANT/AnalyticTools/Summation/EulerMaclaurin.lean",
+      "sha256": "667a7873c96e127e58dacdb6fcb6dac8a2e202ef77b481433c003ec2562dbc6b",
+      "normalized_sha256": "667a7873c96e127e58dacdb6fcb6dac8a2e202ef77b481433c003ec2562dbc6b"
+    },
+    "H2ANT.AnalyticTools.Transforms": {
+      "path": "vendor/H2ANT/AnalyticTools/Transforms.lean",
+      "sha256": "146003e8c720b4e4b63cbd4b4d1ef9b626bdaa091dc7963b6b3a51ec1bbf6a91",
+      "normalized_sha256": "146003e8c720b4e4b63cbd4b4d1ef9b626bdaa091dc7963b6b3a51ec1bbf6a91"
+    },
+    "H2ANT.DirichletLFunctions.CharacterSums": {
+      "path": "vendor/H2ANT/DirichletLFunctions/CharacterSums.lean",
+      "sha256": "5f1639bcf90b6fa00f74cb3189df273bbe36bd4fe65b9b3817034305cf3f2cc8",
+      "normalized_sha256": "5f1639bcf90b6fa00f74cb3189df273bbe36bd4fe65b9b3817034305cf3f2cc8"
+    },
+    "H2ANT.DirichletLFunctions.Characters": {
+      "path": "vendor/H2ANT/DirichletLFunctions/Characters.lean",
+      "sha256": "da35cbab383524188723a00891f1d06ca6181adc46f1609a4bf67bc779b35c69",
+      "normalized_sha256": "da35cbab383524188723a00891f1d06ca6181adc46f1609a4bf67bc779b35c69"
+    },
+    "H2ANT.DirichletLFunctions.ConductorZeros": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ConductorZeros.lean",
+      "sha256": "fa0663afe250b61d558ee124ea8ee3290dca5a6f15f8ac2890d1f49d47f6aa72",
+      "normalized_sha256": "fa0663afe250b61d558ee124ea8ee3290dca5a6f15f8ac2890d1f49d47f6aa72"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaContours": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaContours.lean",
+      "sha256": "664b2866a59dc33b041c3f9523b42039f7a948bf5afff7e2aa015ecefefc129c",
+      "normalized_sha256": "664b2866a59dc33b041c3f9523b42039f7a948bf5afff7e2aa015ecefefc129c"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaDisks": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaDisks.lean",
+      "sha256": "5f4aba89a99ddba06a6fe1b9185fdcabc22ed6b86c4630ff3520c3f0b98cb6df",
+      "normalized_sha256": "5f4aba89a99ddba06a6fe1b9185fdcabc22ed6b86c4630ff3520c3f0b98cb6df"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaGamma": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaGamma.lean",
+      "sha256": "170a01b8867fd51ab56780e8dd26f34eac4eb95473b287c389faddea3b524d8a",
+      "normalized_sha256": "170a01b8867fd51ab56780e8dd26f34eac4eb95473b287c389faddea3b524d8a"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaHeights": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaHeights.lean",
+      "sha256": "844dfb2f842c3c592378caef45440962a7083336d9199e6a7ed6bd3624a9612e",
+      "normalized_sha256": "844dfb2f842c3c592378caef45440962a7083336d9199e6a7ed6bd3624a9612e"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaHorizontal": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaHorizontal.lean",
+      "sha256": "1b99fce61b803f9913ca1881601f06f7eb70380bcaf74239fcf3aa61810e9411",
+      "normalized_sha256": "1b99fce61b803f9913ca1881601f06f7eb70380bcaf74239fcf3aa61810e9411"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaWeights": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaWeights.lean",
+      "sha256": "c740b7a61348f7cc39230a1802b8343cbcaa94ca8ba8ff9df3d96d1c2674dd87",
+      "normalized_sha256": "c740b7a61348f7cc39230a1802b8343cbcaa94ca8ba8ff9df3d96d1c2674dd87"
+    },
+    "H2ANT.DirichletLFunctions.FunctionalEquation": {
+      "path": "vendor/H2ANT/DirichletLFunctions/FunctionalEquation.lean",
+      "sha256": "1d900db22f11d93bfe042cf0863e1715341a4f193b0d604ed9f5ddd7eba66c0e",
+      "normalized_sha256": "1d900db22f11d93bfe042cf0863e1715341a4f193b0d604ed9f5ddd7eba66c0e"
+    },
+    "H2ANT.DirichletLFunctions.GaussSums": {
+      "path": "vendor/H2ANT/DirichletLFunctions/GaussSums.lean",
+      "sha256": "4428d3243b37a22ee42ea92c21f66f08fde83a24b87d635841efdd41845cc47d",
+      "normalized_sha256": "4428d3243b37a22ee42ea92c21f66f08fde83a24b87d635841efdd41845cc47d"
+    },
+    "H2ANT.DirichletLFunctions.RectangularCount": {
+      "path": "vendor/H2ANT/DirichletLFunctions/RectangularCount.lean",
+      "sha256": "8aa6fa0154572db7b955c88f953bc095500221f5d0c04e711a73403ebdcaf538",
+      "normalized_sha256": "8aa6fa0154572db7b955c88f953bc095500221f5d0c04e711a73403ebdcaf538"
+    },
+    "H2ANT.DirichletLFunctions.ZeroExpansion": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ZeroExpansion.lean",
+      "sha256": "9809281ea08008c7da764787edfaadf1ec0c5bdc9378bf4770c4d2a7bf84c9cd",
+      "normalized_sha256": "9809281ea08008c7da764787edfaadf1ec0c5bdc9378bf4770c4d2a7bf84c9cd"
+    },
+    "H2ANT.DirichletLFunctions.ZeroFreeRegion": {
+      "path": "vendor/H2ANT/DirichletLFunctions/ZeroFreeRegion.lean",
+      "sha256": "969e48da5e4c47678838c5f70c7e84a75aa66448c3074ac032c45eeb299c09cd",
+      "normalized_sha256": "969e48da5e4c47678838c5f70c7e84a75aa66448c3074ac032c45eeb299c09cd"
+    },
+    "H2ANT.DirichletSeries.Convergence": {
+      "path": "vendor/H2ANT/DirichletSeries/Convergence.lean",
+      "sha256": "d273d0c58a29d06e0e2acc717195580b2449b4b3a3c2d0815e80471ff327fa03",
+      "normalized_sha256": "d273d0c58a29d06e0e2acc717195580b2449b4b3a3c2d0815e80471ff327fa03"
+    },
+    "H2ANT.DirichletSeries.EulerProduct": {
+      "path": "vendor/H2ANT/DirichletSeries/EulerProduct.lean",
+      "sha256": "daa2fa5fed2963df567af9e1c46c9c9c8ed443cd7069f453f7bf383f3205513c",
+      "normalized_sha256": "daa2fa5fed2963df567af9e1c46c9c9c8ed443cd7069f453f7bf383f3205513c"
+    },
+    "H2ANT.DirichletSeries.HalfIntegerPerron": {
+      "path": "vendor/H2ANT/DirichletSeries/HalfIntegerPerron.lean",
+      "sha256": "23ac1d5eaa6c30c902b4f9ad66bb58653c3b465ff39ffe3b3a9ca7d024fb084a",
+      "normalized_sha256": "23ac1d5eaa6c30c902b4f9ad66bb58653c3b465ff39ffe3b3a9ca7d024fb084a"
+    },
+    "H2ANT.DirichletSeries.Operations": {
+      "path": "vendor/H2ANT/DirichletSeries/Operations.lean",
+      "sha256": "9de2f2737061b6f6aba07ef50d009f2d8c315337943b13ca0e920fe61f356801",
+      "normalized_sha256": "9de2f2737061b6f6aba07ef50d009f2d8c315337943b13ca0e920fe61f356801"
+    },
+    "H2ANT.DirichletSeries.Perron": {
+      "path": "vendor/H2ANT/DirichletSeries/Perron.lean",
+      "sha256": "5c9364edfabbc0624f3d2e6fad27c3cb52b4811a050da3ad155ef69d27c4960e",
+      "normalized_sha256": "5c9364edfabbc0624f3d2e6fad27c3cb52b4811a050da3ad155ef69d27c4960e"
+    },
+    "H2ANT.DirichletSeries.PerronRectangle": {
+      "path": "vendor/H2ANT/DirichletSeries/PerronRectangle.lean",
+      "sha256": "32d94014e4434f8f6d5db9651e798d97ab898a21dc269df80c5e0c40196be9f5",
+      "normalized_sha256": "32d94014e4434f8f6d5db9651e798d97ab898a21dc269df80c5e0c40196be9f5"
+    },
+    "H2ANT.DirichletSeries.VerticalOrder": {
+      "path": "vendor/H2ANT/DirichletSeries/VerticalOrder.lean",
+      "sha256": "2e086fd327007b4ececd58a3e13e8f00d4c9c610efafb8ec9eeb016ba3714790",
+      "normalized_sha256": "2e086fd327007b4ececd58a3e13e8f00d4c9c610efafb8ec9eeb016ba3714790"
+    },
+    "H2ANT.PrimeDistribution.ArithmeticProgressions": {
+      "path": "vendor/H2ANT/PrimeDistribution/ArithmeticProgressions.lean",
+      "sha256": "fb53be2185174bca0148d80733940aea08220d1ea2e049121900d5aec37f3ceb",
+      "normalized_sha256": "fb53be2185174bca0148d80733940aea08220d1ea2e049121900d5aec37f3ceb"
+    },
+    "H2ANT.PrimeDistribution.BalancedCharacterExplicitFormula": {
+      "path": "vendor/H2ANT/PrimeDistribution/BalancedCharacterExplicitFormula.lean",
+      "sha256": "a40bbea7219a47fbb5911c1967368e66e7b5b549f845aefd98a8e2de1c8ccb01",
+      "normalized_sha256": "a40bbea7219a47fbb5911c1967368e66e7b5b549f845aefd98a8e2de1c8ccb01"
+    },
+    "H2ANT.PrimeDistribution.BombieriVinogradovSmallConductors": {
+      "path": "vendor/H2ANT/PrimeDistribution/BombieriVinogradovSmallConductors.lean",
+      "sha256": "d7474bf51c34385811f602f81ca9c1b7419601d3d74efe9171efa3ea57467f89",
+      "normalized_sha256": "d7474bf51c34385811f602f81ca9c1b7419601d3d74efe9171efa3ea57467f89"
+    },
+    "H2ANT.PrimeDistribution.CharacterSqrtLogRectangle": {
+      "path": "vendor/H2ANT/PrimeDistribution/CharacterSqrtLogRectangle.lean",
+      "sha256": "2a5628426e240c6dc88f47661b350acc389a65a72e2cd300379058353f0516e2",
+      "normalized_sha256": "2a5628426e240c6dc88f47661b350acc389a65a72e2cd300379058353f0516e2"
+    },
+    "H2ANT.PrimeDistribution.CharacterTruncatedExplicitFormula": {
+      "path": "vendor/H2ANT/PrimeDistribution/CharacterTruncatedExplicitFormula.lean",
+      "sha256": "1ebcc71718937cbadbb7c41247e2917cc65233e279e14d6c7a5298e828c5edb9",
+      "normalized_sha256": "1ebcc71718937cbadbb7c41247e2917cc65233e279e14d6c7a5298e828c5edb9"
+    },
+    "H2ANT.PrimeDistribution.Chebyshev": {
+      "path": "vendor/H2ANT/PrimeDistribution/Chebyshev.lean",
+      "sha256": "25646919de4123eabdbf6db44376fb491467c44b530f357973964b0420e46e45",
+      "normalized_sha256": "25646919de4123eabdbf6db44376fb491467c44b530f357973964b0420e46e45"
+    },
+    "H2ANT.PrimeDistribution.PageRegion": {
+      "path": "vendor/H2ANT/PrimeDistribution/PageRegion.lean",
+      "sha256": "6da63c4490404ef3ccaaf1342536a77ed09e6f031691ba87507211d1fee5fecf",
+      "normalized_sha256": "6da63c4490404ef3ccaaf1342536a77ed09e6f031691ba87507211d1fee5fecf"
+    },
+    "H2ANT.PrimeDistribution.PerronCutoffBounds": {
+      "path": "vendor/H2ANT/PrimeDistribution/PerronCutoffBounds.lean",
+      "sha256": "68fbbb654ed555a8bd021dd5cbe6c33a9a3d9c3ff044b6b49094d05f24acfe6e",
+      "normalized_sha256": "68fbbb654ed555a8bd021dd5cbe6c33a9a3d9c3ff044b6b49094d05f24acfe6e"
+    },
+    "H2ANT.PrimeDistribution.PerronHeightParameters": {
+      "path": "vendor/H2ANT/PrimeDistribution/PerronHeightParameters.lean",
+      "sha256": "acae399cf6afae2dfb12b19342032fa868497dfb46722edc186c5b6f54dba212",
+      "normalized_sha256": "acae399cf6afae2dfb12b19342032fa868497dfb46722edc186c5b6f54dba212"
+    },
+    "H2ANT.PrimeDistribution.PerronZeroWindows": {
+      "path": "vendor/H2ANT/PrimeDistribution/PerronZeroWindows.lean",
+      "sha256": "b98a00438131caf8f59d6c61f2587189d720991c57a524ed92d15c876ae6c587",
+      "normalized_sha256": "b98a00438131caf8f59d6c61f2587189d720991c57a524ed92d15c876ae6c587"
+    },
+    "H2ANT.PrimeDistribution.PrimeNumberTheorem": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimeNumberTheorem.lean",
+      "sha256": "8c245a25f46f28d6b073d8fe82b1493f4c99f8fdc29ffe8f51e010bb3d5ebd77",
+      "normalized_sha256": "8c245a25f46f28d6b073d8fe82b1493f4c99f8fdc29ffe8f51e010bb3d5ebd77"
+    },
+    "H2ANT.PrimeDistribution.PrimitiveConductorBlockSums": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimitiveConductorBlockSums.lean",
+      "sha256": "dff6a27debfc8bac049011de38686c9326f22f433c6a2ad6731787e33666a953",
+      "normalized_sha256": "dff6a27debfc8bac049011de38686c9326f22f433c6a2ad6731787e33666a953"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronContourBound": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronContourBound.lean",
+      "sha256": "6340cbf43c99ae43abec0d752f0e0b61eee83e19eeb6072fe686a040f1c60580",
+      "normalized_sha256": "6340cbf43c99ae43abec0d752f0e0b61eee83e19eeb6072fe686a040f1c60580"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronCorrection": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronCorrection.lean",
+      "sha256": "187b701c89216cbe3fd35c1a5cd6fe46df27fd25305e5175f5f72b4f420cf451",
+      "normalized_sha256": "187b701c89216cbe3fd35c1a5cd6fe46df27fd25305e5175f5f72b4f420cf451"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronExplicit": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronExplicit.lean",
+      "sha256": "096a48ef0bfc294aa5fe1cb6d802e538175dc33c44fe1b6a5c7cde13d4aa8989",
+      "normalized_sha256": "096a48ef0bfc294aa5fe1cb6d802e538175dc33c44fe1b6a5c7cde13d4aa8989"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronResidues": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronResidues.lean",
+      "sha256": "313bdf414275d8dd87cb1400460d5b9912685d5585a0ed2549d456bcd799af52",
+      "normalized_sha256": "313bdf414275d8dd87cb1400460d5b9912685d5585a0ed2549d456bcd799af52"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronSignedShifts": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronSignedShifts.lean",
+      "sha256": "2f16e40c4753a2ed5565a16d93b913a30116b8e8ea69549eb3f9b032b4802466",
+      "normalized_sha256": "2f16e40c4753a2ed5565a16d93b913a30116b8e8ea69549eb3f9b032b4802466"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePsiExplicitReduction": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrimitivePsiExplicitReduction.lean",
+      "sha256": "00ad38dc3e919f6fb6b48b2aca012323d98207998b638849ce3e3f1343809b55",
+      "normalized_sha256": "00ad38dc3e919f6fb6b48b2aca012323d98207998b638849ce3e3f1343809b55"
+    },
+    "H2ANT.PrimeDistribution.PrincipalCharacterMainTerm": {
+      "path": "vendor/H2ANT/PrimeDistribution/PrincipalCharacterMainTerm.lean",
+      "sha256": "a3ff8429ba75b918044e4cbc5b4ad0bf6ea1dc4fd7ebd7537c321725f020203f",
+      "normalized_sha256": "a3ff8429ba75b918044e4cbc5b4ad0bf6ea1dc4fd7ebd7537c321725f020203f"
+    },
+    "H2ANT.PrimeDistribution.RightmostCharacterZeros": {
+      "path": "vendor/H2ANT/PrimeDistribution/RightmostCharacterZeros.lean",
+      "sha256": "ac81740fb4d276890ba2e63f2327dc65dca22bb2f24ea6559434588bf4008b1c",
+      "normalized_sha256": "ac81740fb4d276890ba2e63f2327dc65dca22bb2f24ea6559434588bf4008b1c"
+    },
+    "H2ANT.PrimeDistribution.ShortIntervalsAndLinnik": {
+      "path": "vendor/H2ANT/PrimeDistribution/ShortIntervalsAndLinnik.lean",
+      "sha256": "e78a18b267530193a13750a21a3c17db039e152a0a1198cd2c27e6ee85c1ca21",
+      "normalized_sha256": "e78a18b267530193a13750a21a3c17db039e152a0a1198cd2c27e6ee85c1ca21"
+    },
+    "H2ANT.PrimeDistribution.SignedCharacterCutoff": {
+      "path": "vendor/H2ANT/PrimeDistribution/SignedCharacterCutoff.lean",
+      "sha256": "5734f945d9f2e0081733fadf3175a9477b0289ff704a6aebc294a43c0c29e03f",
+      "normalized_sha256": "5734f945d9f2e0081733fadf3175a9477b0289ff704a6aebc294a43c0c29e03f"
+    },
+    "H2ANT.PrimeDistribution.SignedCharacterExplicitFormula": {
+      "path": "vendor/H2ANT/PrimeDistribution/SignedCharacterExplicitFormula.lean",
+      "sha256": "995afdfd186fb768c25471231091cdcf045b6946e1f01a5810b7040ef33c38e3",
+      "normalized_sha256": "995afdfd186fb768c25471231091cdcf045b6946e1f01a5810b7040ef33c38e3"
+    },
+    "H2ANT.PrimeDistribution.SignedCharacterHeight": {
+      "path": "vendor/H2ANT/PrimeDistribution/SignedCharacterHeight.lean",
+      "sha256": "8646d171420d5fbc3b39ff6a21053ca19af685663ba8f20272dfe4a88c66b883",
+      "normalized_sha256": "8646d171420d5fbc3b39ff6a21053ca19af685663ba8f20272dfe4a88c66b883"
+    },
+    "H2ANT.PrimeDistribution.SignedPerronWeights": {
+      "path": "vendor/H2ANT/PrimeDistribution/SignedPerronWeights.lean",
+      "sha256": "e3dbbdf2d337d2bc2191a22ee2a3331124e7de140ad566faa3d1017e573f4a8c",
+      "normalized_sha256": "e3dbbdf2d337d2bc2191a22ee2a3331124e7de140ad566faa3d1017e573f4a8c"
+    },
+    "H2ANT.PrimeDistribution.SmallHeightExplicitFormula": {
+      "path": "vendor/H2ANT/PrimeDistribution/SmallHeightExplicitFormula.lean",
+      "sha256": "20248a7d2bae06a165ee0bdcc35722e82a7bde18918a46516203be75836cf34e",
+      "normalized_sha256": "20248a7d2bae06a165ee0bdcc35722e82a7bde18918a46516203be75836cf34e"
+    },
+    "H2ANT.PrimeDistribution.TwistedPerron": {
+      "path": "vendor/H2ANT/PrimeDistribution/TwistedPerron.lean",
+      "sha256": "2b5a8efde8bf779668b28f88d48a9240b99b0c35ba01ad20f5862892300216f2",
+      "normalized_sha256": "2b5a8efde8bf779668b28f88d48a9240b99b0c35ba01ad20f5862892300216f2"
+    },
+    "H2ANT.RiemannZeta.FunctionalEquation": {
+      "path": "vendor/H2ANT/RiemannZeta/FunctionalEquation.lean",
+      "sha256": "6e25c1bcd9adfc3b9f7aa9be5cf2da738926619459ed9a60dd2d4c8f8db1599f",
+      "normalized_sha256": "6e25c1bcd9adfc3b9f7aa9be5cf2da738926619459ed9a60dd2d4c8f8db1599f"
+    },
+    "H2ANT.RiemannZeta.HadamardProduct": {
+      "path": "vendor/H2ANT/RiemannZeta/HadamardProduct.lean",
+      "sha256": "2b36cc640a91af4d6bfc8fd6c67982d7d8505d463dccdedc7c947327f5fc45d2",
+      "normalized_sha256": "2b36cc640a91af4d6bfc8fd6c67982d7d8505d463dccdedc7c947327f5fc45d2"
+    },
+    "H2ANT.RiemannZeta.PoleAndBounds": {
+      "path": "vendor/H2ANT/RiemannZeta/PoleAndBounds.lean",
+      "sha256": "e5b300fbec037952bedaa1d7b6ea5f23c61125fa269058ede2a3d3ee029a672e",
+      "normalized_sha256": "e5b300fbec037952bedaa1d7b6ea5f23c61125fa269058ede2a3d3ee029a672e"
+    },
+    "H2ANT.RiemannZeta.ZeroCounting": {
+      "path": "vendor/H2ANT/RiemannZeta/ZeroCounting.lean",
+      "sha256": "24b81869694d3b18d55000ba8748eb49acd2ead17def0fd26d415dd8e33e0455",
+      "normalized_sha256": "24b81869694d3b18d55000ba8748eb49acd2ead17def0fd26d415dd8e33e0455"
+    },
+    "JacobsthalAbel": {
+      "path": "src/JacobsthalAbel.lean",
+      "sha256": "e1e6fdec73b4ea4874bd07f2d67179ba707ab3c7579996a169ae7cf20ccf5345",
+      "normalized_sha256": "e1e6fdec73b4ea4874bd07f2d67179ba707ab3c7579996a169ae7cf20ccf5345"
+    },
+    "JacobsthalAbsorb": {
+      "path": "src/JacobsthalAbsorb.lean",
+      "sha256": "9b863c763986f07a7ba53b5ca5d804708a2344f8c4733b617d512aa6526d77e1",
+      "normalized_sha256": "9b863c763986f07a7ba53b5ca5d804708a2344f8c4733b617d512aa6526d77e1"
+    },
+    "JacobsthalAccessScale": {
+      "path": "src/JacobsthalAccessScale.lean",
+      "sha256": "94d6bd4bc008c64870cb3f48e45b7175e9f06fbaa92194fbf5906197b8aa7622",
+      "normalized_sha256": "94d6bd4bc008c64870cb3f48e45b7175e9f06fbaa92194fbf5906197b8aa7622"
+    },
+    "JacobsthalActive": {
+      "path": "src/JacobsthalActive.lean",
+      "sha256": "7cfaec49613609448e38f57117de643295ed86f63721b7c01ea908b4239c976a",
+      "normalized_sha256": "7cfaec49613609448e38f57117de643295ed86f63721b7c01ea908b4239c976a"
+    },
+    "JacobsthalActiveDensity": {
+      "path": "src/JacobsthalActiveDensity.lean",
+      "sha256": "8f719319ebd81a8f3203fd85aff889a862d7fcc74c8f5b7cc01440a6021bef7b",
+      "normalized_sha256": "8f719319ebd81a8f3203fd85aff889a862d7fcc74c8f5b7cc01440a6021bef7b"
+    },
+    "JacobsthalAdaptiveFibers": {
+      "path": "src/JacobsthalAdaptiveFibers.lean",
+      "sha256": "d7f0cab908438d5f2db55eaa8a72e724cd962d258cd4fc3da428ec946cc4dd08",
+      "normalized_sha256": "d7f0cab908438d5f2db55eaa8a72e724cd962d258cd4fc3da428ec946cc4dd08"
+    },
+    "JacobsthalAffine": {
+      "path": "src/JacobsthalAffine.lean",
+      "sha256": "2dd3459dc05e91736e6e782cc7eef540542c7f2ad844c14d47834f708deee120",
+      "normalized_sha256": "2dd3459dc05e91736e6e782cc7eef540542c7f2ad844c14d47834f708deee120"
+    },
+    "JacobsthalAlloc": {
+      "path": "src/JacobsthalAlloc.lean",
+      "sha256": "fc5d8e64953f1b7f13f7c7602c3ca76cf98422e66ceb75cf5b971e6bf973f65d",
+      "normalized_sha256": "fc5d8e64953f1b7f13f7c7602c3ca76cf98422e66ceb75cf5b971e6bf973f65d"
+    },
+    "JacobsthalAllowance": {
+      "path": "src/JacobsthalAllowance.lean",
+      "sha256": "f3561eaf7986f27f241fe6e597903a2ea0193cf6b8a04c34873aebe24b53df5a",
+      "normalized_sha256": "f3561eaf7986f27f241fe6e597903a2ea0193cf6b8a04c34873aebe24b53df5a"
+    },
+    "JacobsthalAmbiguous": {
+      "path": "src/JacobsthalAmbiguous.lean",
+      "sha256": "d06bef087a90d4eb38795163bd3d9ed3e23dcfadc9c60460be63e5a2621a859d",
+      "normalized_sha256": "d06bef087a90d4eb38795163bd3d9ed3e23dcfadc9c60460be63e5a2621a859d"
+    },
+    "JacobsthalAnalytic": {
+      "path": "src/JacobsthalAnalytic.lean",
+      "sha256": "ed08a1e0bb3c35b9f6191627e3c2349dcfd94bbb13a85f38d17f3b99565cd972",
+      "normalized_sha256": "ed08a1e0bb3c35b9f6191627e3c2349dcfd94bbb13a85f38d17f3b99565cd972"
+    },
+    "JacobsthalArgument": {
+      "path": "src/JacobsthalArgument.lean",
+      "sha256": "4da4b8bc1b1fd24d5a13a005d44193a0d49a17dd0173e4ed7576e18301904ba3",
+      "normalized_sha256": "4da4b8bc1b1fd24d5a13a005d44193a0d49a17dd0173e4ed7576e18301904ba3"
+    },
+    "JacobsthalAtomMoment": {
+      "path": "src/JacobsthalAtomMoment.lean",
+      "sha256": "05d1768fc45c2c2d32d7e82a29fe3ae3098e2d0a535ccc66ec89d2a3fa673423",
+      "normalized_sha256": "05d1768fc45c2c2d32d7e82a29fe3ae3098e2d0a535ccc66ec89d2a3fa673423"
+    },
+    "JacobsthalBalance": {
+      "path": "src/JacobsthalBalance.lean",
+      "sha256": "d7d0c8eb22e0b6db3580275c5d2f9e11589cf533758d68bd99a2c06ef227cc07",
+      "normalized_sha256": "d7d0c8eb22e0b6db3580275c5d2f9e11589cf533758d68bd99a2c06ef227cc07"
+    },
+    "JacobsthalBandCount": {
+      "path": "src/JacobsthalBandCount.lean",
+      "sha256": "61bcc20a4a70e85be1a184c2ccd24a60c5192d226e44b0f1c36a3badb3cfcce1",
+      "normalized_sha256": "61bcc20a4a70e85be1a184c2ccd24a60c5192d226e44b0f1c36a3badb3cfcce1"
+    },
+    "JacobsthalBandMass": {
+      "path": "src/JacobsthalBandMass.lean",
+      "sha256": "02ec13fea79797663c486022ea83ff2f347690e2ccdee975e382e5737ed0619f",
+      "normalized_sha256": "02ec13fea79797663c486022ea83ff2f347690e2ccdee975e382e5737ed0619f"
+    },
+    "JacobsthalBandSieve": {
+      "path": "src/JacobsthalBandSieve.lean",
+      "sha256": "03e0e4c026ccc5209ce05b46b35883efa008b4c338787b798b202131f72c5826",
+      "normalized_sha256": "03e0e4c026ccc5209ce05b46b35883efa008b4c338787b798b202131f72c5826"
+    },
+    "JacobsthalBase": {
+      "path": "src/JacobsthalBase.lean",
+      "sha256": "1eaf305008503d8383341e59c085d8e2a71b6aedca7951327a3f3fb8985be6fe",
+      "normalized_sha256": "1eaf305008503d8383341e59c085d8e2a71b6aedca7951327a3f3fb8985be6fe"
+    },
+    "JacobsthalBinScale": {
+      "path": "src/JacobsthalBinScale.lean",
+      "sha256": "c1396992cf376436c35e5d1b759a3c3608e0361d1150f2ee8fa492124023f74b",
+      "normalized_sha256": "c1396992cf376436c35e5d1b759a3c3608e0361d1150f2ee8fa492124023f74b"
+    },
+    "JacobsthalBinSupply": {
+      "path": "src/JacobsthalBinSupply.lean",
+      "sha256": "8d4fbbd7ad43757fbc025ec5ae44bae8bc26710a1fdc213186931c3678867ea5",
+      "normalized_sha256": "8d4fbbd7ad43757fbc025ec5ae44bae8bc26710a1fdc213186931c3678867ea5"
+    },
+    "JacobsthalBlockCount": {
+      "path": "src/JacobsthalBlockCount.lean",
+      "sha256": "34d1b83d3ab6f56564c67f4c7629740998195264ddbcf43b66bdba08b57a9b2f",
+      "normalized_sha256": "34d1b83d3ab6f56564c67f4c7629740998195264ddbcf43b66bdba08b57a9b2f"
+    },
+    "JacobsthalBlockError": {
+      "path": "src/JacobsthalBlockError.lean",
+      "sha256": "17d87ba2f3a1bbc2b36b7e4295bcd74b85cf89980fa42a4ae0edd85a60a1b134",
+      "normalized_sha256": "17d87ba2f3a1bbc2b36b7e4295bcd74b85cf89980fa42a4ae0edd85a60a1b134"
+    },
+    "JacobsthalBlockModel": {
+      "path": "src/JacobsthalBlockModel.lean",
+      "sha256": "f7720ca9968c6ad262f19bd3c1d86a5f47db03a507456ed5e13e0d8b05eed5b6",
+      "normalized_sha256": "f7720ca9968c6ad262f19bd3c1d86a5f47db03a507456ed5e13e0d8b05eed5b6"
+    },
+    "JacobsthalBonferroni": {
+      "path": "src/JacobsthalBonferroni.lean",
+      "sha256": "6fe1befa5e55330d29a5727569cea547eec483b79d11bb59798c66a0eb85d467",
+      "normalized_sha256": "6fe1befa5e55330d29a5727569cea547eec483b79d11bb59798c66a0eb85d467"
+    },
+    "JacobsthalBonferroniError": {
+      "path": "src/JacobsthalBonferroniError.lean",
+      "sha256": "366e0820079f573a2693bdb3ca2a08dbc4ba6c1e311a6a4e515d0695365d3ff1",
+      "normalized_sha256": "366e0820079f573a2693bdb3ca2a08dbc4ba6c1e311a6a4e515d0695365d3ff1"
+    },
+    "JacobsthalBookCost": {
+      "path": "src/JacobsthalBookCost.lean",
+      "sha256": "60be75ebff74926f65ad4a546ef281654b5ead562d78dcd73b851988c67fd54d",
+      "normalized_sha256": "60be75ebff74926f65ad4a546ef281654b5ead562d78dcd73b851988c67fd54d"
+    },
+    "JacobsthalBoundary": {
+      "path": "src/JacobsthalBoundary.lean",
+      "sha256": "5f880d51b33e546053f4b67bd8415eab27ae64eee86c77f1305fcbf2559c5061",
+      "normalized_sha256": "5f880d51b33e546053f4b67bd8415eab27ae64eee86c77f1305fcbf2559c5061"
+    },
+    "JacobsthalBoundaryKernel": {
+      "path": "src/JacobsthalBoundaryKernel.lean",
+      "sha256": "3e7a61b0bf2ea91bceea875f3efe929d27850d1de16950ac27a729fad5f6509a",
+      "normalized_sha256": "3e7a61b0bf2ea91bceea875f3efe929d27850d1de16950ac27a729fad5f6509a"
+    },
+    "JacobsthalBoundaryRow": {
+      "path": "src/JacobsthalBoundaryRow.lean",
+      "sha256": "1ec242d08d6525cc0676f75529048a883a6999b069f9af172042dab01c14b842",
+      "normalized_sha256": "1ec242d08d6525cc0676f75529048a883a6999b069f9af172042dab01c14b842"
+    },
+    "JacobsthalBridge": {
+      "path": "src/JacobsthalBridge.lean",
+      "sha256": "2805c667c1084d0e9d2533460464357e73dcfb7ae5107d512639fd9cdf30f359",
+      "normalized_sha256": "2805c667c1084d0e9d2533460464357e73dcfb7ae5107d512639fd9cdf30f359"
+    },
+    "JacobsthalBridgeCover": {
+      "path": "src/JacobsthalBridgeCover.lean",
+      "sha256": "2b951f63272525fc4404ace83a9b5e4f83b5d1b311827e97775dc5c3b7ba943c",
+      "normalized_sha256": "2b951f63272525fc4404ace83a9b5e4f83b5d1b311827e97775dc5c3b7ba943c"
+    },
+    "JacobsthalBridgeLaw": {
+      "path": "src/JacobsthalBridgeLaw.lean",
+      "sha256": "ca9fe792f721d41cd36d1399b43c190da0ff6b954b37f0dbd7d03d0897a028e8",
+      "normalized_sha256": "ca9fe792f721d41cd36d1399b43c190da0ff6b954b37f0dbd7d03d0897a028e8"
+    },
+    "JacobsthalBridgeMass": {
+      "path": "src/JacobsthalBridgeMass.lean",
+      "sha256": "f4c9089104a28c4ddbfaa629dce65bb7f9b8fa844692b59115b0f3082fec81d2",
+      "normalized_sha256": "f4c9089104a28c4ddbfaa629dce65bb7f9b8fa844692b59115b0f3082fec81d2"
+    },
+    "JacobsthalBridgePair": {
+      "path": "src/JacobsthalBridgePair.lean",
+      "sha256": "cd67e983313c700d12947a998f1b0b8e905fb5a0b69dbc2dddb67b39663f4025",
+      "normalized_sha256": "cd67e983313c700d12947a998f1b0b8e905fb5a0b69dbc2dddb67b39663f4025"
+    },
+    "JacobsthalBridgeScale": {
+      "path": "src/JacobsthalBridgeScale.lean",
+      "sha256": "658c2083247d2178100bbad6b9af43b7357b5df93344fa0e6c783fbcf13f687d",
+      "normalized_sha256": "658c2083247d2178100bbad6b9af43b7357b5df93344fa0e6c783fbcf13f687d"
+    },
+    "JacobsthalBuchstab": {
+      "path": "src/JacobsthalBuchstab.lean",
+      "sha256": "d823501fca55b585ea025fb9172e62e04e4eb52d8dd90b021848af58c25f803b",
+      "normalized_sha256": "d823501fca55b585ea025fb9172e62e04e4eb52d8dd90b021848af58c25f803b"
+    },
+    "JacobsthalBuffer": {
+      "path": "src/JacobsthalBuffer.lean",
+      "sha256": "be24fb7d38efdd50f2cd989eecaaaf3055c565f6518d5092aa0cf27e83e0436b",
+      "normalized_sha256": "be24fb7d38efdd50f2cd989eecaaaf3055c565f6518d5092aa0cf27e83e0436b"
+    },
+    "JacobsthalCandidate": {
+      "path": "src/JacobsthalCandidate.lean",
+      "sha256": "ce3ecef5b21b51dbc4df82a8965bc833a6ccb87fc78095ec42bb9ce4db29e4b9",
+      "normalized_sha256": "ce3ecef5b21b51dbc4df82a8965bc833a6ccb87fc78095ec42bb9ce4db29e4b9"
+    },
+    "JacobsthalCatalog": {
+      "path": "src/JacobsthalCatalog.lean",
+      "sha256": "0f42df65520fb06f4d378e7fce9c7e6002b2870fd0d1d8838536ef4f281bf90f",
+      "normalized_sha256": "0f42df65520fb06f4d378e7fce9c7e6002b2870fd0d1d8838536ef4f281bf90f"
+    },
+    "JacobsthalCatalogBound": {
+      "path": "src/JacobsthalCatalogBound.lean",
+      "sha256": "3b6cf709af9425e201df5566d06768e9306602a55302b015af3386c6b0fefd75",
+      "normalized_sha256": "3b6cf709af9425e201df5566d06768e9306602a55302b015af3386c6b0fefd75"
+    },
+    "JacobsthalCenterCollision": {
+      "path": "src/JacobsthalCenterCollision.lean",
+      "sha256": "8f2586d9923dbe010111927318e4978938f31230ab70599c4b213c3f805a542e",
+      "normalized_sha256": "8f2586d9923dbe010111927318e4978938f31230ab70599c4b213c3f805a542e"
+    },
+    "JacobsthalCenterPaths": {
+      "path": "src/JacobsthalCenterPaths.lean",
+      "sha256": "ac4f09177bc5c432c38f72591bf3ab3c434b06253007729e4f0f6774e1d7a4d3",
+      "normalized_sha256": "ac4f09177bc5c432c38f72591bf3ab3c434b06253007729e4f0f6774e1d7a4d3"
+    },
+    "JacobsthalCentered": {
+      "path": "src/JacobsthalCentered.lean",
+      "sha256": "3f108e0d380ed30f489eceafee6e26cacd2689471aa0f66b57ecdf74f74bdcee",
+      "normalized_sha256": "3f108e0d380ed30f489eceafee6e26cacd2689471aa0f66b57ecdf74f74bdcee"
+    },
+    "JacobsthalCharacter": {
+      "path": "src/JacobsthalCharacter.lean",
+      "sha256": "ea20e26654ced3cbe509c09c8e1eaaaa353b8b69a119c3c4f1338d1122eb1c4b",
+      "normalized_sha256": "ea20e26654ced3cbe509c09c8e1eaaaa353b8b69a119c3c4f1338d1122eb1c4b"
+    },
+    "JacobsthalChildScale": {
+      "path": "src/JacobsthalChildScale.lean",
+      "sha256": "aa50dbe49e669ef81d7ab1c264091672adcbd45b7d6480622501ffeaa0fd497b",
+      "normalized_sha256": "aa50dbe49e669ef81d7ab1c264091672adcbd45b7d6480622501ffeaa0fd497b"
+    },
+    "JacobsthalClassEnergy": {
+      "path": "src/JacobsthalClassEnergy.lean",
+      "sha256": "cf3c0148d22aaf8b271f084e788db4434eaedccb39259a635b80a8a1a1cf1dfe",
+      "normalized_sha256": "cf3c0148d22aaf8b271f084e788db4434eaedccb39259a635b80a8a1a1cf1dfe"
+    },
+    "JacobsthalCoeffMoment": {
+      "path": "src/JacobsthalCoeffMoment.lean",
+      "sha256": "66d6cbbadcb049c12d347a5566b65a80e4e94982b7a5bfc7c12a89addd1677b9",
+      "normalized_sha256": "66d6cbbadcb049c12d347a5566b65a80e4e94982b7a5bfc7c12a89addd1677b9"
+    },
+    "JacobsthalCoefficient": {
+      "path": "src/JacobsthalCoefficient.lean",
+      "sha256": "99aab37d08f7e4ff75e590d7d10057da892d1dddd41189101261831e88993828",
+      "normalized_sha256": "99aab37d08f7e4ff75e590d7d10057da892d1dddd41189101261831e88993828"
+    },
+    "JacobsthalCollision": {
+      "path": "src/JacobsthalCollision.lean",
+      "sha256": "8cd5aa0652d698ab4a35085f66b9ad44a9c676d4aa828fa73d840e274215b4aa",
+      "normalized_sha256": "8cd5aa0652d698ab4a35085f66b9ad44a9c676d4aa828fa73d840e274215b4aa"
+    },
+    "JacobsthalCommonPaths": {
+      "path": "src/JacobsthalCommonPaths.lean",
+      "sha256": "6c9da2fcc8e8511593be7bd20743ebd4887c08e9b5559e66af5d9e50ac19f3e6",
+      "normalized_sha256": "6c9da2fcc8e8511593be7bd20743ebd4887c08e9b5559e66af5d9e50ac19f3e6"
+    },
+    "JacobsthalComponent": {
+      "path": "src/JacobsthalComponent.lean",
+      "sha256": "b457f9d3c88d7cee9e5075a52c42db99826e11ca11fb33aee6cb410a5e87bdd9",
+      "normalized_sha256": "b457f9d3c88d7cee9e5075a52c42db99826e11ca11fb33aee6cb410a5e87bdd9"
+    },
+    "JacobsthalConcrete": {
+      "path": "src/JacobsthalConcrete.lean",
+      "sha256": "ccf781bd82ddf8802c8a076d85e3ff94b856997d3fc149ad4f45dfbefabcc9f7",
+      "normalized_sha256": "ccf781bd82ddf8802c8a076d85e3ff94b856997d3fc149ad4f45dfbefabcc9f7"
+    },
+    "JacobsthalCongruence": {
+      "path": "src/JacobsthalCongruence.lean",
+      "sha256": "cb7fabb16fecc4f3a1d8e636ce6fe9c2fd17f2ac31feebd59d2403aacf7b894b",
+      "normalized_sha256": "cb7fabb16fecc4f3a1d8e636ce6fe9c2fd17f2ac31feebd59d2403aacf7b894b"
+    },
+    "JacobsthalCopyScale": {
+      "path": "src/JacobsthalCopyScale.lean",
+      "sha256": "42517041f9479e819a3967accf0d15a6cefcaf50095fc241387dfd2cec65653b",
+      "normalized_sha256": "42517041f9479e819a3967accf0d15a6cefcaf50095fc241387dfd2cec65653b"
+    },
+    "JacobsthalCoreLength": {
+      "path": "src/JacobsthalCoreLength.lean",
+      "sha256": "231ef9ce292004171af548e24f45012cbe29e2871878b1d822308de3dce079ff",
+      "normalized_sha256": "231ef9ce292004171af548e24f45012cbe29e2871878b1d822308de3dce079ff"
+    },
+    "JacobsthalCosts": {
+      "path": "src/JacobsthalCosts.lean",
+      "sha256": "57174a1ef66c2696214728432a0ede9ddab6560a9abafed9902cc9abf129b34d",
+      "normalized_sha256": "57174a1ef66c2696214728432a0ede9ddab6560a9abafed9902cc9abf129b34d"
+    },
+    "JacobsthalCurve": {
+      "path": "src/JacobsthalCurve.lean",
+      "sha256": "b455b37d4fca4ae7189287c64a729855175c4e07fac4d0affa27fa96791c2e96",
+      "normalized_sha256": "b455b37d4fca4ae7189287c64a729855175c4e07fac4d0affa27fa96791c2e96"
+    },
+    "JacobsthalCurvePaths": {
+      "path": "src/JacobsthalCurvePaths.lean",
+      "sha256": "c06922b4d3be900509315f2f59380f45b0d061d218e094339a81eefb8e2a3bf7",
+      "normalized_sha256": "c06922b4d3be900509315f2f59380f45b0d061d218e094339a81eefb8e2a3bf7"
+    },
+    "JacobsthalCutoffMass": {
+      "path": "src/JacobsthalCutoffMass.lean",
+      "sha256": "d70dba2f22835a3f926d71b2964a989f51f5a7aad1dda405e744904d9cd01f6d",
+      "normalized_sha256": "d70dba2f22835a3f926d71b2964a989f51f5a7aad1dda405e744904d9cd01f6d"
+    },
+    "JacobsthalDecay": {
+      "path": "src/JacobsthalDecay.lean",
+      "sha256": "54a65669b475f80bb08e0b758bd1225478ce54f8ce617c115b1231c2636058d2",
+      "normalized_sha256": "54a65669b475f80bb08e0b758bd1225478ce54f8ce617c115b1231c2636058d2"
+    },
+    "JacobsthalDecode": {
+      "path": "src/JacobsthalDecode.lean",
+      "sha256": "bcc74fa34c9bca033c2c80b363908ee14173e67cfaa864aedba7c4b4d58782f3",
+      "normalized_sha256": "bcc74fa34c9bca033c2c80b363908ee14173e67cfaa864aedba7c4b4d58782f3"
+    },
+    "JacobsthalDecompose": {
+      "path": "src/JacobsthalDecompose.lean",
+      "sha256": "dbd81434d900dbf99f7f4158c9506e78f09f41f6355354ca7e742e5f56a7612a",
+      "normalized_sha256": "dbd81434d900dbf99f7f4158c9506e78f09f41f6355354ca7e742e5f56a7612a"
+    },
+    "JacobsthalDenominator": {
+      "path": "src/JacobsthalDenominator.lean",
+      "sha256": "f78bc989f9699def116466952761e13129b390577c9c6f0736c7d20b1d87c544",
+      "normalized_sha256": "f78bc989f9699def116466952761e13129b390577c9c6f0736c7d20b1d87c544"
+    },
+    "JacobsthalDensity": {
+      "path": "src/JacobsthalDensity.lean",
+      "sha256": "d8b231c919f9f12136765a6f53d00c1c5138c5a5943a068b89f20f09d0a064b4",
+      "normalized_sha256": "d8b231c919f9f12136765a6f53d00c1c5138c5a5943a068b89f20f09d0a064b4"
+    },
+    "JacobsthalDifference": {
+      "path": "src/JacobsthalDifference.lean",
+      "sha256": "d0b107c4d1f56be9b4a4fc7279db0864dc5ef3186d308c45469fad3500e82db1",
+      "normalized_sha256": "d0b107c4d1f56be9b4a4fc7279db0864dc5ef3186d308c45469fad3500e82db1"
+    },
+    "JacobsthalDiscrepancy": {
+      "path": "src/JacobsthalDiscrepancy.lean",
+      "sha256": "8bc8d8adeeac1009b017a7139c66966703aa0a986cd14f82a190b71133e900f7",
+      "normalized_sha256": "8bc8d8adeeac1009b017a7139c66966703aa0a986cd14f82a190b71133e900f7"
+    },
+    "JacobsthalDivisorMoment": {
+      "path": "src/JacobsthalDivisorMoment.lean",
+      "sha256": "ea73d9a00088b0c72a77f645a6177b4d6eef75fe02c14a0fb9ec7356a0848a6e",
+      "normalized_sha256": "ea73d9a00088b0c72a77f645a6177b4d6eef75fe02c14a0fb9ec7356a0848a6e"
+    },
+    "JacobsthalDominant": {
+      "path": "src/JacobsthalDominant.lean",
+      "sha256": "863d0aa5c430f7a5a35a470c37d2ccfc4eb1feb53afe0d9c74118a1d0e4bc554",
+      "normalized_sha256": "863d0aa5c430f7a5a35a470c37d2ccfc4eb1feb53afe0d9c74118a1d0e4bc554"
+    },
+    "JacobsthalDrift": {
+      "path": "src/JacobsthalDrift.lean",
+      "sha256": "d967eb41cc105c6093a607e4106d7177fd0541b0486849f0ec775d5d7b4c3ab7",
+      "normalized_sha256": "d967eb41cc105c6093a607e4106d7177fd0541b0486849f0ec775d5d7b4c3ab7"
+    },
+    "JacobsthalDyadic": {
+      "path": "src/JacobsthalDyadic.lean",
+      "sha256": "fa5df69e4995e8ae412f1e8352994804e8e1836318e1ea9eddca60fae9b867d1",
+      "normalized_sha256": "fa5df69e4995e8ae412f1e8352994804e8e1836318e1ea9eddca60fae9b867d1"
+    },
+    "JacobsthalEdges": {
+      "path": "src/JacobsthalEdges.lean",
+      "sha256": "c8b7fc8401b5ff3ce2cb41cfc9005bbb936a9bec006b414288960e5b6c7fc405",
+      "normalized_sha256": "c8b7fc8401b5ff3ce2cb41cfc9005bbb936a9bec006b414288960e5b6c7fc405"
+    },
+    "JacobsthalEnd": {
+      "path": "src/JacobsthalEnd.lean",
+      "sha256": "7bef10662851ee2d8121ab8847514ddc45f11c2fa86b5dbfdf084a95ac10f75a",
+      "normalized_sha256": "7bef10662851ee2d8121ab8847514ddc45f11c2fa86b5dbfdf084a95ac10f75a"
+    },
+    "JacobsthalEndShape": {
+      "path": "src/JacobsthalEndShape.lean",
+      "sha256": "4382cd627d48e5f02f8e4eb05fa5a4a6ae356a2e056b327639b5686bdaf960cf",
+      "normalized_sha256": "4382cd627d48e5f02f8e4eb05fa5a4a6ae356a2e056b327639b5686bdaf960cf"
+    },
+    "JacobsthalEndpoint": {
+      "path": "src/JacobsthalEndpoint.lean",
+      "sha256": "cffc1448794033c7f05558065ab7363e8e79e6d5b65168cb405b3f83cf9a576e",
+      "normalized_sha256": "cffc1448794033c7f05558065ab7363e8e79e6d5b65168cb405b3f83cf9a576e"
+    },
+    "JacobsthalEnergyFloor": {
+      "path": "src/JacobsthalEnergyFloor.lean",
+      "sha256": "19271bdb4780e5e90283041581d38b506303c84eacb37e9266f1c1cab2cacb0e",
+      "normalized_sha256": "19271bdb4780e5e90283041581d38b506303c84eacb37e9266f1c1cab2cacb0e"
+    },
+    "JacobsthalEnvelope": {
+      "path": "src/JacobsthalEnvelope.lean",
+      "sha256": "281de1f2d7b7ba937d4e122b946921cf9dbb769d24c331fb523ab43797d5a743",
+      "normalized_sha256": "281de1f2d7b7ba937d4e122b946921cf9dbb769d24c331fb523ab43797d5a743"
+    },
+    "JacobsthalEulerBelow": {
+      "path": "src/JacobsthalEulerBelow.lean",
+      "sha256": "087ddec579724fc55ad9ebbfd46a39ff76210ba6c852dcfa1e1f7b7411eae284",
+      "normalized_sha256": "087ddec579724fc55ad9ebbfd46a39ff76210ba6c852dcfa1e1f7b7411eae284"
+    },
+    "JacobsthalEulerWeight": {
+      "path": "src/JacobsthalEulerWeight.lean",
+      "sha256": "88fc0cc8946948f766b38447d568d4f17518ae13fc2d26afc636b66fbdcc7f98",
+      "normalized_sha256": "88fc0cc8946948f766b38447d568d4f17518ae13fc2d26afc636b66fbdcc7f98"
+    },
+    "JacobsthalExcursion": {
+      "path": "src/JacobsthalExcursion.lean",
+      "sha256": "c16841934c901c5608d235ed19d94b8aae725598fff9e2f823035d97304fdcdf",
+      "normalized_sha256": "c16841934c901c5608d235ed19d94b8aae725598fff9e2f823035d97304fdcdf"
+    },
+    "JacobsthalExpansion": {
+      "path": "src/JacobsthalExpansion.lean",
+      "sha256": "4b012d9bfe4662e5ccd0f127252b6e3f9ba4386273018fd14410f42cd73ed393",
+      "normalized_sha256": "4b012d9bfe4662e5ccd0f127252b6e3f9ba4386273018fd14410f42cd73ed393"
+    },
+    "JacobsthalExplicit": {
+      "path": "src/JacobsthalExplicit.lean",
+      "sha256": "fdb7570015285cd62f7d7844f4d0441391ea986d67af9acd662c5e71fba51691",
+      "normalized_sha256": "fdb7570015285cd62f7d7844f4d0441391ea986d67af9acd662c5e71fba51691"
+    },
+    "JacobsthalExposure": {
+      "path": "src/JacobsthalExposure.lean",
+      "sha256": "dcb68e5baf7284dcad10e299818bb01a94f9842301df1c7013183220ea467671",
+      "normalized_sha256": "dcb68e5baf7284dcad10e299818bb01a94f9842301df1c7013183220ea467671"
+    },
+    "JacobsthalExtension": {
+      "path": "src/JacobsthalExtension.lean",
+      "sha256": "c1634c4de76917ee9f67859b95945ccc9fb793dbb4db8db7794e574b8d65ff7b",
+      "normalized_sha256": "c1634c4de76917ee9f67859b95945ccc9fb793dbb4db8db7794e574b8d65ff7b"
+    },
+    "JacobsthalFactorialDecay": {
+      "path": "src/JacobsthalFactorialDecay.lean",
+      "sha256": "75026609482c4f193ee4a3986112961ed2b7d52e2c7391bdc6625b12c96e307b",
+      "normalized_sha256": "75026609482c4f193ee4a3986112961ed2b7d52e2c7391bdc6625b12c96e307b"
+    },
+    "JacobsthalFar": {
+      "path": "src/JacobsthalFar.lean",
+      "sha256": "446e62f5dc85ccf86c130eec1ff30df197a3bb67e0e7ed5360edbd8577be3b86",
+      "normalized_sha256": "446e62f5dc85ccf86c130eec1ff30df197a3bb67e0e7ed5360edbd8577be3b86"
+    },
+    "JacobsthalFarey": {
+      "path": "src/JacobsthalFarey.lean",
+      "sha256": "138dc7ce6fddd6f080d87f8999848f1bcedbff5c77f407cbc774b729feb0bdbf",
+      "normalized_sha256": "138dc7ce6fddd6f080d87f8999848f1bcedbff5c77f407cbc774b729feb0bdbf"
+    },
+    "JacobsthalFiberCount": {
+      "path": "src/JacobsthalFiberCount.lean",
+      "sha256": "b62371f6f08b2a996d096246f1264a102944882fcea26d94e15d24c5a570c9c2",
+      "normalized_sha256": "b62371f6f08b2a996d096246f1264a102944882fcea26d94e15d24c5a570c9c2"
+    },
+    "JacobsthalFibers": {
+      "path": "src/JacobsthalFibers.lean",
+      "sha256": "fd40531dfb9ce3a7c57c8467c344c2ab86e6c29404f896be4d6c9b429fc86f63",
+      "normalized_sha256": "fd40531dfb9ce3a7c57c8467c344c2ab86e6c29404f896be4d6c9b429fc86f63"
+    },
+    "JacobsthalFirstBand": {
+      "path": "src/JacobsthalFirstBand.lean",
+      "sha256": "661f3efc41b14b5b0c1bd29cdb59fb74725f0c2ddfb66ab1f5210cda3aeab384",
+      "normalized_sha256": "661f3efc41b14b5b0c1bd29cdb59fb74725f0c2ddfb66ab1f5210cda3aeab384"
+    },
+    "JacobsthalFirstLaw": {
+      "path": "src/JacobsthalFirstLaw.lean",
+      "sha256": "11249055914641372138a53295d7a9b9def3921c4564b4f0fb780e94ca8d18c9",
+      "normalized_sha256": "11249055914641372138a53295d7a9b9def3921c4564b4f0fb780e94ca8d18c9"
+    },
+    "JacobsthalFirstMismatch": {
+      "path": "src/JacobsthalFirstMismatch.lean",
+      "sha256": "059e20e52611bc3cc6d607482505f87f142284fc92dd03a02c4f3c75189ebdbe",
+      "normalized_sha256": "059e20e52611bc3cc6d607482505f87f142284fc92dd03a02c4f3c75189ebdbe"
+    },
+    "JacobsthalFlatness": {
+      "path": "src/JacobsthalFlatness.lean",
+      "sha256": "b66ca9d87bf6e909e00d4f4a1ca5528de2dc275f76c05f01456f62b6891ee6c0",
+      "normalized_sha256": "b66ca9d87bf6e909e00d4f4a1ca5528de2dc275f76c05f01456f62b6891ee6c0"
+    },
+    "JacobsthalFloorBands": {
+      "path": "src/JacobsthalFloorBands.lean",
+      "sha256": "a2ffaab80dd5fd2e3dee356c941a40fd1e84859e0ff6d1d3e25a0e7cb6433308",
+      "normalized_sha256": "a2ffaab80dd5fd2e3dee356c941a40fd1e84859e0ff6d1d3e25a0e7cb6433308"
+    },
+    "JacobsthalFlow": {
+      "path": "src/JacobsthalFlow.lean",
+      "sha256": "d61b7f8be9bc123101fcdd5205c569d59c59a434ed06706198ef8c08dcc6e945",
+      "normalized_sha256": "d61b7f8be9bc123101fcdd5205c569d59c59a434ed06706198ef8c08dcc6e945"
+    },
+    "JacobsthalFrameError": {
+      "path": "src/JacobsthalFrameError.lean",
+      "sha256": "64f32b81eb0de0cf8e5084f229e146f915a29cb87f136bf51bb767a246a6877d",
+      "normalized_sha256": "64f32b81eb0de0cf8e5084f229e146f915a29cb87f136bf51bb767a246a6877d"
+    },
+    "JacobsthalGain": {
+      "path": "src/JacobsthalGain.lean",
+      "sha256": "1e70bc870a3952926453ba2e1348ecbc8cbccadc397690c7e0824f0346411de8",
+      "normalized_sha256": "1e70bc870a3952926453ba2e1348ecbc8cbccadc397690c7e0824f0346411de8"
+    },
+    "JacobsthalGapScale": {
+      "path": "src/JacobsthalGapScale.lean",
+      "sha256": "9d2262846a8efc93e27b0518f316303c304f6a815342a3edee71baef5bbd597f",
+      "normalized_sha256": "9d2262846a8efc93e27b0518f316303c304f6a815342a3edee71baef5bbd597f"
+    },
+    "JacobsthalGridCell": {
+      "path": "src/JacobsthalGridCell.lean",
+      "sha256": "a7ff510ac06e8ff89a04bc415740239a55deeaa9b1da3362ef00e95329a8b5c0",
+      "normalized_sha256": "a7ff510ac06e8ff89a04bc415740239a55deeaa9b1da3362ef00e95329a8b5c0"
+    },
+    "JacobsthalGridChange": {
+      "path": "src/JacobsthalGridChange.lean",
+      "sha256": "58a7b7e282ef7fbe5ff40c7ff65b86100a049d2559b89d1e1971395f13491350",
+      "normalized_sha256": "58a7b7e282ef7fbe5ff40c7ff65b86100a049d2559b89d1e1971395f13491350"
+    },
+    "JacobsthalGridCost": {
+      "path": "src/JacobsthalGridCost.lean",
+      "sha256": "8b356a1a86eaa44c0e5a99108497b522c3eda8cd0c28ebc9458ce3c3bd8c1029",
+      "normalized_sha256": "8b356a1a86eaa44c0e5a99108497b522c3eda8cd0c28ebc9458ce3c3bd8c1029"
+    },
+    "JacobsthalGridCover": {
+      "path": "src/JacobsthalGridCover.lean",
+      "sha256": "63fe9c3e2e81d6fabef349a1bcc3faeff5663e98dda68909551976a6b17df198",
+      "normalized_sha256": "63fe9c3e2e81d6fabef349a1bcc3faeff5663e98dda68909551976a6b17df198"
+    },
+    "JacobsthalGridFactors": {
+      "path": "src/JacobsthalGridFactors.lean",
+      "sha256": "ce2ccd4eaa027236735a9f41b6b430e5e1ba9c05239df2feda2b6fb90f9e01c5",
+      "normalized_sha256": "ce2ccd4eaa027236735a9f41b6b430e5e1ba9c05239df2feda2b6fb90f9e01c5"
+    },
+    "JacobsthalGridLift": {
+      "path": "src/JacobsthalGridLift.lean",
+      "sha256": "a114112e2ee822574980d08929c73960c9fdca6983bb8f33ab72e34a35c0e7eb",
+      "normalized_sha256": "a114112e2ee822574980d08929c73960c9fdca6983bb8f33ab72e34a35c0e7eb"
+    },
+    "JacobsthalGridLine": {
+      "path": "src/JacobsthalGridLine.lean",
+      "sha256": "d8ec6c873e57bc0a42a205f1112b51d1481aefd45afc4dd48a51a3e9c751e64a",
+      "normalized_sha256": "d8ec6c873e57bc0a42a205f1112b51d1481aefd45afc4dd48a51a3e9c751e64a"
+    },
+    "JacobsthalGridLoss": {
+      "path": "src/JacobsthalGridLoss.lean",
+      "sha256": "340695a7617d837078484a39be893957e356ee5e6f0f805e5d17cc68f9ca5d4c",
+      "normalized_sha256": "340695a7617d837078484a39be893957e356ee5e6f0f805e5d17cc68f9ca5d4c"
+    },
+    "JacobsthalGridMark": {
+      "path": "src/JacobsthalGridMark.lean",
+      "sha256": "1e9735262aae1999713c4742335843baa3cded78af8aa37ddf06472047081c5b",
+      "normalized_sha256": "1e9735262aae1999713c4742335843baa3cded78af8aa37ddf06472047081c5b"
+    },
+    "JacobsthalGridPairs": {
+      "path": "src/JacobsthalGridPairs.lean",
+      "sha256": "c6fdcf7808e686be202c17e06624a04aa897f881666099bf3901f2c56529301a",
+      "normalized_sha256": "c6fdcf7808e686be202c17e06624a04aa897f881666099bf3901f2c56529301a"
+    },
+    "JacobsthalGridScale": {
+      "path": "src/JacobsthalGridScale.lean",
+      "sha256": "ef016b93c323cc14a9f27d83d52df8a68ae8a4f6ee4cdfb45ebaf71560387c4e",
+      "normalized_sha256": "ef016b93c323cc14a9f27d83d52df8a68ae8a4f6ee4cdfb45ebaf71560387c4e"
+    },
+    "JacobsthalGridSplit": {
+      "path": "src/JacobsthalGridSplit.lean",
+      "sha256": "318e152a94523a0308169c7f39f194c27feee572bd4a3aa42df17cd13c62448e",
+      "normalized_sha256": "318e152a94523a0308169c7f39f194c27feee572bd4a3aa42df17cd13c62448e"
+    },
+    "JacobsthalGroupChoice": {
+      "path": "src/JacobsthalGroupChoice.lean",
+      "sha256": "0c90d24deb92fd9d99f6c166c8c10b26e48014cc1cadc4e97113e33667a62825",
+      "normalized_sha256": "0c90d24deb92fd9d99f6c166c8c10b26e48014cc1cadc4e97113e33667a62825"
+    },
+    "JacobsthalGrouped": {
+      "path": "src/JacobsthalGrouped.lean",
+      "sha256": "4a9e670d3fe0bfbeb92ac8b817c500729778ee66e85210db7e0d65fcedd32a2f",
+      "normalized_sha256": "4a9e670d3fe0bfbeb92ac8b817c500729778ee66e85210db7e0d65fcedd32a2f"
+    },
+    "JacobsthalH2": {
+      "path": "src/JacobsthalH2.lean",
+      "sha256": "fbb09d29136556a3bd51ffd4570ff5f31ba659eead29f2ca65e86930260f5431",
+      "normalized_sha256": "fbb09d29136556a3bd51ffd4570ff5f31ba659eead29f2ca65e86930260f5431"
+    },
+    "JacobsthalHarmonicShell": {
+      "path": "src/JacobsthalHarmonicShell.lean",
+      "sha256": "355ce7470d0bd314714cf075441c775a672ec49dfa22e59609263d27edaa1469",
+      "normalized_sha256": "355ce7470d0bd314714cf075441c775a672ec49dfa22e59609263d27edaa1469"
+    },
+    "JacobsthalHarvest": {
+      "path": "src/JacobsthalHarvest.lean",
+      "sha256": "06d9b76f605c56ee5a5b6a8c7b5c33bb286804612a8a42afbf3d412a86b2377d",
+      "normalized_sha256": "06d9b76f605c56ee5a5b6a8c7b5c33bb286804612a8a42afbf3d412a86b2377d"
+    },
+    "JacobsthalHinge": {
+      "path": "src/JacobsthalHinge.lean",
+      "sha256": "281f273f04fc04c2e6b4e75651ab2bf1d5fef688b344e4896e55e534aae78b7b",
+      "normalized_sha256": "281f273f04fc04c2e6b4e75651ab2bf1d5fef688b344e4896e55e534aae78b7b"
+    },
+    "JacobsthalHistory": {
+      "path": "src/JacobsthalHistory.lean",
+      "sha256": "94f7b7dcf9512083768f865ad8fd90d1ff2dbcedf890a02b2cd93f5f81afb373",
+      "normalized_sha256": "94f7b7dcf9512083768f865ad8fd90d1ff2dbcedf890a02b2cd93f5f81afb373"
+    },
+    "JacobsthalHitRate": {
+      "path": "src/JacobsthalHitRate.lean",
+      "sha256": "22fe634117fbdc830a9717cefc68760f1e8821918f4300360e9a58046954e5b8",
+      "normalized_sha256": "22fe634117fbdc830a9717cefc68760f1e8821918f4300360e9a58046954e5b8"
+    },
+    "JacobsthalInactive": {
+      "path": "src/JacobsthalInactive.lean",
+      "sha256": "20c8fde57f62717a82cc3ce9e8e865de109044e7387f6c06802037856b77dbc8",
+      "normalized_sha256": "20c8fde57f62717a82cc3ce9e8e865de109044e7387f6c06802037856b77dbc8"
+    },
+    "JacobsthalInduced": {
+      "path": "src/JacobsthalInduced.lean",
+      "sha256": "5cdb2166e6890011d4d488bcbdb0cb8daa6b191a2c05ad67202890d553f937b7",
+      "normalized_sha256": "5cdb2166e6890011d4d488bcbdb0cb8daa6b191a2c05ad67202890d553f937b7"
+    },
+    "JacobsthalIntercept": {
+      "path": "src/JacobsthalIntercept.lean",
+      "sha256": "f877336037b6c97bb7ea42a9cb850e66f02105f7a788c5b2077188b913d88850",
+      "normalized_sha256": "f877336037b6c97bb7ea42a9cb850e66f02105f7a788c5b2077188b913d88850"
+    },
+    "JacobsthalInterior": {
+      "path": "src/JacobsthalInterior.lean",
+      "sha256": "cc8da3fed9613ee490590817f11b33eb1a9792aa7ebf0ab298c6b27743427105",
+      "normalized_sha256": "cc8da3fed9613ee490590817f11b33eb1a9792aa7ebf0ab298c6b27743427105"
+    },
+    "JacobsthalInterpolation": {
+      "path": "src/JacobsthalInterpolation.lean",
+      "sha256": "f3a4217ff63da3406ee1132be293400b33e8be696bc19ad6d0ee4745bb4b1c90",
+      "normalized_sha256": "f3a4217ff63da3406ee1132be293400b33e8be696bc19ad6d0ee4745bb4b1c90"
+    },
+    "JacobsthalIntersection": {
+      "path": "src/JacobsthalIntersection.lean",
+      "sha256": "7291cae8465b3627a623b08e198b3d2f33cc81e151e409c3a7a0d8269430cb21",
+      "normalized_sha256": "7291cae8465b3627a623b08e198b3d2f33cc81e151e409c3a7a0d8269430cb21"
+    },
+    "JacobsthalIntersectionSize": {
+      "path": "src/JacobsthalIntersectionSize.lean",
+      "sha256": "85016a3db844c46da1355d5fb611eef73e02125578d65e65f1d4f0fa4dd22567",
+      "normalized_sha256": "85016a3db844c46da1355d5fb611eef73e02125578d65e65f1d4f0fa4dd22567"
+    },
+    "JacobsthalIntervals": {
+      "path": "src/JacobsthalIntervals.lean",
+      "sha256": "fcd10b6e5bf91d06c8079ceab6393513dd5f970bc4d4f103c1f8d9913fd106f8",
+      "normalized_sha256": "fcd10b6e5bf91d06c8079ceab6393513dd5f970bc4d4f103c1f8d9913fd106f8"
+    },
+    "JacobsthalIterate": {
+      "path": "src/JacobsthalIterate.lean",
+      "sha256": "6e62f26882a630a5369c56c356a9528894963f71752f8937e6268cc94cd17cb8",
+      "normalized_sha256": "6e62f26882a630a5369c56c356a9528894963f71752f8937e6268cc94cd17cb8"
+    },
+    "JacobsthalJoint": {
+      "path": "src/JacobsthalJoint.lean",
+      "sha256": "c86db4d4b6922a23686898c0653318c5754e19359efa3e8af1be04ff1ee71524",
+      "normalized_sha256": "c86db4d4b6922a23686898c0653318c5754e19359efa3e8af1be04ff1ee71524"
+    },
+    "JacobsthalKernel": {
+      "path": "src/JacobsthalKernel.lean",
+      "sha256": "7a18552583f3a38d945d5b61087ad94d064fb5a6dc21b4866a05adaed1805ff5",
+      "normalized_sha256": "7a18552583f3a38d945d5b61087ad94d064fb5a6dc21b4866a05adaed1805ff5"
+    },
+    "JacobsthalLayer": {
+      "path": "src/JacobsthalLayer.lean",
+      "sha256": "3ace40bf68cd55f7aef357b3e81ca7cbc6d5c14db9a783a7afcd205262863318",
+      "normalized_sha256": "3ace40bf68cd55f7aef357b3e81ca7cbc6d5c14db9a783a7afcd205262863318"
+    },
+    "JacobsthalLayerSplit": {
+      "path": "src/JacobsthalLayerSplit.lean",
+      "sha256": "d098364cd598d52eceeaa9d4895a7dc7c28056011595e0527058c91a52b41c6f",
+      "normalized_sha256": "d098364cd598d52eceeaa9d4895a7dc7c28056011595e0527058c91a52b41c6f"
+    },
+    "JacobsthalLeafFloor": {
+      "path": "src/JacobsthalLeafFloor.lean",
+      "sha256": "9efc09132d1221613c2368beec9e3ded3141fa36df56f56e3be1756d49ae3f88",
+      "normalized_sha256": "9efc09132d1221613c2368beec9e3ded3141fa36df56f56e3be1756d49ae3f88"
+    },
+    "JacobsthalLeastCenter": {
+      "path": "src/JacobsthalLeastCenter.lean",
+      "sha256": "3a572e360e97977b7a763edb910d8455edd182ef6d2216375899c596c20eeffd",
+      "normalized_sha256": "3a572e360e97977b7a763edb910d8455edd182ef6d2216375899c596c20eeffd"
+    },
+    "JacobsthalLineFamily": {
+      "path": "src/JacobsthalLineFamily.lean",
+      "sha256": "1bf794903e2fd9a64663aea305ac5b34a878bb0a0f26d08c701e2879d7d34360",
+      "normalized_sha256": "1bf794903e2fd9a64663aea305ac5b34a878bb0a0f26d08c701e2879d7d34360"
+    },
+    "JacobsthalLinePaths": {
+      "path": "src/JacobsthalLinePaths.lean",
+      "sha256": "fdad80d79ff0fe3a88bf134769b1bc8d06d959431a9e56fe4b87f0b1807c761f",
+      "normalized_sha256": "fdad80d79ff0fe3a88bf134769b1bc8d06d959431a9e56fe4b87f0b1807c761f"
+    },
+    "JacobsthalLinear": {
+      "path": "src/JacobsthalLinear.lean",
+      "sha256": "3c005d8ca00ed4637318c728f73eaa0804b518854be8edf26f5da52aa58d25c7",
+      "normalized_sha256": "3c005d8ca00ed4637318c728f73eaa0804b518854be8edf26f5da52aa58d25c7"
+    },
+    "JacobsthalLinearFTC": {
+      "path": "src/JacobsthalLinearFTC.lean",
+      "sha256": "bb1571386799fa4bd553cf7c9a2c631989e5a4b1df982645bcc086b87b272769",
+      "normalized_sha256": "bb1571386799fa4bd553cf7c9a2c631989e5a4b1df982645bcc086b87b272769"
+    },
+    "JacobsthalLinearMain": {
+      "path": "src/JacobsthalLinearMain.lean",
+      "sha256": "e69225af02fa4102eb07de2c63387262ba54996d2ce31cbcc6c1625a1dc22078",
+      "normalized_sha256": "e69225af02fa4102eb07de2c63387262ba54996d2ce31cbcc6c1625a1dc22078"
+    },
+    "JacobsthalLinearSmooth": {
+      "path": "src/JacobsthalLinearSmooth.lean",
+      "sha256": "5a2bda78139f72fefe6a16f08724a19a8536b49ada60ead9538db0ae4e1b2381",
+      "normalized_sha256": "5a2bda78139f72fefe6a16f08724a19a8536b49ada60ead9538db0ae4e1b2381"
+    },
+    "JacobsthalList": {
+      "path": "src/JacobsthalList.lean",
+      "sha256": "a5c39e32f222ab1f27aa01fa85b8ff8d42624290215f1054f9e04f139fdf0adb",
+      "normalized_sha256": "a5c39e32f222ab1f27aa01fa85b8ff8d42624290215f1054f9e04f139fdf0adb"
+    },
+    "JacobsthalLive": {
+      "path": "src/JacobsthalLive.lean",
+      "sha256": "6a03181d37ccdd5753297180ee335d66a6d50c43764a7da7fd337d97aba2a495",
+      "normalized_sha256": "6a03181d37ccdd5753297180ee335d66a6d50c43764a7da7fd337d97aba2a495"
+    },
+    "JacobsthalLocal": {
+      "path": "src/JacobsthalLocal.lean",
+      "sha256": "b7afeba877452d6845ff7d359d7f0a16012d41123e4d3cb621041cf49453933c",
+      "normalized_sha256": "b7afeba877452d6845ff7d359d7f0a16012d41123e4d3cb621041cf49453933c"
+    },
+    "JacobsthalLocalPrime": {
+      "path": "src/JacobsthalLocalPrime.lean",
+      "sha256": "acd76edd7cfcfd56073dd4744c4ba2363db23fa4182dde330461a270197930d3",
+      "normalized_sha256": "acd76edd7cfcfd56073dd4744c4ba2363db23fa4182dde330461a270197930d3"
+    },
+    "JacobsthalLocalTail": {
+      "path": "src/JacobsthalLocalTail.lean",
+      "sha256": "58a6b4688d6ee7ded8f6556438e26ea560c6225982a41e93b6e355d6b68c2eb6",
+      "normalized_sha256": "58a6b4688d6ee7ded8f6556438e26ea560c6225982a41e93b6e355d6b68c2eb6"
+    },
+    "JacobsthalLocus": {
+      "path": "src/JacobsthalLocus.lean",
+      "sha256": "210aa53b3683f078bda8e1afcd00f309b03b58d889cd06bbd0d158f5fe5aa5d0",
+      "normalized_sha256": "210aa53b3683f078bda8e1afcd00f309b03b58d889cd06bbd0d158f5fe5aa5d0"
+    },
+    "JacobsthalLocusCost": {
+      "path": "src/JacobsthalLocusCost.lean",
+      "sha256": "56a0e2c99226cf735c3fb392962fe3a1345e201e0d1de1402e9564b1fcebd60d",
+      "normalized_sha256": "56a0e2c99226cf735c3fb392962fe3a1345e201e0d1de1402e9564b1fcebd60d"
+    },
+    "JacobsthalLogInterval": {
+      "path": "src/JacobsthalLogInterval.lean",
+      "sha256": "12e515e2b8d5e4878c644c69f950ed08511ce32daad77c84ea43775bd07e6106",
+      "normalized_sha256": "12e515e2b8d5e4878c644c69f950ed08511ce32daad77c84ea43775bd07e6106"
+    },
+    "JacobsthalMarginal": {
+      "path": "src/JacobsthalMarginal.lean",
+      "sha256": "cc4831f1c9c86ddd1d8ec666ff2d722aa56a52af210bc371c0fa00bec3127084",
+      "normalized_sha256": "cc4831f1c9c86ddd1d8ec666ff2d722aa56a52af210bc371c0fa00bec3127084"
+    },
+    "JacobsthalMass": {
+      "path": "src/JacobsthalMass.lean",
+      "sha256": "618867b743381e3c4ab7985e1c83f7c2515ce70e21b2cd7d15181269cce62a74",
+      "normalized_sha256": "618867b743381e3c4ab7985e1c83f7c2515ce70e21b2cd7d15181269cce62a74"
+    },
+    "JacobsthalMassFormulas": {
+      "path": "src/JacobsthalMassFormulas.lean",
+      "sha256": "dfc9f3be51f61cbe8952a261bfff6398a82b1b32a50d49d2d8c181e0ca15ac3d",
+      "normalized_sha256": "dfc9f3be51f61cbe8952a261bfff6398a82b1b32a50d49d2d8c181e0ca15ac3d"
+    },
+    "JacobsthalMertens": {
+      "path": "src/JacobsthalMertens.lean",
+      "sha256": "1a1963e47bc25624506220d8883d5401b19fe3c0e811d600ec213e8966360cb7",
+      "normalized_sha256": "1a1963e47bc25624506220d8883d5401b19fe3c0e811d600ec213e8966360cb7"
+    },
+    "JacobsthalMiddle": {
+      "path": "src/JacobsthalMiddle.lean",
+      "sha256": "234e287a65fe7140b02fa1f259c047ff03e9ef0c484d6cd10b67ba1e0dd46555",
+      "normalized_sha256": "234e287a65fe7140b02fa1f259c047ff03e9ef0c484d6cd10b67ba1e0dd46555"
+    },
+    "JacobsthalMissingPrime": {
+      "path": "src/JacobsthalMissingPrime.lean",
+      "sha256": "00fa2b5e938891bd1fa1051c827df7d0838c4521c21ae9b6bd3c68b0c3e16188",
+      "normalized_sha256": "00fa2b5e938891bd1fa1051c827df7d0838c4521c21ae9b6bd3c68b0c3e16188"
+    },
+    "JacobsthalModuli": {
+      "path": "src/JacobsthalModuli.lean",
+      "sha256": "88936a9d3ca2ab412ec1bb9b29c3b1c7f3ad371f5593fc59390b1afaf54a6b7a",
+      "normalized_sha256": "88936a9d3ca2ab412ec1bb9b29c3b1c7f3ad371f5593fc59390b1afaf54a6b7a"
+    },
+    "JacobsthalMoment": {
+      "path": "src/JacobsthalMoment.lean",
+      "sha256": "920343dbc79bbb04f566dd9480c2eb63b35f843a58a4ade97fcf45fbbec7771a",
+      "normalized_sha256": "920343dbc79bbb04f566dd9480c2eb63b35f843a58a4ade97fcf45fbbec7771a"
+    },
+    "JacobsthalNear": {
+      "path": "src/JacobsthalNear.lean",
+      "sha256": "e9a8acf819f029562eb50f7c50ba29773c4d3ec1525346853a2b35c1124b012b",
+      "normalized_sha256": "e9a8acf819f029562eb50f7c50ba29773c4d3ec1525346853a2b35c1124b012b"
+    },
+    "JacobsthalNormalize": {
+      "path": "src/JacobsthalNormalize.lean",
+      "sha256": "f9d0009c7b9ce99310927880662244b0058463ec7d2d694d1323c76cd599f0c3",
+      "normalized_sha256": "f9d0009c7b9ce99310927880662244b0058463ec7d2d694d1323c76cd599f0c3"
+    },
+    "JacobsthalOmegaMoment": {
+      "path": "src/JacobsthalOmegaMoment.lean",
+      "sha256": "60b77da71e20065a5361c26c091be6da72c0eed338c69108f9deeae6e380bff0",
+      "normalized_sha256": "60b77da71e20065a5361c26c091be6da72c0eed338c69108f9deeae6e380bff0"
+    },
+    "JacobsthalOrthogonal": {
+      "path": "src/JacobsthalOrthogonal.lean",
+      "sha256": "a6f8d354ae2943bc24059c39926a402afb23fcc9486ff966c27cfabac6acad3a",
+      "normalized_sha256": "a6f8d354ae2943bc24059c39926a402afb23fcc9486ff966c27cfabac6acad3a"
+    },
+    "JacobsthalPacking": {
+      "path": "src/JacobsthalPacking.lean",
+      "sha256": "407b312727e112374675239ab80b0cb9ddf439d1077b89ed7c1bd3d607b39535",
+      "normalized_sha256": "407b312727e112374675239ab80b0cb9ddf439d1077b89ed7c1bd3d607b39535"
+    },
+    "JacobsthalPage": {
+      "path": "src/JacobsthalPage.lean",
+      "sha256": "41bb9ef99ade2b944e300c2717f19ac4e7344acc75bbb1c8fd422dc4e3e7ff2f",
+      "normalized_sha256": "41bb9ef99ade2b944e300c2717f19ac4e7344acc75bbb1c8fd422dc4e3e7ff2f"
+    },
+    "JacobsthalPageBound": {
+      "path": "src/JacobsthalPageBound.lean",
+      "sha256": "95e3663e55a77fc5a8df1da4037407d94c79c67a20332d96e4439ed9fd3a9337",
+      "normalized_sha256": "95e3663e55a77fc5a8df1da4037407d94c79c67a20332d96e4439ed9fd3a9337"
+    },
+    "JacobsthalPageChoice": {
+      "path": "src/JacobsthalPageChoice.lean",
+      "sha256": "2f6dee97c2f8cad77a8eb8550f0dcca6eae16f239be5e501da196c6ed665a9d0",
+      "normalized_sha256": "2f6dee97c2f8cad77a8eb8550f0dcca6eae16f239be5e501da196c6ed665a9d0"
+    },
+    "JacobsthalPageDecay": {
+      "path": "src/JacobsthalPageDecay.lean",
+      "sha256": "48d44be67fc98e814a03f9f18ba49a49399e3ecb3955f5d60e88a58477af68e1",
+      "normalized_sha256": "48d44be67fc98e814a03f9f18ba49a49399e3ecb3955f5d60e88a58477af68e1"
+    },
+    "JacobsthalPageProfile": {
+      "path": "src/JacobsthalPageProfile.lean",
+      "sha256": "1508cd664967b94723aab279c0725bd40b7d4d22d432aa420d52da248123f1c9",
+      "normalized_sha256": "1508cd664967b94723aab279c0725bd40b7d4d22d432aa420d52da248123f1c9"
+    },
+    "JacobsthalPageTarget": {
+      "path": "src/JacobsthalPageTarget.lean",
+      "sha256": "21a1f2cb4ff07d7e5d8bc5967b8a75f9f51c996ee163c24c8c7219ca50cd4909",
+      "normalized_sha256": "21a1f2cb4ff07d7e5d8bc5967b8a75f9f51c996ee163c24c8c7219ca50cd4909"
+    },
+    "JacobsthalPairCount": {
+      "path": "src/JacobsthalPairCount.lean",
+      "sha256": "ee48b75f37f1c742b5c0db0fbe1d2c9edbc72f3a6196c01b101e70d0520a661f",
+      "normalized_sha256": "ee48b75f37f1c742b5c0db0fbe1d2c9edbc72f3a6196c01b101e70d0520a661f"
+    },
+    "JacobsthalPairing": {
+      "path": "src/JacobsthalPairing.lean",
+      "sha256": "9244e57a963edafd3dfb1f30558c3fc564fb2017f2fea03762b84aabceabc6ee",
+      "normalized_sha256": "9244e57a963edafd3dfb1f30558c3fc564fb2017f2fea03762b84aabceabc6ee"
+    },
+    "JacobsthalPanel": {
+      "path": "src/JacobsthalPanel.lean",
+      "sha256": "21e6f1ffe123c4b7445f832a848e5bdd5d573b5af06890256899a7f1b588d29d",
+      "normalized_sha256": "21e6f1ffe123c4b7445f832a848e5bdd5d573b5af06890256899a7f1b588d29d"
+    },
+    "JacobsthalPanelChoice": {
+      "path": "src/JacobsthalPanelChoice.lean",
+      "sha256": "ffa22c3f8ac0bb68146a8ffff11fd40b6e0344610d5460af57c9a58babd24a01",
+      "normalized_sha256": "ffa22c3f8ac0bb68146a8ffff11fd40b6e0344610d5460af57c9a58babd24a01"
+    },
+    "JacobsthalPanelGain": {
+      "path": "src/JacobsthalPanelGain.lean",
+      "sha256": "fc985ea4492fcad2439722a539223c13ab98dab56d2f5f4f44f6018004df008d",
+      "normalized_sha256": "fc985ea4492fcad2439722a539223c13ab98dab56d2f5f4f44f6018004df008d"
+    },
+    "JacobsthalPanelScale": {
+      "path": "src/JacobsthalPanelScale.lean",
+      "sha256": "c5399c199cce385f2d3f5681198f906cfe272c1ce7d438bbc0db1d8fbb2cfae3",
+      "normalized_sha256": "c5399c199cce385f2d3f5681198f906cfe272c1ce7d438bbc0db1d8fbb2cfae3"
+    },
+    "JacobsthalParseval": {
+      "path": "src/JacobsthalParseval.lean",
+      "sha256": "663315efd1f392d0c938e7834a85a5366c0adf1dd07e1b203cc5a79b9a07fe2f",
+      "normalized_sha256": "663315efd1f392d0c938e7834a85a5366c0adf1dd07e1b203cc5a79b9a07fe2f"
+    },
+    "JacobsthalPathLaw": {
+      "path": "src/JacobsthalPathLaw.lean",
+      "sha256": "f5c41a3d9a3604bdeb8c6d2057e6322a1ce55e7831231b0e1227a26ca7096502",
+      "normalized_sha256": "f5c41a3d9a3604bdeb8c6d2057e6322a1ce55e7831231b0e1227a26ca7096502"
+    },
+    "JacobsthalPaths": {
+      "path": "src/JacobsthalPaths.lean",
+      "sha256": "d879eae8ce991b108296b111ccbfc1256e96ae7a758a164f21e238fd1b1dc171",
+      "normalized_sha256": "d879eae8ce991b108296b111ccbfc1256e96ae7a758a164f21e238fd1b1dc171"
+    },
+    "JacobsthalPhase": {
+      "path": "src/JacobsthalPhase.lean",
+      "sha256": "e20c32331a9b3e518e02d06fe874117302cc466a3894b5dbe510203b0f4e5433",
+      "normalized_sha256": "e20c32331a9b3e518e02d06fe874117302cc466a3894b5dbe510203b0f4e5433"
+    },
+    "JacobsthalPlate": {
+      "path": "src/JacobsthalPlate.lean",
+      "sha256": "fe8b21038305faaa3d97ebd8f4dfb4df94563def95751cf6d185316c72f77bf8",
+      "normalized_sha256": "fe8b21038305faaa3d97ebd8f4dfb4df94563def95751cf6d185316c72f77bf8"
+    },
+    "JacobsthalPlatePoints": {
+      "path": "src/JacobsthalPlatePoints.lean",
+      "sha256": "bd0b6c687faa544e4f3497bdd634f962e77be727f9d64078d399bb07ce14c319",
+      "normalized_sha256": "bd0b6c687faa544e4f3497bdd634f962e77be727f9d64078d399bb07ce14c319"
+    },
+    "JacobsthalPlayed": {
+      "path": "src/JacobsthalPlayed.lean",
+      "sha256": "189770780c655d8f9c2cc718270d66f9a4d182cd4d9ed25b82c7a6e6ad2f24ea",
+      "normalized_sha256": "189770780c655d8f9c2cc718270d66f9a4d182cd4d9ed25b82c7a6e6ad2f24ea"
+    },
+    "JacobsthalPointCost": {
+      "path": "src/JacobsthalPointCost.lean",
+      "sha256": "8f57d7b4d42cd4207d1360f6dd1075c14374491ff86700dd94871b7b115c2b9c",
+      "normalized_sha256": "8f57d7b4d42cd4207d1360f6dd1075c14374491ff86700dd94871b7b115c2b9c"
+    },
+    "JacobsthalPositiveBlocks": {
+      "path": "src/JacobsthalPositiveBlocks.lean",
+      "sha256": "e3682a5e69714538bf1cc259e40a24731507c09df68f8ff6c42942776a181c82",
+      "normalized_sha256": "e3682a5e69714538bf1cc259e40a24731507c09df68f8ff6c42942776a181c82"
+    },
+    "JacobsthalPrefix": {
+      "path": "src/JacobsthalPrefix.lean",
+      "sha256": "fbbcde47bfedc83bc78bb2843723df42adea37c2a5f251ef1a7645acc444190a",
+      "normalized_sha256": "fbbcde47bfedc83bc78bb2843723df42adea37c2a5f251ef1a7645acc444190a"
+    },
+    "JacobsthalPrimeBlocks": {
+      "path": "src/JacobsthalPrimeBlocks.lean",
+      "sha256": "26155a2ddea175f10f1d77d3a0796de03952f97f6236b54647b873e04dc018f9",
+      "normalized_sha256": "26155a2ddea175f10f1d77d3a0796de03952f97f6236b54647b873e04dc018f9"
+    },
+    "JacobsthalPrimeSupply": {
+      "path": "src/JacobsthalPrimeSupply.lean",
+      "sha256": "59eabe6ebd853b20e53eb3c01effee5fa984853c73ae4622d35407c866dce292",
+      "normalized_sha256": "59eabe6ebd853b20e53eb3c01effee5fa984853c73ae4622d35407c866dce292"
+    },
+    "JacobsthalPrimeWindow": {
+      "path": "src/JacobsthalPrimeWindow.lean",
+      "sha256": "89c7475beb7922d62262a80480e5b92d8b4fabf382789ffacea07301ce7ea7f6",
+      "normalized_sha256": "89c7475beb7922d62262a80480e5b92d8b4fabf382789ffacea07301ce7ea7f6"
+    },
+    "JacobsthalProductTail": {
+      "path": "src/JacobsthalProductTail.lean",
+      "sha256": "f522cba5665ea64595ee6faa756d4ab8f434f4b8003048e1fa03f52f25ccf107",
+      "normalized_sha256": "f522cba5665ea64595ee6faa756d4ab8f434f4b8003048e1fa03f52f25ccf107"
+    },
+    "JacobsthalProgression": {
+      "path": "src/JacobsthalProgression.lean",
+      "sha256": "c3987c04fdf7711261bc1751067dabf5c79821517607c065f94ccc5017056014",
+      "normalized_sha256": "c3987c04fdf7711261bc1751067dabf5c79821517607c065f94ccc5017056014"
+    },
+    "JacobsthalPsiAP": {
+      "path": "src/JacobsthalPsiAP.lean",
+      "sha256": "e83ba82f25d3094536891c0c10c7f4ae114207c8207aa885d8c2f379715acaf7",
+      "normalized_sha256": "e83ba82f25d3094536891c0c10c7f4ae114207c8207aa885d8c2f379715acaf7"
+    },
+    "JacobsthalPsiAverage": {
+      "path": "src/JacobsthalPsiAverage.lean",
+      "sha256": "d3431c6ee6b948a32ca0dcf21c3b1c92ad78211af916a801d9f3675bf92f451b",
+      "normalized_sha256": "d3431c6ee6b948a32ca0dcf21c3b1c92ad78211af916a801d9f3675bf92f451b"
+    },
+    "JacobsthalPullback": {
+      "path": "src/JacobsthalPullback.lean",
+      "sha256": "457636f742769dedd66d53485a18b11058f9a11cade401c0335f1924028cdbd6",
+      "normalized_sha256": "457636f742769dedd66d53485a18b11058f9a11cade401c0335f1924028cdbd6"
+    },
+    "JacobsthalQuadrature": {
+      "path": "src/JacobsthalQuadrature.lean",
+      "sha256": "d0114cabb43a1b6925239ae3756601af4217d963970c4b588542b93757ff6ca4",
+      "normalized_sha256": "d0114cabb43a1b6925239ae3756601af4217d963970c4b588542b93757ff6ca4"
+    },
+    "JacobsthalRadical": {
+      "path": "src/JacobsthalRadical.lean",
+      "sha256": "66e2ce70b6ca30e50e71f15095df44f7fa6ab22e7ba975345819861bf92bfa96",
+      "normalized_sha256": "66e2ce70b6ca30e50e71f15095df44f7fa6ab22e7ba975345819861bf92bfa96"
+    },
+    "JacobsthalRange": {
+      "path": "src/JacobsthalRange.lean",
+      "sha256": "c927a47934f46706a5560317650cdf9232f03d85b65d061ccfd5c5178dc14211",
+      "normalized_sha256": "c927a47934f46706a5560317650cdf9232f03d85b65d061ccfd5c5178dc14211"
+    },
+    "JacobsthalRecolor": {
+      "path": "src/JacobsthalRecolor.lean",
+      "sha256": "ecc3b52cf394b11b713ede4559abce0dbe761d27919de22f5d27e6036d2c9953",
+      "normalized_sha256": "ecc3b52cf394b11b713ede4559abce0dbe761d27919de22f5d27e6036d2c9953"
+    },
+    "JacobsthalRecord": {
+      "path": "src/JacobsthalRecord.lean",
+      "sha256": "fded5d8eef8e67008d255fbb90251f928ccc1a570310aba0ca0f58491964b6a3",
+      "normalized_sha256": "fded5d8eef8e67008d255fbb90251f928ccc1a570310aba0ca0f58491964b6a3"
+    },
+    "JacobsthalReduced": {
+      "path": "src/JacobsthalReduced.lean",
+      "sha256": "43aca48d60bb560165e9b5218f047325b848f1057700c179a79a67afbf738c50",
+      "normalized_sha256": "43aca48d60bb560165e9b5218f047325b848f1057700c179a79a67afbf738c50"
+    },
+    "JacobsthalRegularity": {
+      "path": "src/JacobsthalRegularity.lean",
+      "sha256": "3e068babac712b1082e5b0a6f8429b3110344483af582299798e7555b7f5118a",
+      "normalized_sha256": "3e068babac712b1082e5b0a6f8429b3110344483af582299798e7555b7f5118a"
+    },
+    "JacobsthalReplace": {
+      "path": "src/JacobsthalReplace.lean",
+      "sha256": "dd43d5c08d621aacc5226425621d5cedb5f9bac0c22a3e1449f9cd33a7add5aa",
+      "normalized_sha256": "dd43d5c08d621aacc5226425621d5cedb5f9bac0c22a3e1449f9cd33a7add5aa"
+    },
+    "JacobsthalResolution": {
+      "path": "src/JacobsthalResolution.lean",
+      "sha256": "1e56bdaf6a978b88a3c38ebad4486649264f7d03b23623a1dd2b71ab51886af5",
+      "normalized_sha256": "1e56bdaf6a978b88a3c38ebad4486649264f7d03b23623a1dd2b71ab51886af5"
+    },
+    "JacobsthalRetained": {
+      "path": "src/JacobsthalRetained.lean",
+      "sha256": "955acdca944b922200e49516dc3f3a18fac5a25658deff6363821348ec59fc31",
+      "normalized_sha256": "955acdca944b922200e49516dc3f3a18fac5a25658deff6363821348ec59fc31"
+    },
+    "JacobsthalReturn": {
+      "path": "src/JacobsthalReturn.lean",
+      "sha256": "bf6ac21c350dfb4189e63e0a56af9fee015b5c0e2abfc314bb6300771530ba25",
+      "normalized_sha256": "bf6ac21c350dfb4189e63e0a56af9fee015b5c0e2abfc314bb6300771530ba25"
+    },
+    "JacobsthalReturnLaw": {
+      "path": "src/JacobsthalReturnLaw.lean",
+      "sha256": "7b1915456fc15f98c6e2809eefae42c0c0ca1daed6d2ab09a3dee01fd2f1d8c2",
+      "normalized_sha256": "7b1915456fc15f98c6e2809eefae42c0c0ca1daed6d2ab09a3dee01fd2f1d8c2"
+    },
+    "JacobsthalRho": {
+      "path": "src/JacobsthalRho.lean",
+      "sha256": "8e39e5952486c9583ebb8e403ef71e6fab69fb512c93378ce8db9bbacea2d027",
+      "normalized_sha256": "8e39e5952486c9583ebb8e403ef71e6fab69fb512c93378ce8db9bbacea2d027"
+    },
+    "JacobsthalRoot": {
+      "path": "src/JacobsthalRoot.lean",
+      "sha256": "9e9481aa9e252a1a5be0270db431214ab2e521eb8e25206a14cc4019f9cbc524",
+      "normalized_sha256": "9e9481aa9e252a1a5be0270db431214ab2e521eb8e25206a14cc4019f9cbc524"
+    },
+    "JacobsthalRootAccess": {
+      "path": "src/JacobsthalRootAccess.lean",
+      "sha256": "a65deef0eeb714529068fcd457de8c53f828d3a30a8ce646705a12535e107181",
+      "normalized_sha256": "a65deef0eeb714529068fcd457de8c53f828d3a30a8ce646705a12535e107181"
+    },
+    "JacobsthalRootMean": {
+      "path": "src/JacobsthalRootMean.lean",
+      "sha256": "5d3a159ac788b02bed9d60b91b0fef9f64c107120bb4b03c0ef634273fb6fe24",
+      "normalized_sha256": "5d3a159ac788b02bed9d60b91b0fef9f64c107120bb4b03c0ef634273fb6fe24"
+    },
+    "JacobsthalRoutes": {
+      "path": "src/JacobsthalRoutes.lean",
+      "sha256": "75b3ffcb7f8940a444f93ec76cfcf859ecda80afa05ebba1780ab671bafc21ab",
+      "normalized_sha256": "75b3ffcb7f8940a444f93ec76cfcf859ecda80afa05ebba1780ab671bafc21ab"
+    },
+    "JacobsthalRowCost": {
+      "path": "src/JacobsthalRowCost.lean",
+      "sha256": "c92057b4e77e0d014c129c92833d2fd5a154b8ead497df23e08b624c38ca6714",
+      "normalized_sha256": "c92057b4e77e0d014c129c92833d2fd5a154b8ead497df23e08b624c38ca6714"
+    },
+    "JacobsthalSampleList": {
+      "path": "src/JacobsthalSampleList.lean",
+      "sha256": "621d158600310bef427f0e83c77faa8b5bdb1552c950b68932bf11190d444442",
+      "normalized_sha256": "621d158600310bef427f0e83c77faa8b5bdb1552c950b68932bf11190d444442"
+    },
+    "JacobsthalSamplePaths": {
+      "path": "src/JacobsthalSamplePaths.lean",
+      "sha256": "db4ff83af6815494428b81d6674aaa2eb2a84f8e1fd6d180197b65d4141aea88",
+      "normalized_sha256": "db4ff83af6815494428b81d6674aaa2eb2a84f8e1fd6d180197b65d4141aea88"
+    },
+    "JacobsthalSampleRow": {
+      "path": "src/JacobsthalSampleRow.lean",
+      "sha256": "fc9a3c3571c41235fab08497cc80a6d3abc34c3549819f0616ba224d1a85e1b0",
+      "normalized_sha256": "fc9a3c3571c41235fab08497cc80a6d3abc34c3549819f0616ba224d1a85e1b0"
+    },
+    "JacobsthalSamples": {
+      "path": "src/JacobsthalSamples.lean",
+      "sha256": "52d9465a07b0f685ecd74b1493dfba07d04093c0c6876a80c7e1482a9104674a",
+      "normalized_sha256": "52d9465a07b0f685ecd74b1493dfba07d04093c0c6876a80c7e1482a9104674a"
+    },
+    "JacobsthalSampling": {
+      "path": "src/JacobsthalSampling.lean",
+      "sha256": "fe8a8ec99626b7d1c34cd022b1f755b92c9c67a44a417b605fb153ed032185d1",
+      "normalized_sha256": "fe8a8ec99626b7d1c34cd022b1f755b92c9c67a44a417b605fb153ed032185d1"
+    },
+    "JacobsthalSavings": {
+      "path": "src/JacobsthalSavings.lean",
+      "sha256": "ba0fa31dd6ef1ba90b9349119bf3f532477ba7601e958d3490b5f19e3c6a9f7b",
+      "normalized_sha256": "ba0fa31dd6ef1ba90b9349119bf3f532477ba7601e958d3490b5f19e3c6a9f7b"
+    },
+    "JacobsthalScaleStep": {
+      "path": "src/JacobsthalScaleStep.lean",
+      "sha256": "4c773eb89333909a3e1a1a0fb3bbe6e56c0e46a3558c0bdea9c127605535f001",
+      "normalized_sha256": "4c773eb89333909a3e1a1a0fb3bbe6e56c0e46a3558c0bdea9c127605535f001"
+    },
+    "JacobsthalScaled": {
+      "path": "src/JacobsthalScaled.lean",
+      "sha256": "2a6dde0ff8be93a7f681b088a537d154c56c2f2d3d64cc692844970a383e34dd",
+      "normalized_sha256": "2a6dde0ff8be93a7f681b088a537d154c56c2f2d3d64cc692844970a383e34dd"
+    },
+    "JacobsthalScales": {
+      "path": "src/JacobsthalScales.lean",
+      "sha256": "6279a007d9b54b03d7d75fe5e22dcf4915bbf808d17d4d75063585f699f42ad0",
+      "normalized_sha256": "6279a007d9b54b03d7d75fe5e22dcf4915bbf808d17d4d75063585f699f42ad0"
+    },
+    "JacobsthalScarcity": {
+      "path": "src/JacobsthalScarcity.lean",
+      "sha256": "ab2d60ae039db583153c9c2820912b88872b128cc0df025fb31a4765a54b45a5",
+      "normalized_sha256": "ab2d60ae039db583153c9c2820912b88872b128cc0df025fb31a4765a54b45a5"
+    },
+    "JacobsthalSchedule": {
+      "path": "src/JacobsthalSchedule.lean",
+      "sha256": "b6933489db60be81376e4e97299a300f22fb7a8fa03ccb00252f2d11fa153c6f",
+      "normalized_sha256": "b6933489db60be81376e4e97299a300f22fb7a8fa03ccb00252f2d11fa153c6f"
+    },
+    "JacobsthalScheduled": {
+      "path": "src/JacobsthalScheduled.lean",
+      "sha256": "788eca535a86ef150b379ee59fe697c04d3471de019e239ffeb97de1f06809e2",
+      "normalized_sha256": "788eca535a86ef150b379ee59fe697c04d3471de019e239ffeb97de1f06809e2"
+    },
+    "JacobsthalScore": {
+      "path": "src/JacobsthalScore.lean",
+      "sha256": "d45fb87f57d01ee20bb16e7ba443e0bdd538553d490b6f1d5c0e40df0b109120",
+      "normalized_sha256": "d45fb87f57d01ee20bb16e7ba443e0bdd538553d490b6f1d5c0e40df0b109120"
+    },
+    "JacobsthalShortVector": {
+      "path": "src/JacobsthalShortVector.lean",
+      "sha256": "0f4c0aed5212f232a6d98bf2f6cefebff35b5fe8ac911547b0164c8d740e6301",
+      "normalized_sha256": "0f4c0aed5212f232a6d98bf2f6cefebff35b5fe8ac911547b0164c8d740e6301"
+    },
+    "JacobsthalSieve": {
+      "path": "src/JacobsthalSieve.lean",
+      "sha256": "11c01ed5b463aaa0da3be7875c553c9af58bd9e6b78f14cb608c75d0e4dc3ef9",
+      "normalized_sha256": "11c01ed5b463aaa0da3be7875c553c9af58bd9e6b78f14cb608c75d0e4dc3ef9"
+    },
+    "JacobsthalSignal": {
+      "path": "src/JacobsthalSignal.lean",
+      "sha256": "9f07aae7ee0998fc34c9bc7cf11ed07dadfc988793fc3f9d6c8c40f74a4cfcd2",
+      "normalized_sha256": "9f07aae7ee0998fc34c9bc7cf11ed07dadfc988793fc3f9d6c8c40f74a4cfcd2"
+    },
+    "JacobsthalSignalPaths": {
+      "path": "src/JacobsthalSignalPaths.lean",
+      "sha256": "71adfc2d65e610d7282b0507d7d7cc645b93464c8975ac4ed8ca29d2fa6b1912",
+      "normalized_sha256": "71adfc2d65e610d7282b0507d7d7cc645b93464c8975ac4ed8ca29d2fa6b1912"
+    },
+    "JacobsthalSigned": {
+      "path": "src/JacobsthalSigned.lean",
+      "sha256": "fc6ec4acee9160831edd9fb92b489cf2c1188c4f43f2980a1cec738d84ab5c53",
+      "normalized_sha256": "fc6ec4acee9160831edd9fb92b489cf2c1188c4f43f2980a1cec738d84ab5c53"
+    },
+    "JacobsthalSkip": {
+      "path": "src/JacobsthalSkip.lean",
+      "sha256": "f5c71819cd7650f3a8f91502d45ce295b3d2657b9752dd1b704a616bf5f439b4",
+      "normalized_sha256": "f5c71819cd7650f3a8f91502d45ce295b3d2657b9752dd1b704a616bf5f439b4"
+    },
+    "JacobsthalSlabMass": {
+      "path": "src/JacobsthalSlabMass.lean",
+      "sha256": "c935328d1b5c30f03c942f7b5b708d06bbb5bf33d09ea5d8aff5c1f99840d8d0",
+      "normalized_sha256": "c935328d1b5c30f03c942f7b5b708d06bbb5bf33d09ea5d8aff5c1f99840d8d0"
+    },
+    "JacobsthalSlice": {
+      "path": "src/JacobsthalSlice.lean",
+      "sha256": "5abade137e0082e9c3a51b9149d93fc4a57872102ec5d03087e17e2a3ff8a96c",
+      "normalized_sha256": "5abade137e0082e9c3a51b9149d93fc4a57872102ec5d03087e17e2a3ff8a96c"
+    },
+    "JacobsthalSlope": {
+      "path": "src/JacobsthalSlope.lean",
+      "sha256": "dcca7882ebc9999c05d717427ada2b62b0b4801879a5f09bcbb8bf7aa1ccd1a1",
+      "normalized_sha256": "dcca7882ebc9999c05d717427ada2b62b0b4801879a5f09bcbb8bf7aa1ccd1a1"
+    },
+    "JacobsthalSlopeError": {
+      "path": "src/JacobsthalSlopeError.lean",
+      "sha256": "d4d5de1f8539833da9586ef3cb7a40df124d6908383f91af4a1169de05597b1b",
+      "normalized_sha256": "d4d5de1f8539833da9586ef3cb7a40df124d6908383f91af4a1169de05597b1b"
+    },
+    "JacobsthalSlots": {
+      "path": "src/JacobsthalSlots.lean",
+      "sha256": "877b472c815e9aaf5efefa5c50d2dd834e3731d59de56045114ce6a7027c4989",
+      "normalized_sha256": "877b472c815e9aaf5efefa5c50d2dd834e3731d59de56045114ce6a7027c4989"
+    },
+    "JacobsthalSmallBand": {
+      "path": "src/JacobsthalSmallBand.lean",
+      "sha256": "17cf61d126a19dcf0b87e430169cdde208e3b4ebeb8dbbc4a5ae2727b5666bae",
+      "normalized_sha256": "17cf61d126a19dcf0b87e430169cdde208e3b4ebeb8dbbc4a5ae2727b5666bae"
+    },
+    "JacobsthalSpaced": {
+      "path": "src/JacobsthalSpaced.lean",
+      "sha256": "1f9be59b69b30c76e182eb646e2a6e06f5f41ef7b2372eab66b02274a888ad47",
+      "normalized_sha256": "1f9be59b69b30c76e182eb646e2a6e06f5f41ef7b2372eab66b02274a888ad47"
+    },
+    "JacobsthalSpan": {
+      "path": "src/JacobsthalSpan.lean",
+      "sha256": "c6c41560a6794aed641d2cd7d9f83dc3d457031dd3301d33ced4a2f582f0d383",
+      "normalized_sha256": "c6c41560a6794aed641d2cd7d9f83dc3d457031dd3301d33ced4a2f582f0d383"
+    },
+    "JacobsthalSparsePaths": {
+      "path": "src/JacobsthalSparsePaths.lean",
+      "sha256": "037ea3267d600bf68a6e2bd9d609fe9b199520b81ccf0344f580d6edf3e58c01",
+      "normalized_sha256": "037ea3267d600bf68a6e2bd9d609fe9b199520b81ccf0344f580d6edf3e58c01"
+    },
+    "JacobsthalSplitBand": {
+      "path": "src/JacobsthalSplitBand.lean",
+      "sha256": "08a0811cc2017f8f0fbd7ef36af3d7cf55e0f9736e9ff6f70209da912a586309",
+      "normalized_sha256": "08a0811cc2017f8f0fbd7ef36af3d7cf55e0f9736e9ff6f70209da912a586309"
+    },
+    "JacobsthalSquare": {
+      "path": "src/JacobsthalSquare.lean",
+      "sha256": "554d561aa591f600a5647d5ec13878b4011b37e5bf12b8155cc7743509512eb7",
+      "normalized_sha256": "554d561aa591f600a5647d5ec13878b4011b37e5bf12b8155cc7743509512eb7"
+    },
+    "JacobsthalStamp": {
+      "path": "src/JacobsthalStamp.lean",
+      "sha256": "f2dda5deca8ed47cc0823ecd40a2f75c56362ec1d0fe0122d97b1fd8a576a161",
+      "normalized_sha256": "f2dda5deca8ed47cc0823ecd40a2f75c56362ec1d0fe0122d97b1fd8a576a161"
+    },
+    "JacobsthalStampBounds": {
+      "path": "src/JacobsthalStampBounds.lean",
+      "sha256": "f573cd3b0b2567cf18560b8341d92b38d66aebfdf63b1c39074c256fef2b0e87",
+      "normalized_sha256": "f573cd3b0b2567cf18560b8341d92b38d66aebfdf63b1c39074c256fef2b0e87"
+    },
+    "JacobsthalStopCharge": {
+      "path": "src/JacobsthalStopCharge.lean",
+      "sha256": "13ed5fc00eb4a3ad15b235962c8b086a846ffa23de114df8ac4d8c1076291d97",
+      "normalized_sha256": "13ed5fc00eb4a3ad15b235962c8b086a846ffa23de114df8ac4d8c1076291d97"
+    },
+    "JacobsthalStopMean": {
+      "path": "src/JacobsthalStopMean.lean",
+      "sha256": "11faad86dbe34f3f9e7b1c3f53924e956930a38a2c470c2f65c5248c1407cc1f",
+      "normalized_sha256": "11faad86dbe34f3f9e7b1c3f53924e956930a38a2c470c2f65c5248c1407cc1f"
+    },
+    "JacobsthalStopPath": {
+      "path": "src/JacobsthalStopPath.lean",
+      "sha256": "f41622561f11bf336764c9057ef8367847606421424a779799738f615c73d389",
+      "normalized_sha256": "f41622561f11bf336764c9057ef8367847606421424a779799738f615c73d389"
+    },
+    "JacobsthalStopRow": {
+      "path": "src/JacobsthalStopRow.lean",
+      "sha256": "f16ebbd653e407716db6030320cb2931c5014400e454d7832edea6d0c610e75b",
+      "normalized_sha256": "f16ebbd653e407716db6030320cb2931c5014400e454d7832edea6d0c610e75b"
+    },
+    "JacobsthalStopTail": {
+      "path": "src/JacobsthalStopTail.lean",
+      "sha256": "6c97b0220f923e90d4dd3d8126c9e392f8576a0b9630a393da221f0ba6830700",
+      "normalized_sha256": "6c97b0220f923e90d4dd3d8126c9e392f8576a0b9630a393da221f0ba6830700"
+    },
+    "JacobsthalStrongProduct": {
+      "path": "src/JacobsthalStrongProduct.lean",
+      "sha256": "a7366b643ece142b2ad72aca9515408ae75b0711cee172389536b4197884f4d4",
+      "normalized_sha256": "a7366b643ece142b2ad72aca9515408ae75b0711cee172389536b4197884f4d4"
+    },
+    "JacobsthalSuffix": {
+      "path": "src/JacobsthalSuffix.lean",
+      "sha256": "d52ced86b65d600ddd3c4352fc74713bd006126cae9225f2add2ec4732eb555e",
+      "normalized_sha256": "d52ced86b65d600ddd3c4352fc74713bd006126cae9225f2add2ec4732eb555e"
+    },
+    "JacobsthalSupport": {
+      "path": "src/JacobsthalSupport.lean",
+      "sha256": "c3e0fb40b322998b47f0877a2c4e05c7a53f59f6426295409666bf9699a00b56",
+      "normalized_sha256": "c3e0fb40b322998b47f0877a2c4e05c7a53f59f6426295409666bf9699a00b56"
+    },
+    "JacobsthalSylvesterDegree": {
+      "path": "src/JacobsthalSylvesterDegree.lean",
+      "sha256": "1285d2fb74c3655ddf8003199194010201d6646719e6aca9d02d1a1dbdfcdfc9",
+      "normalized_sha256": "1285d2fb74c3655ddf8003199194010201d6646719e6aca9d02d1a1dbdfcdfc9"
+    },
+    "JacobsthalSylvesterNonzero": {
+      "path": "src/JacobsthalSylvesterNonzero.lean",
+      "sha256": "95da5e243888f64fb1a7f698d482e9054c8c96ac45ee0ab091ec37a2837276f3",
+      "normalized_sha256": "95da5e243888f64fb1a7f698d482e9054c8c96ac45ee0ab091ec37a2837276f3"
+    },
+    "JacobsthalSynchronized": {
+      "path": "src/JacobsthalSynchronized.lean",
+      "sha256": "fc5a89f99eda3b59b49a103c9612e868ebcb9a31a4ee9ad63243ba56b277c101",
+      "normalized_sha256": "fc5a89f99eda3b59b49a103c9612e868ebcb9a31a4ee9ad63243ba56b277c101"
+    },
+    "JacobsthalTailSplit": {
+      "path": "src/JacobsthalTailSplit.lean",
+      "sha256": "0711ad8e46dbfea3fe86cb5e0083698bc4497b3709ef15e63aa7c25ee6e30d13",
+      "normalized_sha256": "0711ad8e46dbfea3fe86cb5e0083698bc4497b3709ef15e63aa7c25ee6e30d13"
+    },
+    "JacobsthalTerminal": {
+      "path": "src/JacobsthalTerminal.lean",
+      "sha256": "2b101b13fdd43dbb35c7708a214ea1e4ed021c7e339422d0820e87504b1ce041",
+      "normalized_sha256": "2b101b13fdd43dbb35c7708a214ea1e4ed021c7e339422d0820e87504b1ce041"
+    },
+    "JacobsthalThetaInterval": {
+      "path": "src/JacobsthalThetaInterval.lean",
+      "sha256": "6405ac33df96364ff14e7ae6fcb82301d1e00e1868e747520d5fa81a630b5dc0",
+      "normalized_sha256": "6405ac33df96364ff14e7ae6fcb82301d1e00e1868e747520d5fa81a630b5dc0"
+    },
+    "JacobsthalThinBand": {
+      "path": "src/JacobsthalThinBand.lean",
+      "sha256": "37b653fdefb432d9c8c718da30f70f92cbb38d7ec132849750b803d51ab069c0",
+      "normalized_sha256": "37b653fdefb432d9c8c718da30f70f92cbb38d7ec132849750b803d51ab069c0"
+    },
+    "JacobsthalTilt": {
+      "path": "src/JacobsthalTilt.lean",
+      "sha256": "deaab8680cb0d72266a4ba258e1d61e7f0bf7449f314681a6a216607fa550044",
+      "normalized_sha256": "deaab8680cb0d72266a4ba258e1d61e7f0bf7449f314681a6a216607fa550044"
+    },
+    "JacobsthalTouchRow": {
+      "path": "src/JacobsthalTouchRow.lean",
+      "sha256": "a8e9131595deee1e7bc2baf534f0e8646dc215b7a45d599eadb0fd3d5c690f29",
+      "normalized_sha256": "a8e9131595deee1e7bc2baf534f0e8646dc215b7a45d599eadb0fd3d5c690f29"
+    },
+    "JacobsthalTouchSupply": {
+      "path": "src/JacobsthalTouchSupply.lean",
+      "sha256": "56be10311ce33ee63f83969863ca30f18355cbd9db4c380095e4dfe375bb7b2c",
+      "normalized_sha256": "56be10311ce33ee63f83969863ca30f18355cbd9db4c380095e4dfe375bb7b2c"
+    },
+    "JacobsthalTransition": {
+      "path": "src/JacobsthalTransition.lean",
+      "sha256": "a94315d682a33ee102f23574d756896d50aa87798bc3b719ee4f2d184ab00555",
+      "normalized_sha256": "a94315d682a33ee102f23574d756896d50aa87798bc3b719ee4f2d184ab00555"
+    },
+    "JacobsthalTranslate": {
+      "path": "src/JacobsthalTranslate.lean",
+      "sha256": "e70e12901f519346977a8ca6696b70a4482b7af19065db2d58e73ca11c2fd597",
+      "normalized_sha256": "e70e12901f519346977a8ca6696b70a4482b7af19065db2d58e73ca11c2fd597"
+    },
+    "JacobsthalTrigger": {
+      "path": "src/JacobsthalTrigger.lean",
+      "sha256": "e0f38f7dbaed8a8f969546f9975d4d216dd3ea3059294064f724ee19baaca3fa",
+      "normalized_sha256": "e0f38f7dbaed8a8f969546f9975d4d216dd3ea3059294064f724ee19baaca3fa"
+    },
+    "JacobsthalTrim": {
+      "path": "src/JacobsthalTrim.lean",
+      "sha256": "4d8c907f3072b1c198ffc4fb6f17565f4e01987bc9b7b0b6baf5e571a4d1fdc4",
+      "normalized_sha256": "4d8c907f3072b1c198ffc4fb6f17565f4e01987bc9b7b0b6baf5e571a4d1fdc4"
+    },
+    "JacobsthalTruncate": {
+      "path": "src/JacobsthalTruncate.lean",
+      "sha256": "b08006011664b650eb4fa404f322043fe9d7be9295bfd9974e3a6626f616a4af",
+      "normalized_sha256": "b08006011664b650eb4fa404f322043fe9d7be9295bfd9974e3a6626f616a4af"
+    },
+    "JacobsthalTupleCost": {
+      "path": "src/JacobsthalTupleCost.lean",
+      "sha256": "daabcf22c60a87a09791645c3cdc600079f79fb937a34b7c21d6588043976e06",
+      "normalized_sha256": "daabcf22c60a87a09791645c3cdc600079f79fb937a34b7c21d6588043976e06"
+    },
+    "JacobsthalTwoLeaf": {
+      "path": "src/JacobsthalTwoLeaf.lean",
+      "sha256": "02d9ca1981e0093be41015565d3a449b045e15e779f3de5cd8faab3f9c5a4546",
+      "normalized_sha256": "02d9ca1981e0093be41015565d3a449b045e15e779f3de5cd8faab3f9c5a4546"
+    },
+    "JacobsthalUniversalCover": {
+      "path": "src/JacobsthalUniversalCover.lean",
+      "sha256": "4ddeb387b71ac41b300659a7a69f87962f3e97ee309ac71bda9821332f2fd347",
+      "normalized_sha256": "4ddeb387b71ac41b300659a7a69f87962f3e97ee309ac71bda9821332f2fd347"
+    },
+    "JacobsthalUnweight": {
+      "path": "src/JacobsthalUnweight.lean",
+      "sha256": "a484781b9027bf36b7901866e31d9b3328d47a55a4a540ce073a93d34128b1e7",
+      "normalized_sha256": "a484781b9027bf36b7901866e31d9b3328d47a55a4a540ce073a93d34128b1e7"
+    },
+    "JacobsthalVisitPotential": {
+      "path": "src/JacobsthalVisitPotential.lean",
+      "sha256": "7786b1cb84117106f242f9826ebb1e790813f50f9b04fec4399e0409f8668439",
+      "normalized_sha256": "7786b1cb84117106f242f9826ebb1e790813f50f9b04fec4399e0409f8668439"
+    },
+    "JacobsthalVisitSum": {
+      "path": "src/JacobsthalVisitSum.lean",
+      "sha256": "8dea96d43bac2fe6a1db198c76dbc1413e0a4257869ca285d97a5fc7ced74fec",
+      "normalized_sha256": "8dea96d43bac2fe6a1db198c76dbc1413e0a4257869ca285d97a5fc7ced74fec"
+    },
+    "JacobsthalWeighted": {
+      "path": "src/JacobsthalWeighted.lean",
+      "sha256": "876f55eb738ac4931fbc309c3afd0165fe13734c35210b8e4a1ef1e570bda119",
+      "normalized_sha256": "876f55eb738ac4931fbc309c3afd0165fe13734c35210b8e4a1ef1e570bda119"
+    },
+    "JacobsthalWord": {
+      "path": "src/JacobsthalWord.lean",
+      "sha256": "1e469747e14c50ef2106a5b67253f06de2758ded5cf28eb58ebb01da2394eedb",
+      "normalized_sha256": "1e469747e14c50ef2106a5b67253f06de2758ded5cf28eb58ebb01da2394eedb"
+    },
+    "JacobsthalZeroMass": {
+      "path": "src/JacobsthalZeroMass.lean",
+      "sha256": "de34c868e28ecc971556a831ffa652fe7baf5a30ebb80f5523915ea7114c9681",
+      "normalized_sha256": "de34c868e28ecc971556a831ffa652fe7baf5a30ebb80f5523915ea7114c9681"
+    }
+  }
+}

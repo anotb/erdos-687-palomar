@@ -1,82 +1,116 @@
 version: "v0.4"
 project:
-  name: A logarithmic gain for unrestricted prime coverings
+  name: "Uniform survivor counts for prime coverings and Jacobsthal's function"
   description: >-
-    Let Y(x) be the longest interval covered by choosing one residue class for
-    each prime up to x. We prove Y(x) = O(x²/(log x)^(2+1/8)). For positive
-    integers with at most k distinct prime factors, the maximal Jacobsthal
-    function satisfies h(k) = O(k²/(log k)^(1/8)). Both estimates hold
-    unconditionally as their natural-number arguments tend to infinity.
+    Remove one arbitrary residue class for each prime up to √(y/log y).
+    Uniformly in those choices, at least a constant times
+    y(log log y)²/(log y)² integers in [0,y] remain, for all sufficiently
+    large real y. Thus the ratio of the minimum W_y to the lower scale
+    y log log y/(log y)² of Banks, Ford and Tao tends to infinity.
+    There is also a constant c > 0 such that for every sufficiently large k
+    and every integer m ≥ k² exp(−c(log log k)²), removing one class for
+    each of any k primes, without any limit on their sizes, leaves at least
+    c m(log log m)²/(log m)² integers in [0,m). The proof combines
+    intermediate estimates in xiao-qiu-qiu’s Jacobsthal proof with
+    OpenAI’s Dirichlet nonvanishing theorem. We deduce covering and
+    Jacobsthal bounds at the previously known length scale, and recover
+    both fixed logarithmic bounds from version 1. The near-linear estimate
+    in Erdős 687(iii) remains open.
   authors: [Rahil Banthia]
   responsible_maintainers: [Rahil Banthia]
   license: Apache-2.0
 classification:
   arxiv: [math.NT]
-  msc2020: [11N35, 11N36]
+  msc2020: [11N35, 11N36, 11M20]
 sources:
-  - title: A logarithmic gain for unrestricted prime coverings
+  - title: A quantitative lower bound for the interval sieve of Banks, Ford and Tao
     authors: [Rahil Banthia]
     type: paper
-    id: https://github.com/anotb/erdos-687-log-gain/blob/v0.2.1/note.pdf
+    id: https://github.com/anotb/erdos-687-log-gain/blob/f2f0c90ef8c36b236fac19b05d9eff248c012b10/survivors/quantitative/paper/rate.pdf
     relationship: formalizes
-  - title: A quadratic bound for Jacobsthal's function
-    authors: [OpenAI]
-    type: paper
-    id: https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf
-    relationship: adapts
-    note: The quantitative survivor argument in Theorem 1.2 supplies the initial count.
+    note: Theorems (1)–(3) give the minimum, the larger cutoff and the count for arbitrary prime sets.
   - title: Large prime gaps and probabilistic models
     authors: [William Banks, Kevin Ford, Terence Tao]
     type: paper
     id: https://doi.org/10.1007/s00222-023-01199-0
     relationship: adapts
-    note: Section 2.3 estimates the number removed by each subsequent prime class.
-related_formalizations:
-  - id: https://github.com/anotb/erdos-687-log-gain/tree/v0.2.0/lean434
+    note: The minimum follows (1.11). The lower estimate improves the lower side of (1.12), addressing question 1 in section 1.7.
+  - title: An effective superlogarithmic saving for Jacobsthal’s function
+    type: paper
+    id: https://github.com/xiao-qiu-qiu/jacobsthal-superlogarithmic-lean/blob/48cf4ece9f334a68ddf817efcdada2e2bf14b989/paper/effective_h2_paper.pdf
     relationship: adapts
     note: >-
-      Original Lean 4.34.1 proofs of the two bounds (imported from release v0.2.0;
-      unchanged in v0.2.1). JacobsthalLogGain/ is the same code with module-system headers
-      and two proof-step updates for Mathlib 065356127.
-  - id: https://github.com/openai/math/tree/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/lean/OAI/NumberTheory/Jacobsthal
-    relationship: builds-on
-    note: >-
-      Provides the quantitative reference count and the associated sieving and asymptotic
-      estimates. The 841-module import closure used by the proof is included in deps/,
-      ported from these original sources to the Lean module system for Lean v4.35.0-rc2;
-      deps/README.md lists every change, none of which alters a statement.
-  - id: https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/blob/c39a751132c88b6e8080b74c74023fd95b3d8be0/PrimeNumberTheoremAnd/BrunTitchmarsh.lean
-    relationship: builds-on
-    note: Arend Mellendijk's adjustable Selberg bound supplies the estimate on a progression.
-  - id: https://github.com/google-deepmind/formal-conjectures/tree/8f228f29e9b56002251133eb417e1e2019265d63/FormalConjectures/ErdosProblems
-    relationship: adapts
-    note: Problems 687 and 970 supply the covering and signed-interval definitions.
-  - id: https://github.com/30k30/scholia/tree/b072c89c3edac06521868e32cc15b2bc91bd8533/erdos-687
+      The December 15 release by GitHub user xiao-qiu-qiu gives the length
+      scale for a complete covering. We apply its centre and layer estimates
+      to partial coverings and count the points left uncovered. No priority
+      for the length scale or the resulting count is claimed.
+  - title: Nonvanishing of Dirichlet L-functions to the right of seven eighths
+    authors: [OpenAI]
+    type: other
+    id: https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/DirichletL/Nonvanishing.lean
     relationship: other
-    note: >-
-      H. J. van Veen deduced Y(x) = O(x²/((log x)²(log log x)²)) from OpenAI's Jacobsthal
-      bound via the Chinese remainder theorem and formalized Y(x) = o(x²) in Lean.
+    note: A proved analytic input. It rules out the real zero forced by a sparse initial layer.
+  - title: A logarithmic gain for unrestricted prime coverings
+    authors: [Rahil Banthia]
+    type: paper
+    id: https://github.com/anotb/erdos-687-log-gain/blob/v0.2.1/note.pdf
+    relationship: adapts
+    note: We retain both statements and derive them from the stronger estimates by a different argument.
+  - title: Arbitrary logarithmic savings for prime coverings and Jacobsthal’s function
+    authors: [Hoonseok Yoon]
+    type: paper
+    id: https://doi.org/10.5281/zenodo.25373124
+    relationship: background
+    note: Gives every fixed logarithmic saving and a uniform survivor estimate. The separate proof using Yoon’s sieve is outside this submission.
+related_formalizations:
+  - id: https://github.com/anotb/erdos-687-log-gain/tree/f2f0c90ef8c36b236fac19b05d9eff248c012b10/survivors/quantitative
+    relationship: adapts
+    note: Our original Lean 4.34.1 proof of all three counts. We port it to the module system and add covering and Jacobsthal consequences.
+  - id: https://github.com/anotb/erdos-687-palomar/tree/448df91424da4b0908348bfaa4b92a6275d7cfb0
+    relationship: adapts
+    note: Version 1 supplies four definitions and the two fixed logarithmic statements, with their names unchanged.
+  - id: https://github.com/xiao-qiu-qiu/jacobsthal-superlogarithmic-lean/tree/48cf4ece9f334a68ddf817efcdada2e2bf14b989/lean
+    relationship: builds-on
+    note: The selected H2 proof modules and their analytic dependencies are included in h2 with notices, provenance and porting changes.
+  - id: https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/DirichletL
+    relationship: builds-on
+    note: The proof of Dirichlet nonvanishing is included with its selected dependencies under dirichlet.
+  - id: https://github.com/google-deepmind/formal-conjectures/tree/1395422585c3a28bde1474d7229bac59fa253b0c/FormalConjectures/ErdosProblems
+    relationship: adapts
+    note: The interval conventions are those of Erdős problems 687 and 970.
+  - id: https://github.com/hoonseokyoon/prime-coverings/tree/169633a04d66f84de6bec4fbcf1285be6b6850ad
+    relationship: other
+    note: Comparison with the earlier uniform count. This project does not import that solution.
 status:
-  scope: Both theorems allow arbitrary choices of the covering classes or modulus. The order of growth in Erdős problem 687 remains open.
+  scope: All eight selected statements and the two earlier corollaries are unconditional. No asymptotic formula for W_y or fixed power saving for Y is asserted.
   sorry_count: 0
   sorry_in_definitions: false
   axioms: [propext, Classical.choice, Quot.sound]
 automation:
   methods:
     - method: agent
+      models: [OpenAI GPT 6.3 Astra]
       framework: OpenAI Codex
-      tool_setup: Codex assisted with the derivation, the manuscript, the Lean formalization and the module-system port.
-    - method: agent
-      models: [Anthropic Claude]
-      framework: Claude Code
-      tool_setup: Claude sharpened the numerical constants, formalized the exponent 1/8, regenerated the dependency port from the original sources and prepared this registry package.
+      tool_setup: >-
+        Developed the mathematical deduction, wrote the Lean proofs and
+        manuscript and prepared the dependency ports, comparison and package.
     - method: agent
       models: [Google Gemini 4 Neon]
       framework: Antigravity
-      tool_setup: Gemini refereed the manuscript and the Lean proofs.
-  notes: Rahil Banthia directed the investigation.
+      tool_setup: Reviewed the manuscript for mathematical gaps, scope and readability under the cited inputs.
+  notes: Rahil Banthia directed the project. Earlier contributions and the separate licenses of dependencies are recorded in NOTICE and the provenance documents.
 fidelity:
-  divergences: The manuscript uses the Banks-Ford-Tao progression constant 2 and survivor coefficient 0.127; the Lean proof uses a Selberg sieve bound with constant 2.001 and survivor coefficient 0.1251. Both give exponent 1/8.
+  divergences: >-
+    The source paper counts integers in [0,y] with an inclusive threshold for
+    W_y and in [0,m) with a strict threshold for the larger sieve. The Lean
+    statements preserve those conventions. The covering length uses [1,y]
+    and the Jacobsthal length allows any integer starting point. The earlier
+    logarithmic claims follow as corollaries. The coefficients are existential.
 review:
   status: agent-reviewed
-  notes: The original Lean 4.34.1 proofs have published kernel-checking receipts and transitive axiom reports. Priority and independent human review have not been established.
+  reviewers: [Google Gemini 4 Neon, OpenAI GPT 6.3 Astra]
+  notes: >-
+    Neon checked the mathematical deductions in the source manuscript taking
+    the cited estimates as inputs. Separate Codex checks covered the old and
+    new statements, attribution, dependency changes and the Lean axiom audit.
+    No independent human peer review or priority is claimed.

@@ -1,0 +1,8 @@
+'Jacobsthal.rootSet_omits' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jacobsthal.root_bound_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jacobsthal.EndData.preliminary_bounds_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jacobsthal.Page.exists_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jacobsthal.Signed.Boundary.Linear.concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jacobsthal.Signed.Boundary.Data.natural_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jacobsthal.Signed.Boundary.fixed_center' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Jacobsthal.Page.Family.fixed_layer' depends on axioms: [propext, Classical.choice, Quot.sound]

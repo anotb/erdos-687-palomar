@@ -1,0 +1,3086 @@
+{
+  "release_commit": "48cf4ece9f334a68ddf817efcdada2e2bf14b989",
+  "release_sha256": "3903ca5e74b4bc6df386f9435287b9af3d199f6686fb582a72dc40329331436f",
+  "release_mathlib": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "lean": "5045d0056413266e57c625dcd7c365b10e377c52",
+  "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "roots": [
+    "JacobsthalRoot",
+    "JacobsthalScarcity",
+    "JacobsthalPageProfile",
+    "JacobsthalConcrete",
+    "EffectiveCenter",
+    "EffectiveLayer"
+  ],
+  "counts": {
+    "unchanged": 306,
+    "edited": 76,
+    "backport": 5
+  },
+  "mathlib_backport_sources": {
+    "Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean": {
+      "normalized_sha256": "da20ec04c88296d572e12ec8eccd8341ec0965b6b1af5a61162045842fe83fea"
+    },
+    "Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean": {
+      "normalized_sha256": "21a45a48226a3fb83c0cc07b9446d6e08a15067d1d285a971cac1c9f05b22e19"
+    },
+    "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean": {
+      "normalized_sha256": "6bfec4313c29559f99c4ea493c8538d143ade63016c7bde1f6c5cff2eaca31b1"
+    },
+    "Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean": {
+      "normalized_sha256": "d0dcbd1fb1c3047330cd0f49ac14b478bd10b5314acf7e7180e20f78e6de709c"
+    },
+    "Mathlib/Data/Nat/Choose/Central.lean": {
+      "normalized_sha256": "cc7af57c68b86b7895b87247cc8e2035ea7d54ba22bef5e81c6409b77e1349a5"
+    },
+    "Mathlib/Data/Nat/Choose/Factorization.lean": {
+      "normalized_sha256": "7d9c063242372526b62ff396e8df0b2e46affbea20508d2a52e8ada02de5cd20"
+    },
+    "Mathlib/NumberTheory/Chebyshev.lean": {
+      "normalized_sha256": "d3a4521dc9c5bcf1b557028b9f25ba39251dfc364339bbddf98461f614d9b7f9"
+    },
+    "Mathlib/NumberTheory/DirichletCharacter/Basic.lean": {
+      "normalized_sha256": "c127cea6de43b6d73cc889b1f95d66aacb2d7ac1a859061dd4d70116d2b6bf50"
+    },
+    "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean": {
+      "normalized_sha256": "3642e029daaaddb9ce5294bed04f12fed22341175220aad38791ead9680a1f2c"
+    },
+    "Mathlib/NumberTheory/GaussSum.lean": {
+      "normalized_sha256": "a3c0735b29f99597acd5adc96e0b378c7d48babf592bc93074ea2b5f93b05b27"
+    },
+    "Mathlib/NumberTheory/Harmonic/GammaDeriv.lean": {
+      "normalized_sha256": "80cae004da7d696eb3f7d7f5cdc6dcb4712050bee0e41a3738712db769104c00"
+    },
+    "Mathlib/NumberTheory/Harmonic/ZetaAsymp.lean": {
+      "normalized_sha256": "60283c0c455c0de7fdcb14ea01a3891af469f4d5a75d0fe6ea0394753161f8df"
+    },
+    "Mathlib/NumberTheory/LSeries/Nonvanishing.lean": {
+      "normalized_sha256": "66b7ee2e318a271508deb0aa5dcbea2193ead4795480e5f6bea738cab2572d34"
+    },
+    "Mathlib/NumberTheory/LSeries/WeakPNT.lean": {
+      "normalized_sha256": "bd640757904ef7308aec299b7f54f145f51d23b35d5226c200063a108767da1f"
+    },
+    "Mathlib/NumberTheory/LSeries/WienerIkehara.lean": {
+      "normalized_sha256": "9b9ca1808e4ade0b5f451a28e97c0bb1eb633f0248c32294cb265b51d642fe61"
+    }
+  },
+  "files": {
+    "AnalyticNumberTheory.AnalyticTools.ExponentialIntegral": {
+      "path": "AnalyticNumberTheory/AnalyticTools/ExponentialIntegral.lean",
+      "sha256": "cfbebb42eea2641a7a7c7bafa635afebc2af33ad57fa9cdf4638ef2dc4d596e3",
+      "normalized_sha256": "cfbebb42eea2641a7a7c7bafa635afebc2af33ad57fa9cdf4638ef2dc4d596e3",
+      "original_path": "vendor/AnalyticNumberTheory/AnalyticTools/ExponentialIntegral.lean",
+      "kind": "unchanged"
+    },
+    "AnalyticNumberTheory.AnalyticTools.ExponentialIntegralReal": {
+      "path": "AnalyticNumberTheory/AnalyticTools/ExponentialIntegralReal.lean",
+      "sha256": "9056756a1e04b5d14b92aec42cc57aa03eeda90dedb5e4dcc39e5772d8947243",
+      "normalized_sha256": "9056756a1e04b5d14b92aec42cc57aa03eeda90dedb5e4dcc39e5772d8947243",
+      "original_path": "vendor/AnalyticNumberTheory/AnalyticTools/ExponentialIntegralReal.lean",
+      "kind": "edited"
+    },
+    "AnalyticNumberTheory.SieveMethods.BuchstabFunction": {
+      "path": "AnalyticNumberTheory/SieveMethods/BuchstabFunction.lean",
+      "sha256": "6f8dc968d0358711f90bdd1a378411240d52466f8260a6f024f3604535cc94c1",
+      "normalized_sha256": "6f8dc968d0358711f90bdd1a378411240d52466f8260a6f024f3604535cc94c1",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/BuchstabFunction.lean",
+      "kind": "unchanged"
+    },
+    "AnalyticNumberTheory.SieveMethods.BuchstabLaplace": {
+      "path": "AnalyticNumberTheory/SieveMethods/BuchstabLaplace.lean",
+      "sha256": "6d0834f64d329ad8c76af50a10651011d399a5b33fa28b9d5e19dd4c6dd3c8b1",
+      "normalized_sha256": "6d0834f64d329ad8c76af50a10651011d399a5b33fa28b9d5e19dd4c6dd3c8b1",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/BuchstabLaplace.lean",
+      "kind": "unchanged"
+    },
+    "AnalyticNumberTheory.SieveMethods.BuchstabNormalization": {
+      "path": "AnalyticNumberTheory/SieveMethods/BuchstabNormalization.lean",
+      "sha256": "4b3a155d1bb9647627ffd62d987a475968abd66a4ddee0fc8f2a540c9f1b52d4",
+      "normalized_sha256": "4b3a155d1bb9647627ffd62d987a475968abd66a4ddee0fc8f2a540c9f1b52d4",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/BuchstabNormalization.lean",
+      "kind": "edited"
+    },
+    "AnalyticNumberTheory.SieveMethods.DickmanFunction": {
+      "path": "AnalyticNumberTheory/SieveMethods/DickmanFunction.lean",
+      "sha256": "20d60d76a05a74857d927faf62de1a90f7cf6e1f3e25585982681ea6141d037b",
+      "normalized_sha256": "20d60d76a05a74857d927faf62de1a90f7cf6e1f3e25585982681ea6141d037b",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/DickmanFunction.lean",
+      "kind": "unchanged"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveFunctions": {
+      "path": "AnalyticNumberTheory/SieveMethods/LinearSieveFunctions.lean",
+      "sha256": "beb76497cac601cfb7df47758158147eaf4ea956e2028cd89ca27bfb9589565b",
+      "normalized_sha256": "beb76497cac601cfb7df47758158147eaf4ea956e2028cd89ca27bfb9589565b",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveFunctions.lean",
+      "kind": "unchanged"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveMonotonicity": {
+      "path": "AnalyticNumberTheory/SieveMethods/LinearSieveMonotonicity.lean",
+      "sha256": "0c3a4c754b84ddc796d640d6ae8a3bebdc2b08269f2529e71708325f5608c762",
+      "normalized_sha256": "0c3a4c754b84ddc796d640d6ae8a3bebdc2b08269f2529e71708325f5608c762",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveMonotonicity.lean",
+      "kind": "unchanged"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveQuadrature": {
+      "path": "AnalyticNumberTheory/SieveMethods/LinearSieveQuadrature.lean",
+      "sha256": "d74cf04f846fee76f060c4d07435ebe8e93c3961d4ed07035aac16da6c9aedae",
+      "normalized_sha256": "d74cf04f846fee76f060c4d07435ebe8e93c3961d4ed07035aac16da6c9aedae",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveQuadrature.lean",
+      "kind": "unchanged"
+    },
+    "AnalyticNumberTheory.SieveMethods.LinearSieveTransition": {
+      "path": "AnalyticNumberTheory/SieveMethods/LinearSieveTransition.lean",
+      "sha256": "f1ec2cdfd3cebcc36ae379819c6072a12da582cf569a5cd819aec3c22ff84e20",
+      "normalized_sha256": "f1ec2cdfd3cebcc36ae379819c6072a12da582cf569a5cd819aec3c22ff84e20",
+      "original_path": "vendor/AnalyticNumberTheory/SieveMethods/LinearSieveTransition.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Erdos.EpsMrtMajorArc.P002": {
+      "path": "Conjectures/Erdos/EpsMrtMajorArc/P002.lean",
+      "sha256": "ebf54de64b69ef96c6a95d069df7e314ee3665d179c778d856a565d9bc5e5c49",
+      "normalized_sha256": "ebf54de64b69ef96c6a95d069df7e314ee3665d179c778d856a565d9bc5e5c49",
+      "original_path": "vendor/Conjectures/Erdos/EpsMrtMajorArc/P002.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Erdos.EpsMrtMajorArc.P008": {
+      "path": "Conjectures/Erdos/EpsMrtMajorArc/P008.lean",
+      "sha256": "de9d6dbffa268a6adf2072878c908ed78b27bcdd303f2ec09c7d576fcfbcbd64",
+      "normalized_sha256": "de9d6dbffa268a6adf2072878c908ed78b27bcdd303f2ec09c7d576fcfbcbd64",
+      "original_path": "vendor/Conjectures/Erdos/EpsMrtMajorArc/P008.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.Abel": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/Abel.lean",
+      "sha256": "1eab70f0f52b3b1bac27ab3d9777958c322fec1541ab9df470278c8820ba92c2",
+      "normalized_sha256": "1eab70f0f52b3b1bac27ab3d9777958c322fec1541ab9df470278c8820ba92c2",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/Abel.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.ArithmeticProgressions": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/ArithmeticProgressions.lean",
+      "sha256": "bab63df229421ca3c79bc57982e335fcaf0b1cf313f9da1a517234b089661b03",
+      "normalized_sha256": "bab63df229421ca3c79bc57982e335fcaf0b1cf313f9da1a517234b089661b03",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/ArithmeticProgressions.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.HarmonicRemainder": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HarmonicRemainder.lean",
+      "sha256": "35f5f626b8957163f2af55abf18c0b2549eee20295da826af1c201604cb96fe7",
+      "normalized_sha256": "35f5f626b8957163f2af55abf18c0b2549eee20295da826af1c201604cb96fe7",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HarmonicRemainder.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.HilbertKernelEstimates": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertKernelEstimates.lean",
+      "sha256": "51b05788270354ce63d04c8e51e6a1102b827b7f1455aca0550db69a470180a2",
+      "normalized_sha256": "51b05788270354ce63d04c8e51e6a1102b827b7f1455aca0550db69a470180a2",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertKernelEstimates.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.HilbertMixedForm": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertMixedForm.lean",
+      "sha256": "90784a697c25e7e8a85f76eeda899bc2187cf882d296c0743a812028edc36817",
+      "normalized_sha256": "90784a697c25e7e8a85f76eeda899bc2187cf882d296c0743a812028edc36817",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/HilbertMixedForm.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.LargeSieve": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/LargeSieve.lean",
+      "sha256": "4e603dce01701a245912f446fdd266741f125e5e8d1e20301c5793b201fa4efd",
+      "normalized_sha256": "4e603dce01701a245912f446fdd266741f125e5e8d1e20301c5793b201fa4efd",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/LargeSieve.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.PeriodizedKernel": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/PeriodizedKernel.lean",
+      "sha256": "b011519e0760b3f3c07fc6d4985f2ae241d79bb8504af7b408b70d2ce78d1eba",
+      "normalized_sha256": "b011519e0760b3f3c07fc6d4985f2ae241d79bb8504af7b408b70d2ce78d1eba",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/PeriodizedKernel.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergDenominatorConstant": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorConstant.lean",
+      "sha256": "776c4f981fb83dea0458a064d25bd2366c6fc08ae07bfc20d57aa9e3eda8d943",
+      "normalized_sha256": "776c4f981fb83dea0458a064d25bd2366c6fc08ae07bfc20d57aa9e3eda8d943",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorConstant.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergDenominatorFinite": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorFinite.lean",
+      "sha256": "5550659b5c8dad593f6e8c19a618772021de616b4626b27f00abd7063edb322a",
+      "normalized_sha256": "5550659b5c8dad593f6e8c19a618772021de616b4626b27f00abd7063edb322a",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorFinite.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergEffectiveLower": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergEffectiveLower.lean",
+      "sha256": "b1084dc73144cc6c86b21356a52ec003918802b0a8909d85036f4d97e71f3a6f",
+      "normalized_sha256": "b1084dc73144cc6c86b21356a52ec003918802b0a8909d85036f4d97e71f3a6f",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergEffectiveLower.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergSharpInterval": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSharpInterval.lean",
+      "sha256": "6e4c2f104b03ade09cdba92b3a21c7693af0828dfd2b6b52a17c214972dd8a56",
+      "normalized_sha256": "6e4c2f104b03ade09cdba92b3a21c7693af0828dfd2b6b52a17c214972dd8a56",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSharpInterval.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergSixHarmonics": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSixHarmonics.lean",
+      "sha256": "97921015a80865477a9688c4ba91e437e62c0fc413b159af4548ade6fc2bd3f0",
+      "normalized_sha256": "97921015a80865477a9688c4ba91e437e62c0fc413b159af4548ade6fc2bd3f0",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSixHarmonics.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergSmallPrimeComparison": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSmallPrimeComparison.lean",
+      "sha256": "ef351285817f73cb803645f1a13e1e57f6304241362cddc18b019aa6a7ed8d4f",
+      "normalized_sha256": "ef351285817f73cb803645f1a13e1e57f6304241362cddc18b019aa6a7ed8d4f",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergSmallPrimeComparison.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SelbergWeightedDenominator": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergWeightedDenominator.lean",
+      "sha256": "5ca75603b049db7ee4f7d34d83a249db7f5d95c097f14e70449de046ce9be17b",
+      "normalized_sha256": "5ca75603b049db7ee4f7d34d83a249db7f5d95c097f14e70449de046ce9be17b",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergWeightedDenominator.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SeparatedInversePowerSums": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedInversePowerSums.lean",
+      "sha256": "2a4ddba8466d59473acfee777e0f0348313766afb08440ddbda723a261c631ca",
+      "normalized_sha256": "2a4ddba8466d59473acfee777e0f0348313766afb08440ddbda723a261c631ca",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedInversePowerSums.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SeparatedLaplaceSums": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedLaplaceSums.lean",
+      "sha256": "1d19cf2e744d8e1e10684d2e00cad628e1c67c1a47321b0a3876b4218b439be5",
+      "normalized_sha256": "1d19cf2e744d8e1e10684d2e00cad628e1c67c1a47321b0a3876b4218b439be5",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SeparatedLaplaceSums.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.SharpMixedHilbertKernel": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SharpMixedHilbertKernel.lean",
+      "sha256": "8c0f663ab3a64ea4bf06960e654ac91a4e25e7db5ad3f9741b1ef64200a7123a",
+      "normalized_sha256": "8c0f663ab3a64ea4bf06960e654ac91a4e25e7db5ad3f9741b1ef64200a7123a",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SharpMixedHilbertKernel.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedFareySieve": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedFareySieve.lean",
+      "sha256": "f104da85d6db5f7dbb38b12543c763f97f360eb6cc4c8f90a522dfb83217900e",
+      "normalized_sha256": "f104da85d6db5f7dbb38b12543c763f97f360eb6cc4c8f90a522dfb83217900e",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedFareySieve.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedHilbertInequality": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertInequality.lean",
+      "sha256": "3352185e4ee1fe399580ec20c9eae34ef001b2167e3ddaa62cf7d0ef14670a8d",
+      "normalized_sha256": "3352185e4ee1fe399580ec20c9eae34ef001b2167e3ddaa62cf7d0ef14670a8d",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertInequality.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedHilbertMatrix": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertMatrix.lean",
+      "sha256": "3f2c4d4d5d32915feda4b4247716cc31047ab39134d575b4b81bfc18d7509a84",
+      "normalized_sha256": "3f2c4d4d5d32915feda4b4247716cc31047ab39134d575b4b81bfc18d7509a84",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertMatrix.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedLargeSieve": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedLargeSieve.lean",
+      "sha256": "18f25fcd668aee5f02338974056f0332e55deeaeba4422fa4fa5e763c7be36af",
+      "normalized_sha256": "18f25fcd668aee5f02338974056f0332e55deeaeba4422fa4fa5e763c7be36af",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedLargeSieve.lean",
+      "kind": "edited"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedPeriodicHilbert": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedPeriodicHilbert.lean",
+      "sha256": "b366a34a4cb970639776742a805946ed9f87565de74bac983a6a77a8d2d57340",
+      "normalized_sha256": "b366a34a4cb970639776742a805946ed9f87565de74bac983a6a77a8d2d57340",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedPeriodicHilbert.lean",
+      "kind": "unchanged"
+    },
+    "Conjectures.Goldbach.MontgomeryVaughan1973ExplicitBrunTitchmarsh.WeightedRoughSieve": {
+      "path": "Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedRoughSieve.lean",
+      "sha256": "ee9300a1e65f82f7fa68e0a8b6d03112c8ad504176ddef98201b37aa435de6d1",
+      "normalized_sha256": "ee9300a1e65f82f7fa68e0a8b6d03112c8ad504176ddef98201b37aa435de6d1",
+      "original_path": "vendor/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedRoughSieve.lean",
+      "kind": "edited"
+    },
+    "EffectiveAbel": {
+      "path": "EffectiveAbel.lean",
+      "sha256": "65a9aeef77433832faa6c55f697064d465b06c50d053c5a8f91f51c2949aaeca",
+      "normalized_sha256": "65a9aeef77433832faa6c55f697064d465b06c50d053c5a8f91f51c2949aaeca",
+      "original_path": "src/EffectiveAbel.lean",
+      "original_git_blob": "f842f23724f2541339b82e94928193215c7bc65d",
+      "kind": "unchanged"
+    },
+    "EffectiveCenter": {
+      "path": "EffectiveCenter.lean",
+      "sha256": "11d5e65b6bce43d88269d7ed605a59a9a701eda4184644d06be492745213eb24",
+      "normalized_sha256": "11d5e65b6bce43d88269d7ed605a59a9a701eda4184644d06be492745213eb24",
+      "original_path": "src/EffectiveCenter.lean",
+      "original_git_blob": "fb72f5e4b861787167d111a0bcd688e160c2de15",
+      "kind": "unchanged"
+    },
+    "EffectiveConvolution": {
+      "path": "EffectiveConvolution.lean",
+      "sha256": "c2c9392f99ffda3b08768390a6fa25f20dfe0dd28e5dd4fea16e9f3102b07212",
+      "normalized_sha256": "c2c9392f99ffda3b08768390a6fa25f20dfe0dd28e5dd4fea16e9f3102b07212",
+      "original_path": "src/EffectiveConvolution.lean",
+      "original_git_blob": "d69151dbfc4ee676b1d8fb2708f8b2dda1137608",
+      "kind": "edited"
+    },
+    "EffectiveGap": {
+      "path": "EffectiveGap.lean",
+      "sha256": "fe6f7208d82886e5cec0c9ca34db051be606fedf26c1cf372a7b0369a9bef0d5",
+      "normalized_sha256": "fe6f7208d82886e5cec0c9ca34db051be606fedf26c1cf372a7b0369a9bef0d5",
+      "original_path": "src/EffectiveGap.lean",
+      "original_git_blob": "0765a0ada08d9050115ef8af4c84b9b1aa2aec77",
+      "kind": "unchanged"
+    },
+    "EffectiveKernel": {
+      "path": "EffectiveKernel.lean",
+      "sha256": "859bcb8068433007f599e2ca68f81edf90b7e912f51df7fb9d2c37c729607cae",
+      "normalized_sha256": "859bcb8068433007f599e2ca68f81edf90b7e912f51df7fb9d2c37c729607cae",
+      "original_path": "src/EffectiveKernel.lean",
+      "original_git_blob": "05f1bacb08927983bd762d3a54069ec9ef3b30fb",
+      "kind": "unchanged"
+    },
+    "EffectiveKernelDefs": {
+      "path": "EffectiveKernelDefs.lean",
+      "sha256": "c3a2aad8bec9bb37c3576eb91e1f67797a7980655aa99f501c48ea450d1fdf19",
+      "normalized_sha256": "c3a2aad8bec9bb37c3576eb91e1f67797a7980655aa99f501c48ea450d1fdf19",
+      "original_path": "src/EffectiveKernelDefs.lean",
+      "original_git_blob": "54400e900b0931bf2bc6cd4f056b5b00cfcd7b85",
+      "kind": "edited"
+    },
+    "EffectiveLayer": {
+      "path": "EffectiveLayer.lean",
+      "sha256": "7f233e1876c64a7d16a43f2b19097e801994aa35c5a068bd27735d9e0c309e2f",
+      "normalized_sha256": "7f233e1876c64a7d16a43f2b19097e801994aa35c5a068bd27735d9e0c309e2f",
+      "original_path": "src/EffectiveLayer.lean",
+      "original_git_blob": "b9f4f8af4735cdb432b84bb0232600ca6c2cd9a3",
+      "kind": "unchanged"
+    },
+    "EffectiveRealGap": {
+      "path": "EffectiveRealGap.lean",
+      "sha256": "6dd80c1d65ca313eea1d85c2084a910e7587c47c46a11b765ce35b41be79da50",
+      "normalized_sha256": "6dd80c1d65ca313eea1d85c2084a910e7587c47c46a11b765ce35b41be79da50",
+      "original_path": "src/EffectiveRealGap.lean",
+      "original_git_blob": "843977e7c6ce8b00250a0127c6720cfe60ce69c8",
+      "kind": "unchanged"
+    },
+    "EffectiveRoutes": {
+      "path": "EffectiveRoutes.lean",
+      "sha256": "dd32cbb62b45fb112438361b5994a1ceeb495812aff39885bb73dc6dcf83c911",
+      "normalized_sha256": "dd32cbb62b45fb112438361b5994a1ceeb495812aff39885bb73dc6dcf83c911",
+      "original_path": "src/EffectiveRoutes.lean",
+      "original_git_blob": "493c05f51c70e13b855aff710c7679de8841db2c",
+      "kind": "unchanged"
+    },
+    "EffectiveSeries": {
+      "path": "EffectiveSeries.lean",
+      "sha256": "ed27f551fd2a0c247a8ba04fabb169fc40dd46aa0773bd9b0989b5b338c465b2",
+      "normalized_sha256": "ed27f551fd2a0c247a8ba04fabb169fc40dd46aa0773bd9b0989b5b338c465b2",
+      "original_path": "src/EffectiveSeries.lean",
+      "original_git_blob": "0f3a8cb6a2f0aa4e10c74b1e5233525e1ca62f24",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.BorelCaratheodory": {
+      "path": "H2ANT/AnalyticTools/ComplexAnalysis/BorelCaratheodory.lean",
+      "sha256": "0d4d5ba4deb52a7f1a82c73bc4de178810947adac027f5a931c58dcc2c4f691e",
+      "normalized_sha256": "0d4d5ba4deb52a7f1a82c73bc4de178810947adac027f5a931c58dcc2c4f691e",
+      "original_path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/BorelCaratheodory.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.EntireZeroFactors": {
+      "path": "H2ANT/AnalyticTools/ComplexAnalysis/EntireZeroFactors.lean",
+      "sha256": "72937c8c13b7fd345af0d3a6b4be521b3d8c82a52bad5e79751dcdfdac89df99",
+      "normalized_sha256": "72937c8c13b7fd345af0d3a6b4be521b3d8c82a52bad5e79751dcdfdac89df99",
+      "original_path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/EntireZeroFactors.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.Jensen": {
+      "path": "H2ANT/AnalyticTools/ComplexAnalysis/Jensen.lean",
+      "sha256": "98183fd4a8bec2e3fdfbf2599d59d2e55136a24115d42259125a42a584070f2a",
+      "normalized_sha256": "98183fd4a8bec2e3fdfbf2599d59d2e55136a24115d42259125a42a584070f2a",
+      "original_path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/Jensen.lean",
+      "kind": "edited"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.PhragmenLindelof": {
+      "path": "H2ANT/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+      "sha256": "e7578db5d5b238843ef19b1e956060c79d9b967751c31a2168a46e7ac1930e77",
+      "normalized_sha256": "e7578db5d5b238843ef19b1e956060c79d9b967751c31a2168a46e7ac1930e77",
+      "original_path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/PhragmenLindelof.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.RectangleIntegrals": {
+      "path": "H2ANT/AnalyticTools/ComplexAnalysis/RectangleIntegrals.lean",
+      "sha256": "592ebbd843c3f05f4acc075b0be45bb4b8cf2f291a4b0aeba6fba7d38da09c48",
+      "normalized_sha256": "592ebbd843c3f05f4acc075b0be45bb4b8cf2f291a4b0aeba6fba7d38da09c48",
+      "original_path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/RectangleIntegrals.lean",
+      "kind": "edited"
+    },
+    "H2ANT.AnalyticTools.ComplexAnalysis.WeightedArgumentPrinciple": {
+      "path": "H2ANT/AnalyticTools/ComplexAnalysis/WeightedArgumentPrinciple.lean",
+      "sha256": "40c4ae299c48154470b087f044daf4364e9957b363ff5adfe7d194c838f02feb",
+      "normalized_sha256": "40c4ae299c48154470b087f044daf4364e9957b363ff5adfe7d194c838f02feb",
+      "original_path": "vendor/H2ANT/AnalyticTools/ComplexAnalysis/WeightedArgumentPrinciple.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.EntireFunctions.HadamardFactorization": {
+      "path": "H2ANT/AnalyticTools/EntireFunctions/HadamardFactorization.lean",
+      "sha256": "32fa12aa5f6dc20844483d198eb89187afb16785de1225cee99cdffec62fa3ad",
+      "normalized_sha256": "32fa12aa5f6dc20844483d198eb89187afb16785de1225cee99cdffec62fa3ad",
+      "original_path": "vendor/H2ANT/AnalyticTools/EntireFunctions/HadamardFactorization.lean",
+      "kind": "edited"
+    },
+    "H2ANT.AnalyticTools.EntireFunctions.Order": {
+      "path": "H2ANT/AnalyticTools/EntireFunctions/Order.lean",
+      "sha256": "fee885a91c9407c3397a9e8479b3491515b9441d5b413d1543df81d8db7b7ad0",
+      "normalized_sha256": "fee885a91c9407c3397a9e8479b3491515b9441d5b413d1543df81d8db7b7ad0",
+      "original_path": "vendor/H2ANT/AnalyticTools/EntireFunctions/Order.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.Gamma.Basic": {
+      "path": "H2ANT/AnalyticTools/Gamma/Basic.lean",
+      "sha256": "049155f581e6a54e3848a714040effbf86d44329de00c43853b422bb099d097e",
+      "normalized_sha256": "049155f581e6a54e3848a714040effbf86d44329de00c43853b422bb099d097e",
+      "original_path": "vendor/H2ANT/AnalyticTools/Gamma/Basic.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.Gamma.InfiniteProducts": {
+      "path": "H2ANT/AnalyticTools/Gamma/InfiniteProducts.lean",
+      "sha256": "b11c8d47deb850a1bdc4e6ad22f4efb10ff2a11c7e7388da90380d7510f406e3",
+      "normalized_sha256": "b11c8d47deb850a1bdc4e6ad22f4efb10ff2a11c7e7388da90380d7510f406e3",
+      "original_path": "vendor/H2ANT/AnalyticTools/Gamma/InfiniteProducts.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.AnalyticTools.Gamma.Stirling": {
+      "path": "H2ANT/AnalyticTools/Gamma/Stirling.lean",
+      "sha256": "5b275e8f4a6f81f61999deeb3febd82004fdc1b4fd07e8ce23163d4e59104c9c",
+      "normalized_sha256": "5b275e8f4a6f81f61999deeb3febd82004fdc1b4fd07e8ce23163d4e59104c9c",
+      "original_path": "vendor/H2ANT/AnalyticTools/Gamma/Stirling.lean",
+      "kind": "edited"
+    },
+    "H2ANT.AnalyticTools.Summation.Abel": {
+      "path": "H2ANT/AnalyticTools/Summation/Abel.lean",
+      "sha256": "b3a9cdbc8e8de76207965a03be0bfa5a4a7cdf7bff0954908ae1fb2fe5e2b0ba",
+      "normalized_sha256": "b3a9cdbc8e8de76207965a03be0bfa5a4a7cdf7bff0954908ae1fb2fe5e2b0ba",
+      "original_path": "vendor/H2ANT/AnalyticTools/Summation/Abel.lean",
+      "kind": "edited"
+    },
+    "H2ANT.AnalyticTools.Summation.EulerMaclaurin": {
+      "path": "H2ANT/AnalyticTools/Summation/EulerMaclaurin.lean",
+      "sha256": "19a3aff54ba75b743ccf5d732b59c8b196f46115125a85b68f1c28a61222a1c9",
+      "normalized_sha256": "19a3aff54ba75b743ccf5d732b59c8b196f46115125a85b68f1c28a61222a1c9",
+      "original_path": "vendor/H2ANT/AnalyticTools/Summation/EulerMaclaurin.lean",
+      "kind": "edited"
+    },
+    "H2ANT.AnalyticTools.Transforms": {
+      "path": "H2ANT/AnalyticTools/Transforms.lean",
+      "sha256": "146003e8c720b4e4b63cbd4b4d1ef9b626bdaa091dc7963b6b3a51ec1bbf6a91",
+      "normalized_sha256": "146003e8c720b4e4b63cbd4b4d1ef9b626bdaa091dc7963b6b3a51ec1bbf6a91",
+      "original_path": "vendor/H2ANT/AnalyticTools/Transforms.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletLFunctions.CharacterSums": {
+      "path": "H2ANT/DirichletLFunctions/CharacterSums.lean",
+      "sha256": "43e49fef7eefd6ee155dc77153a2b4cff5106a1c87af17ea7ab11542870bb4c9",
+      "normalized_sha256": "43e49fef7eefd6ee155dc77153a2b4cff5106a1c87af17ea7ab11542870bb4c9",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/CharacterSums.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletLFunctions.Characters": {
+      "path": "H2ANT/DirichletLFunctions/Characters.lean",
+      "sha256": "a8471c2a2447bc6f48ffea42c9f9253e1cfdca9567a46170f1f48be478332b13",
+      "normalized_sha256": "a8471c2a2447bc6f48ffea42c9f9253e1cfdca9567a46170f1f48be478332b13",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/Characters.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletLFunctions.ConductorZeros": {
+      "path": "H2ANT/DirichletLFunctions/ConductorZeros.lean",
+      "sha256": "fa0663afe250b61d558ee124ea8ee3290dca5a6f15f8ac2890d1f49d47f6aa72",
+      "normalized_sha256": "fa0663afe250b61d558ee124ea8ee3290dca5a6f15f8ac2890d1f49d47f6aa72",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ConductorZeros.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaContours": {
+      "path": "H2ANT/DirichletLFunctions/ExplicitFormulaContours.lean",
+      "sha256": "664b2866a59dc33b041c3f9523b42039f7a948bf5afff7e2aa015ecefefc129c",
+      "normalized_sha256": "664b2866a59dc33b041c3f9523b42039f7a948bf5afff7e2aa015ecefefc129c",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaContours.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaDisks": {
+      "path": "H2ANT/DirichletLFunctions/ExplicitFormulaDisks.lean",
+      "sha256": "5f4aba89a99ddba06a6fe1b9185fdcabc22ed6b86c4630ff3520c3f0b98cb6df",
+      "normalized_sha256": "5f4aba89a99ddba06a6fe1b9185fdcabc22ed6b86c4630ff3520c3f0b98cb6df",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaDisks.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaGamma": {
+      "path": "H2ANT/DirichletLFunctions/ExplicitFormulaGamma.lean",
+      "sha256": "170a01b8867fd51ab56780e8dd26f34eac4eb95473b287c389faddea3b524d8a",
+      "normalized_sha256": "170a01b8867fd51ab56780e8dd26f34eac4eb95473b287c389faddea3b524d8a",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaGamma.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaHeights": {
+      "path": "H2ANT/DirichletLFunctions/ExplicitFormulaHeights.lean",
+      "sha256": "844dfb2f842c3c592378caef45440962a7083336d9199e6a7ed6bd3624a9612e",
+      "normalized_sha256": "844dfb2f842c3c592378caef45440962a7083336d9199e6a7ed6bd3624a9612e",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaHeights.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaHorizontal": {
+      "path": "H2ANT/DirichletLFunctions/ExplicitFormulaHorizontal.lean",
+      "sha256": "b10611924291124b32c49223658c130943d360f5f01e69b0072c3e1c869d0048",
+      "normalized_sha256": "b10611924291124b32c49223658c130943d360f5f01e69b0072c3e1c869d0048",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaHorizontal.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletLFunctions.ExplicitFormulaWeights": {
+      "path": "H2ANT/DirichletLFunctions/ExplicitFormulaWeights.lean",
+      "sha256": "2118cba79f4c5bf636372b2967785fb39dc062154f29d2395baf13858535e5cf",
+      "normalized_sha256": "2118cba79f4c5bf636372b2967785fb39dc062154f29d2395baf13858535e5cf",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ExplicitFormulaWeights.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletLFunctions.FunctionalEquation": {
+      "path": "H2ANT/DirichletLFunctions/FunctionalEquation.lean",
+      "sha256": "30166aa0ebc0728d542360b62c0fc7e408e592cb3d759991c9449aa1f8ca3f3a",
+      "normalized_sha256": "30166aa0ebc0728d542360b62c0fc7e408e592cb3d759991c9449aa1f8ca3f3a",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/FunctionalEquation.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletLFunctions.GaussSums": {
+      "path": "H2ANT/DirichletLFunctions/GaussSums.lean",
+      "sha256": "982fe6378abfb46365be4703a6d155a47aa9d583b669c79dec3b7aca64c928e5",
+      "normalized_sha256": "982fe6378abfb46365be4703a6d155a47aa9d583b669c79dec3b7aca64c928e5",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/GaussSums.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletLFunctions.RectangularCount": {
+      "path": "H2ANT/DirichletLFunctions/RectangularCount.lean",
+      "sha256": "56be5a000c445077a404fcaf2272c173c8b7907f3004a1297dbc5702834d1343",
+      "normalized_sha256": "56be5a000c445077a404fcaf2272c173c8b7907f3004a1297dbc5702834d1343",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/RectangularCount.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletLFunctions.ZeroExpansion": {
+      "path": "H2ANT/DirichletLFunctions/ZeroExpansion.lean",
+      "sha256": "85ae182867db0580f603b46de91afa35d7d545372236247017e4bac16e42e5c7",
+      "normalized_sha256": "85ae182867db0580f603b46de91afa35d7d545372236247017e4bac16e42e5c7",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ZeroExpansion.lean",
+      "kind": "edited",
+      "mathlib_sources": [
+        "Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean"
+      ]
+    },
+    "H2ANT.DirichletLFunctions.ZeroFreeRegion": {
+      "path": "H2ANT/DirichletLFunctions/ZeroFreeRegion.lean",
+      "sha256": "06cf8982135085c83193e3b0a440f98ea2f454218b39311c4b915be710058e2b",
+      "normalized_sha256": "06cf8982135085c83193e3b0a440f98ea2f454218b39311c4b915be710058e2b",
+      "original_path": "vendor/H2ANT/DirichletLFunctions/ZeroFreeRegion.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletSeries.Convergence": {
+      "path": "H2ANT/DirichletSeries/Convergence.lean",
+      "sha256": "906063a3f7bbd8f1b1ab713e396be9ea29b1bd58232ace144c63457bd84e5e63",
+      "normalized_sha256": "906063a3f7bbd8f1b1ab713e396be9ea29b1bd58232ace144c63457bd84e5e63",
+      "original_path": "vendor/H2ANT/DirichletSeries/Convergence.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletSeries.EulerProduct": {
+      "path": "H2ANT/DirichletSeries/EulerProduct.lean",
+      "sha256": "fb71b5285572da78e95767359b57c21848d79244662798c1892ca413fbdb85f6",
+      "normalized_sha256": "fb71b5285572da78e95767359b57c21848d79244662798c1892ca413fbdb85f6",
+      "original_path": "vendor/H2ANT/DirichletSeries/EulerProduct.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletSeries.HalfIntegerPerron": {
+      "path": "H2ANT/DirichletSeries/HalfIntegerPerron.lean",
+      "sha256": "23ac1d5eaa6c30c902b4f9ad66bb58653c3b465ff39ffe3b3a9ca7d024fb084a",
+      "normalized_sha256": "23ac1d5eaa6c30c902b4f9ad66bb58653c3b465ff39ffe3b3a9ca7d024fb084a",
+      "original_path": "vendor/H2ANT/DirichletSeries/HalfIntegerPerron.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletSeries.Operations": {
+      "path": "H2ANT/DirichletSeries/Operations.lean",
+      "sha256": "4c75b35935f12921bc90e20e4d5b66c1bebbaf0914b063ff925e7ee054736e16",
+      "normalized_sha256": "4c75b35935f12921bc90e20e4d5b66c1bebbaf0914b063ff925e7ee054736e16",
+      "original_path": "vendor/H2ANT/DirichletSeries/Operations.lean",
+      "kind": "edited"
+    },
+    "H2ANT.DirichletSeries.Perron": {
+      "path": "H2ANT/DirichletSeries/Perron.lean",
+      "sha256": "5c9364edfabbc0624f3d2e6fad27c3cb52b4811a050da3ad155ef69d27c4960e",
+      "normalized_sha256": "5c9364edfabbc0624f3d2e6fad27c3cb52b4811a050da3ad155ef69d27c4960e",
+      "original_path": "vendor/H2ANT/DirichletSeries/Perron.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletSeries.PerronRectangle": {
+      "path": "H2ANT/DirichletSeries/PerronRectangle.lean",
+      "sha256": "32d94014e4434f8f6d5db9651e798d97ab898a21dc269df80c5e0c40196be9f5",
+      "normalized_sha256": "32d94014e4434f8f6d5db9651e798d97ab898a21dc269df80c5e0c40196be9f5",
+      "original_path": "vendor/H2ANT/DirichletSeries/PerronRectangle.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.DirichletSeries.VerticalOrder": {
+      "path": "H2ANT/DirichletSeries/VerticalOrder.lean",
+      "sha256": "2e086fd327007b4ececd58a3e13e8f00d4c9c610efafb8ec9eeb016ba3714790",
+      "normalized_sha256": "2e086fd327007b4ececd58a3e13e8f00d4c9c610efafb8ec9eeb016ba3714790",
+      "original_path": "vendor/H2ANT/DirichletSeries/VerticalOrder.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.ArithmeticProgressions": {
+      "path": "H2ANT/PrimeDistribution/ArithmeticProgressions.lean",
+      "sha256": "69b47c43852aed23c0b3b8ac9bb96c1cab38e8f54874cf0361c62c101e17b18d",
+      "normalized_sha256": "69b47c43852aed23c0b3b8ac9bb96c1cab38e8f54874cf0361c62c101e17b18d",
+      "original_path": "vendor/H2ANT/PrimeDistribution/ArithmeticProgressions.lean",
+      "kind": "edited"
+    },
+    "H2ANT.PrimeDistribution.BalancedCharacterExplicitFormula": {
+      "path": "H2ANT/PrimeDistribution/BalancedCharacterExplicitFormula.lean",
+      "sha256": "a40bbea7219a47fbb5911c1967368e66e7b5b549f845aefd98a8e2de1c8ccb01",
+      "normalized_sha256": "a40bbea7219a47fbb5911c1967368e66e7b5b549f845aefd98a8e2de1c8ccb01",
+      "original_path": "vendor/H2ANT/PrimeDistribution/BalancedCharacterExplicitFormula.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.BombieriVinogradovSmallConductors": {
+      "path": "H2ANT/PrimeDistribution/BombieriVinogradovSmallConductors.lean",
+      "sha256": "56a1ba426fcfca7b95e12ab45e77e7e4785045e02fc8e291588e966c89c81651",
+      "normalized_sha256": "56a1ba426fcfca7b95e12ab45e77e7e4785045e02fc8e291588e966c89c81651",
+      "original_path": "vendor/H2ANT/PrimeDistribution/BombieriVinogradovSmallConductors.lean",
+      "kind": "edited"
+    },
+    "H2ANT.PrimeDistribution.CharacterSqrtLogRectangle": {
+      "path": "H2ANT/PrimeDistribution/CharacterSqrtLogRectangle.lean",
+      "sha256": "2a5628426e240c6dc88f47661b350acc389a65a72e2cd300379058353f0516e2",
+      "normalized_sha256": "2a5628426e240c6dc88f47661b350acc389a65a72e2cd300379058353f0516e2",
+      "original_path": "vendor/H2ANT/PrimeDistribution/CharacterSqrtLogRectangle.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.CharacterTruncatedExplicitFormula": {
+      "path": "H2ANT/PrimeDistribution/CharacterTruncatedExplicitFormula.lean",
+      "sha256": "1ebcc71718937cbadbb7c41247e2917cc65233e279e14d6c7a5298e828c5edb9",
+      "normalized_sha256": "1ebcc71718937cbadbb7c41247e2917cc65233e279e14d6c7a5298e828c5edb9",
+      "original_path": "vendor/H2ANT/PrimeDistribution/CharacterTruncatedExplicitFormula.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.Chebyshev": {
+      "path": "H2ANT/PrimeDistribution/Chebyshev.lean",
+      "sha256": "cb43e4a35195681f0e458fac6160ba05b6d0e7c3c08f407c0ee4c8043482539f",
+      "normalized_sha256": "cb43e4a35195681f0e458fac6160ba05b6d0e7c3c08f407c0ee4c8043482539f",
+      "original_path": "vendor/H2ANT/PrimeDistribution/Chebyshev.lean",
+      "kind": "edited",
+      "mathlib_sources": [
+        "Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean",
+        "Mathlib/NumberTheory/Harmonic/GammaDeriv.lean"
+      ]
+    },
+    "H2ANT.PrimeDistribution.PageRegion": {
+      "path": "H2ANT/PrimeDistribution/PageRegion.lean",
+      "sha256": "6da63c4490404ef3ccaaf1342536a77ed09e6f031691ba87507211d1fee5fecf",
+      "normalized_sha256": "6da63c4490404ef3ccaaf1342536a77ed09e6f031691ba87507211d1fee5fecf",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PageRegion.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PerronCutoffBounds": {
+      "path": "H2ANT/PrimeDistribution/PerronCutoffBounds.lean",
+      "sha256": "68fbbb654ed555a8bd021dd5cbe6c33a9a3d9c3ff044b6b49094d05f24acfe6e",
+      "normalized_sha256": "68fbbb654ed555a8bd021dd5cbe6c33a9a3d9c3ff044b6b49094d05f24acfe6e",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PerronCutoffBounds.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PerronHeightParameters": {
+      "path": "H2ANT/PrimeDistribution/PerronHeightParameters.lean",
+      "sha256": "acae399cf6afae2dfb12b19342032fa868497dfb46722edc186c5b6f54dba212",
+      "normalized_sha256": "acae399cf6afae2dfb12b19342032fa868497dfb46722edc186c5b6f54dba212",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PerronHeightParameters.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PerronZeroWindows": {
+      "path": "H2ANT/PrimeDistribution/PerronZeroWindows.lean",
+      "sha256": "b98a00438131caf8f59d6c61f2587189d720991c57a524ed92d15c876ae6c587",
+      "normalized_sha256": "b98a00438131caf8f59d6c61f2587189d720991c57a524ed92d15c876ae6c587",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PerronZeroWindows.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrimeNumberTheorem": {
+      "path": "H2ANT/PrimeDistribution/PrimeNumberTheorem.lean",
+      "sha256": "c1dd587787ff90ab948778f9370c078e386bbbcfceed2ec4fbdc5492445ef8db",
+      "normalized_sha256": "c1dd587787ff90ab948778f9370c078e386bbbcfceed2ec4fbdc5492445ef8db",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimeNumberTheorem.lean",
+      "kind": "edited"
+    },
+    "H2ANT.PrimeDistribution.PrimitiveConductorBlockSums": {
+      "path": "H2ANT/PrimeDistribution/PrimitiveConductorBlockSums.lean",
+      "sha256": "dff6a27debfc8bac049011de38686c9326f22f433c6a2ad6731787e33666a953",
+      "normalized_sha256": "dff6a27debfc8bac049011de38686c9326f22f433c6a2ad6731787e33666a953",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimitiveConductorBlockSums.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronContourBound": {
+      "path": "H2ANT/PrimeDistribution/PrimitivePerronContourBound.lean",
+      "sha256": "6340cbf43c99ae43abec0d752f0e0b61eee83e19eeb6072fe686a040f1c60580",
+      "normalized_sha256": "6340cbf43c99ae43abec0d752f0e0b61eee83e19eeb6072fe686a040f1c60580",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronContourBound.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronCorrection": {
+      "path": "H2ANT/PrimeDistribution/PrimitivePerronCorrection.lean",
+      "sha256": "187b701c89216cbe3fd35c1a5cd6fe46df27fd25305e5175f5f72b4f420cf451",
+      "normalized_sha256": "187b701c89216cbe3fd35c1a5cd6fe46df27fd25305e5175f5f72b4f420cf451",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronCorrection.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronExplicit": {
+      "path": "H2ANT/PrimeDistribution/PrimitivePerronExplicit.lean",
+      "sha256": "096a48ef0bfc294aa5fe1cb6d802e538175dc33c44fe1b6a5c7cde13d4aa8989",
+      "normalized_sha256": "096a48ef0bfc294aa5fe1cb6d802e538175dc33c44fe1b6a5c7cde13d4aa8989",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronExplicit.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronResidues": {
+      "path": "H2ANT/PrimeDistribution/PrimitivePerronResidues.lean",
+      "sha256": "313bdf414275d8dd87cb1400460d5b9912685d5585a0ed2549d456bcd799af52",
+      "normalized_sha256": "313bdf414275d8dd87cb1400460d5b9912685d5585a0ed2549d456bcd799af52",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronResidues.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePerronSignedShifts": {
+      "path": "H2ANT/PrimeDistribution/PrimitivePerronSignedShifts.lean",
+      "sha256": "2f16e40c4753a2ed5565a16d93b913a30116b8e8ea69549eb3f9b032b4802466",
+      "normalized_sha256": "2f16e40c4753a2ed5565a16d93b913a30116b8e8ea69549eb3f9b032b4802466",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimitivePerronSignedShifts.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrimitivePsiExplicitReduction": {
+      "path": "H2ANT/PrimeDistribution/PrimitivePsiExplicitReduction.lean",
+      "sha256": "00ad38dc3e919f6fb6b48b2aca012323d98207998b638849ce3e3f1343809b55",
+      "normalized_sha256": "00ad38dc3e919f6fb6b48b2aca012323d98207998b638849ce3e3f1343809b55",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrimitivePsiExplicitReduction.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.PrincipalCharacterMainTerm": {
+      "path": "H2ANT/PrimeDistribution/PrincipalCharacterMainTerm.lean",
+      "sha256": "a3ff8429ba75b918044e4cbc5b4ad0bf6ea1dc4fd7ebd7537c321725f020203f",
+      "normalized_sha256": "a3ff8429ba75b918044e4cbc5b4ad0bf6ea1dc4fd7ebd7537c321725f020203f",
+      "original_path": "vendor/H2ANT/PrimeDistribution/PrincipalCharacterMainTerm.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.RightmostCharacterZeros": {
+      "path": "H2ANT/PrimeDistribution/RightmostCharacterZeros.lean",
+      "sha256": "ac81740fb4d276890ba2e63f2327dc65dca22bb2f24ea6559434588bf4008b1c",
+      "normalized_sha256": "ac81740fb4d276890ba2e63f2327dc65dca22bb2f24ea6559434588bf4008b1c",
+      "original_path": "vendor/H2ANT/PrimeDistribution/RightmostCharacterZeros.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.ShortIntervalsAndLinnik": {
+      "path": "H2ANT/PrimeDistribution/ShortIntervalsAndLinnik.lean",
+      "sha256": "e78a18b267530193a13750a21a3c17db039e152a0a1198cd2c27e6ee85c1ca21",
+      "normalized_sha256": "e78a18b267530193a13750a21a3c17db039e152a0a1198cd2c27e6ee85c1ca21",
+      "original_path": "vendor/H2ANT/PrimeDistribution/ShortIntervalsAndLinnik.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.SignedCharacterCutoff": {
+      "path": "H2ANT/PrimeDistribution/SignedCharacterCutoff.lean",
+      "sha256": "5734f945d9f2e0081733fadf3175a9477b0289ff704a6aebc294a43c0c29e03f",
+      "normalized_sha256": "5734f945d9f2e0081733fadf3175a9477b0289ff704a6aebc294a43c0c29e03f",
+      "original_path": "vendor/H2ANT/PrimeDistribution/SignedCharacterCutoff.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.SignedCharacterExplicitFormula": {
+      "path": "H2ANT/PrimeDistribution/SignedCharacterExplicitFormula.lean",
+      "sha256": "995afdfd186fb768c25471231091cdcf045b6946e1f01a5810b7040ef33c38e3",
+      "normalized_sha256": "995afdfd186fb768c25471231091cdcf045b6946e1f01a5810b7040ef33c38e3",
+      "original_path": "vendor/H2ANT/PrimeDistribution/SignedCharacterExplicitFormula.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.SignedCharacterHeight": {
+      "path": "H2ANT/PrimeDistribution/SignedCharacterHeight.lean",
+      "sha256": "8646d171420d5fbc3b39ff6a21053ca19af685663ba8f20272dfe4a88c66b883",
+      "normalized_sha256": "8646d171420d5fbc3b39ff6a21053ca19af685663ba8f20272dfe4a88c66b883",
+      "original_path": "vendor/H2ANT/PrimeDistribution/SignedCharacterHeight.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.SignedPerronWeights": {
+      "path": "H2ANT/PrimeDistribution/SignedPerronWeights.lean",
+      "sha256": "e3dbbdf2d337d2bc2191a22ee2a3331124e7de140ad566faa3d1017e573f4a8c",
+      "normalized_sha256": "e3dbbdf2d337d2bc2191a22ee2a3331124e7de140ad566faa3d1017e573f4a8c",
+      "original_path": "vendor/H2ANT/PrimeDistribution/SignedPerronWeights.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.SmallHeightExplicitFormula": {
+      "path": "H2ANT/PrimeDistribution/SmallHeightExplicitFormula.lean",
+      "sha256": "20248a7d2bae06a165ee0bdcc35722e82a7bde18918a46516203be75836cf34e",
+      "normalized_sha256": "20248a7d2bae06a165ee0bdcc35722e82a7bde18918a46516203be75836cf34e",
+      "original_path": "vendor/H2ANT/PrimeDistribution/SmallHeightExplicitFormula.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.PrimeDistribution.TwistedPerron": {
+      "path": "H2ANT/PrimeDistribution/TwistedPerron.lean",
+      "sha256": "2b5a8efde8bf779668b28f88d48a9240b99b0c35ba01ad20f5862892300216f2",
+      "normalized_sha256": "2b5a8efde8bf779668b28f88d48a9240b99b0c35ba01ad20f5862892300216f2",
+      "original_path": "vendor/H2ANT/PrimeDistribution/TwistedPerron.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.RiemannZeta.FunctionalEquation": {
+      "path": "H2ANT/RiemannZeta/FunctionalEquation.lean",
+      "sha256": "25046515e7176343e0adfb542dfecd279d0013e29573a293e8f1dc6eae8be8ca",
+      "normalized_sha256": "25046515e7176343e0adfb542dfecd279d0013e29573a293e8f1dc6eae8be8ca",
+      "original_path": "vendor/H2ANT/RiemannZeta/FunctionalEquation.lean",
+      "kind": "edited",
+      "mathlib_sources": [
+        "Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean",
+        "Mathlib/NumberTheory/Harmonic/ZetaAsymp.lean"
+      ]
+    },
+    "H2ANT.RiemannZeta.HadamardProduct": {
+      "path": "H2ANT/RiemannZeta/HadamardProduct.lean",
+      "sha256": "2b36cc640a91af4d6bfc8fd6c67982d7d8505d463dccdedc7c947327f5fc45d2",
+      "normalized_sha256": "2b36cc640a91af4d6bfc8fd6c67982d7d8505d463dccdedc7c947327f5fc45d2",
+      "original_path": "vendor/H2ANT/RiemannZeta/HadamardProduct.lean",
+      "kind": "unchanged"
+    },
+    "H2ANT.RiemannZeta.PoleAndBounds": {
+      "path": "H2ANT/RiemannZeta/PoleAndBounds.lean",
+      "sha256": "ca1e859894747ce926e48f8b714bb5d8c02bb596f8167e39c4f390b1f49fc2d9",
+      "normalized_sha256": "ca1e859894747ce926e48f8b714bb5d8c02bb596f8167e39c4f390b1f49fc2d9",
+      "original_path": "vendor/H2ANT/RiemannZeta/PoleAndBounds.lean",
+      "kind": "edited"
+    },
+    "H2ANT.RiemannZeta.ZeroCounting": {
+      "path": "H2ANT/RiemannZeta/ZeroCounting.lean",
+      "sha256": "0c506c194957afd5f4b8efc5bb9e7179cd765ca791985dde52bf3c44c5050580",
+      "normalized_sha256": "0c506c194957afd5f4b8efc5bb9e7179cd765ca791985dde52bf3c44c5050580",
+      "original_path": "vendor/H2ANT/RiemannZeta/ZeroCounting.lean",
+      "kind": "edited"
+    },
+    "H2Compat.Chebyshev": {
+      "path": "H2Compat/Chebyshev.lean",
+      "sha256": "470e958ac9734598acf712529f7d8b01f48422c4ed10143dd13f510f324107d5",
+      "normalized_sha256": "470e958ac9734598acf712529f7d8b01f48422c4ed10143dd13f510f324107d5",
+      "kind": "backport",
+      "mathlib_sources": [
+        "Mathlib/NumberTheory/Chebyshev.lean",
+        "Mathlib/Data/Nat/Choose/Factorization.lean",
+        "Mathlib/Data/Nat/Choose/Central.lean"
+      ]
+    },
+    "H2Compat.CompactSupport": {
+      "path": "H2Compat/CompactSupport.lean",
+      "sha256": "aef055d0be576310fe32b24afadf66ee7edd1559cc4fe19ef0446fa786dd472c",
+      "normalized_sha256": "aef055d0be576310fe32b24afadf66ee7edd1559cc4fe19ef0446fa786dd472c",
+      "kind": "backport",
+      "mathlib_sources": [
+        "Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean"
+      ]
+    },
+    "H2Compat.Dirichlet": {
+      "path": "H2Compat/Dirichlet.lean",
+      "sha256": "bcebe74c21de1acf7ab4e3498d03acd694c0d22f406e7ac2004cfd436bbca16f",
+      "normalized_sha256": "bcebe74c21de1acf7ab4e3498d03acd694c0d22f406e7ac2004cfd436bbca16f",
+      "kind": "backport",
+      "mathlib_sources": [
+        "Mathlib/NumberTheory/GaussSum.lean",
+        "Mathlib/NumberTheory/DirichletCharacter/Bounds.lean",
+        "Mathlib/NumberTheory/LSeries/Nonvanishing.lean",
+        "Mathlib/NumberTheory/DirichletCharacter/Basic.lean"
+      ]
+    },
+    "H2Compat.WeakPNT": {
+      "path": "H2Compat/WeakPNT.lean",
+      "sha256": "3b49468038baf2ad42e8e73ae8509f6753a47caec492cca2764043b8cad181c8",
+      "normalized_sha256": "3b49468038baf2ad42e8e73ae8509f6753a47caec492cca2764043b8cad181c8",
+      "kind": "backport",
+      "mathlib_sources": [
+        "Mathlib/NumberTheory/LSeries/WeakPNT.lean"
+      ]
+    },
+    "H2Compat.WienerIkehara": {
+      "path": "H2Compat/WienerIkehara.lean",
+      "sha256": "fbdbd3ff1470697edd7ed0f41ad40125016c299adf72397592ddc37e366348cc",
+      "normalized_sha256": "fbdbd3ff1470697edd7ed0f41ad40125016c299adf72397592ddc37e366348cc",
+      "kind": "backport",
+      "mathlib_sources": [
+        "Mathlib/NumberTheory/LSeries/WienerIkehara.lean",
+        "Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean"
+      ]
+    },
+    "JacobsthalAbel": {
+      "path": "JacobsthalAbel.lean",
+      "sha256": "ab52d56a3d3c7999de3302fa064c0e775e6009bf107d493acfeeeae14a91cfc1",
+      "normalized_sha256": "ab52d56a3d3c7999de3302fa064c0e775e6009bf107d493acfeeeae14a91cfc1",
+      "original_path": "src/JacobsthalAbel.lean",
+      "original_git_blob": "71d1a07f7ea01f105c31327e0d702e7c6a4cc6a5",
+      "kind": "edited"
+    },
+    "JacobsthalAbsorb": {
+      "path": "JacobsthalAbsorb.lean",
+      "sha256": "9b863c763986f07a7ba53b5ca5d804708a2344f8c4733b617d512aa6526d77e1",
+      "normalized_sha256": "9b863c763986f07a7ba53b5ca5d804708a2344f8c4733b617d512aa6526d77e1",
+      "original_path": "src/JacobsthalAbsorb.lean",
+      "original_git_blob": "8a9e5c148285ba599c5f2cc7f0e9a044627148c2",
+      "kind": "unchanged"
+    },
+    "JacobsthalAccessScale": {
+      "path": "JacobsthalAccessScale.lean",
+      "sha256": "94d6bd4bc008c64870cb3f48e45b7175e9f06fbaa92194fbf5906197b8aa7622",
+      "normalized_sha256": "94d6bd4bc008c64870cb3f48e45b7175e9f06fbaa92194fbf5906197b8aa7622",
+      "original_path": "src/JacobsthalAccessScale.lean",
+      "original_git_blob": "67c274b3bd920a4762a72264722489f74e74e848",
+      "kind": "unchanged"
+    },
+    "JacobsthalActive": {
+      "path": "JacobsthalActive.lean",
+      "sha256": "7cfaec49613609448e38f57117de643295ed86f63721b7c01ea908b4239c976a",
+      "normalized_sha256": "7cfaec49613609448e38f57117de643295ed86f63721b7c01ea908b4239c976a",
+      "original_path": "src/JacobsthalActive.lean",
+      "original_git_blob": "56626ac36c762032c6108d3bfbf584a8081ff73c",
+      "kind": "unchanged"
+    },
+    "JacobsthalActiveDensity": {
+      "path": "JacobsthalActiveDensity.lean",
+      "sha256": "5ce4080c1c3b2ccc431a8b9379aad7dd6a25c285119c4194a9dfe5cb3fc89f43",
+      "normalized_sha256": "5ce4080c1c3b2ccc431a8b9379aad7dd6a25c285119c4194a9dfe5cb3fc89f43",
+      "original_path": "src/JacobsthalActiveDensity.lean",
+      "original_git_blob": "143a42ff4ed60dfd5172731b55b5a52ed1b68d59",
+      "kind": "edited"
+    },
+    "JacobsthalAdaptiveFibers": {
+      "path": "JacobsthalAdaptiveFibers.lean",
+      "sha256": "d7f0cab908438d5f2db55eaa8a72e724cd962d258cd4fc3da428ec946cc4dd08",
+      "normalized_sha256": "d7f0cab908438d5f2db55eaa8a72e724cd962d258cd4fc3da428ec946cc4dd08",
+      "original_path": "src/JacobsthalAdaptiveFibers.lean",
+      "original_git_blob": "e83c926e2b50ead72e843eb7d3031834fca7c99c",
+      "kind": "unchanged"
+    },
+    "JacobsthalAffine": {
+      "path": "JacobsthalAffine.lean",
+      "sha256": "2dd3459dc05e91736e6e782cc7eef540542c7f2ad844c14d47834f708deee120",
+      "normalized_sha256": "2dd3459dc05e91736e6e782cc7eef540542c7f2ad844c14d47834f708deee120",
+      "original_path": "src/JacobsthalAffine.lean",
+      "original_git_blob": "01dc9307a93c9e8557df793b17cb389fb2091f04",
+      "kind": "unchanged"
+    },
+    "JacobsthalAlloc": {
+      "path": "JacobsthalAlloc.lean",
+      "sha256": "8571a3789d47d37b6a28cdb04d421ce049ca11f44c00dc2e49e6a0b2638bc0df",
+      "normalized_sha256": "8571a3789d47d37b6a28cdb04d421ce049ca11f44c00dc2e49e6a0b2638bc0df",
+      "original_path": "src/JacobsthalAlloc.lean",
+      "original_git_blob": "4a27f183cabca03096f6df3e2bfdce709a0241ab",
+      "kind": "edited"
+    },
+    "JacobsthalAllowance": {
+      "path": "JacobsthalAllowance.lean",
+      "sha256": "f3561eaf7986f27f241fe6e597903a2ea0193cf6b8a04c34873aebe24b53df5a",
+      "normalized_sha256": "f3561eaf7986f27f241fe6e597903a2ea0193cf6b8a04c34873aebe24b53df5a",
+      "original_path": "src/JacobsthalAllowance.lean",
+      "original_git_blob": "16a36c0166feda8eae6eba69b03e66a818ae34bd",
+      "kind": "unchanged"
+    },
+    "JacobsthalAmbiguous": {
+      "path": "JacobsthalAmbiguous.lean",
+      "sha256": "d06bef087a90d4eb38795163bd3d9ed3e23dcfadc9c60460be63e5a2621a859d",
+      "normalized_sha256": "d06bef087a90d4eb38795163bd3d9ed3e23dcfadc9c60460be63e5a2621a859d",
+      "original_path": "src/JacobsthalAmbiguous.lean",
+      "original_git_blob": "c02758142a8bd1382f79a500b41cdbfa4f1ff1e8",
+      "kind": "unchanged"
+    },
+    "JacobsthalAnalytic": {
+      "path": "JacobsthalAnalytic.lean",
+      "sha256": "ed08a1e0bb3c35b9f6191627e3c2349dcfd94bbb13a85f38d17f3b99565cd972",
+      "normalized_sha256": "ed08a1e0bb3c35b9f6191627e3c2349dcfd94bbb13a85f38d17f3b99565cd972",
+      "original_path": "src/JacobsthalAnalytic.lean",
+      "original_git_blob": "396fc017c0a3f4ec261971ec1d6eeb60e6cb0b34",
+      "kind": "unchanged"
+    },
+    "JacobsthalArgument": {
+      "path": "JacobsthalArgument.lean",
+      "sha256": "59c7158a5d168d814aae66e7b03360b3df0fc584563ac6818ee93ee18f499848",
+      "normalized_sha256": "59c7158a5d168d814aae66e7b03360b3df0fc584563ac6818ee93ee18f499848",
+      "original_path": "src/JacobsthalArgument.lean",
+      "original_git_blob": "8b8ffe3664f741572f5872075ce95fd305a6b958",
+      "kind": "edited"
+    },
+    "JacobsthalAtomMoment": {
+      "path": "JacobsthalAtomMoment.lean",
+      "sha256": "05d1768fc45c2c2d32d7e82a29fe3ae3098e2d0a535ccc66ec89d2a3fa673423",
+      "normalized_sha256": "05d1768fc45c2c2d32d7e82a29fe3ae3098e2d0a535ccc66ec89d2a3fa673423",
+      "original_path": "src/JacobsthalAtomMoment.lean",
+      "original_git_blob": "a7966832823dd36107045f4a2dc469ff3b9d2179",
+      "kind": "unchanged"
+    },
+    "JacobsthalBalance": {
+      "path": "JacobsthalBalance.lean",
+      "sha256": "d7d0c8eb22e0b6db3580275c5d2f9e11589cf533758d68bd99a2c06ef227cc07",
+      "normalized_sha256": "d7d0c8eb22e0b6db3580275c5d2f9e11589cf533758d68bd99a2c06ef227cc07",
+      "original_path": "src/JacobsthalBalance.lean",
+      "original_git_blob": "f79ff5fcdbc12b783a315399576f9f7a05d53f51",
+      "kind": "unchanged"
+    },
+    "JacobsthalBandCount": {
+      "path": "JacobsthalBandCount.lean",
+      "sha256": "56845ee2c01433418e013bc4865ca471a491aba6d77a87c6a80b651a206ade20",
+      "normalized_sha256": "56845ee2c01433418e013bc4865ca471a491aba6d77a87c6a80b651a206ade20",
+      "original_path": "src/JacobsthalBandCount.lean",
+      "original_git_blob": "8b23e46e5f2bc0f3139e1726cfc42c9ddbaa5f28",
+      "kind": "edited"
+    },
+    "JacobsthalBandMass": {
+      "path": "JacobsthalBandMass.lean",
+      "sha256": "02ec13fea79797663c486022ea83ff2f347690e2ccdee975e382e5737ed0619f",
+      "normalized_sha256": "02ec13fea79797663c486022ea83ff2f347690e2ccdee975e382e5737ed0619f",
+      "original_path": "src/JacobsthalBandMass.lean",
+      "original_git_blob": "76bde1db66e94e165ab6f5d53d19a96b5625d903",
+      "kind": "unchanged"
+    },
+    "JacobsthalBandSieve": {
+      "path": "JacobsthalBandSieve.lean",
+      "sha256": "03e0e4c026ccc5209ce05b46b35883efa008b4c338787b798b202131f72c5826",
+      "normalized_sha256": "03e0e4c026ccc5209ce05b46b35883efa008b4c338787b798b202131f72c5826",
+      "original_path": "src/JacobsthalBandSieve.lean",
+      "original_git_blob": "4a0e871db9c8e62c98739a698fce8d113c2fa61f",
+      "kind": "unchanged"
+    },
+    "JacobsthalBase": {
+      "path": "JacobsthalBase.lean",
+      "sha256": "1eaf305008503d8383341e59c085d8e2a71b6aedca7951327a3f3fb8985be6fe",
+      "normalized_sha256": "1eaf305008503d8383341e59c085d8e2a71b6aedca7951327a3f3fb8985be6fe",
+      "original_path": "src/JacobsthalBase.lean",
+      "original_git_blob": "a2e807752bb8157630805cd339b23ef9ad447b2c",
+      "kind": "unchanged"
+    },
+    "JacobsthalBinScale": {
+      "path": "JacobsthalBinScale.lean",
+      "sha256": "c1396992cf376436c35e5d1b759a3c3608e0361d1150f2ee8fa492124023f74b",
+      "normalized_sha256": "c1396992cf376436c35e5d1b759a3c3608e0361d1150f2ee8fa492124023f74b",
+      "original_path": "src/JacobsthalBinScale.lean",
+      "original_git_blob": "3f3b531e5032a0bbf53a244667dbb551de981dd1",
+      "kind": "unchanged"
+    },
+    "JacobsthalBinSupply": {
+      "path": "JacobsthalBinSupply.lean",
+      "sha256": "8d4fbbd7ad43757fbc025ec5ae44bae8bc26710a1fdc213186931c3678867ea5",
+      "normalized_sha256": "8d4fbbd7ad43757fbc025ec5ae44bae8bc26710a1fdc213186931c3678867ea5",
+      "original_path": "src/JacobsthalBinSupply.lean",
+      "original_git_blob": "ce97b3b6376e0ecc186229ae2f2d4146b7ff0eeb",
+      "kind": "unchanged"
+    },
+    "JacobsthalBlockCount": {
+      "path": "JacobsthalBlockCount.lean",
+      "sha256": "34d1b83d3ab6f56564c67f4c7629740998195264ddbcf43b66bdba08b57a9b2f",
+      "normalized_sha256": "34d1b83d3ab6f56564c67f4c7629740998195264ddbcf43b66bdba08b57a9b2f",
+      "original_path": "src/JacobsthalBlockCount.lean",
+      "original_git_blob": "9978b37699f6ccdd8ff588a599985f16a8bacd86",
+      "kind": "unchanged"
+    },
+    "JacobsthalBlockError": {
+      "path": "JacobsthalBlockError.lean",
+      "sha256": "17d87ba2f3a1bbc2b36b7e4295bcd74b85cf89980fa42a4ae0edd85a60a1b134",
+      "normalized_sha256": "17d87ba2f3a1bbc2b36b7e4295bcd74b85cf89980fa42a4ae0edd85a60a1b134",
+      "original_path": "src/JacobsthalBlockError.lean",
+      "original_git_blob": "ad2432f416265c53101b079688808c561f876eb6",
+      "kind": "unchanged"
+    },
+    "JacobsthalBlockModel": {
+      "path": "JacobsthalBlockModel.lean",
+      "sha256": "f7720ca9968c6ad262f19bd3c1d86a5f47db03a507456ed5e13e0d8b05eed5b6",
+      "normalized_sha256": "f7720ca9968c6ad262f19bd3c1d86a5f47db03a507456ed5e13e0d8b05eed5b6",
+      "original_path": "src/JacobsthalBlockModel.lean",
+      "original_git_blob": "a1dc01bdce6418ef60c8a4659782d6213039d444",
+      "kind": "unchanged"
+    },
+    "JacobsthalBonferroni": {
+      "path": "JacobsthalBonferroni.lean",
+      "sha256": "b8fdf978f29a163df7d644116521e52cfbc4ca6636ae9d5eec9b20987c110587",
+      "normalized_sha256": "b8fdf978f29a163df7d644116521e52cfbc4ca6636ae9d5eec9b20987c110587",
+      "original_path": "src/JacobsthalBonferroni.lean",
+      "original_git_blob": "9282f85cc894db8a5995b44e05c7b67a6dc89f6e",
+      "kind": "edited"
+    },
+    "JacobsthalBonferroniError": {
+      "path": "JacobsthalBonferroniError.lean",
+      "sha256": "a28e569d66e44be45d14fe35e525850b5c6144eb8ef7ae7aea02efce8a1929ac",
+      "normalized_sha256": "a28e569d66e44be45d14fe35e525850b5c6144eb8ef7ae7aea02efce8a1929ac",
+      "original_path": "src/JacobsthalBonferroniError.lean",
+      "original_git_blob": "73a8d28c4436860e45ffbdf69ad0f6466f4cc866",
+      "kind": "edited"
+    },
+    "JacobsthalBookCost": {
+      "path": "JacobsthalBookCost.lean",
+      "sha256": "60be75ebff74926f65ad4a546ef281654b5ead562d78dcd73b851988c67fd54d",
+      "normalized_sha256": "60be75ebff74926f65ad4a546ef281654b5ead562d78dcd73b851988c67fd54d",
+      "original_path": "src/JacobsthalBookCost.lean",
+      "original_git_blob": "25cce7236824873a22e8f264783f0fd451681cde",
+      "kind": "unchanged"
+    },
+    "JacobsthalBoundary": {
+      "path": "JacobsthalBoundary.lean",
+      "sha256": "9b6427fc5826ea48f151ed7d61687dc1017e0188bfbec848d3f1cd72b8d29b7e",
+      "normalized_sha256": "9b6427fc5826ea48f151ed7d61687dc1017e0188bfbec848d3f1cd72b8d29b7e",
+      "original_path": "src/JacobsthalBoundary.lean",
+      "original_git_blob": "2e4f673637447a251fa468e2a99bf2d0d21c0108",
+      "kind": "edited"
+    },
+    "JacobsthalBoundaryKernel": {
+      "path": "JacobsthalBoundaryKernel.lean",
+      "sha256": "40cd03587f657f78b6efcc71c7f8114dbe6f4540430bcc7e8cd73146675ead72",
+      "normalized_sha256": "40cd03587f657f78b6efcc71c7f8114dbe6f4540430bcc7e8cd73146675ead72",
+      "original_path": "src/JacobsthalBoundaryKernel.lean",
+      "original_git_blob": "d76fdeb5bc14f4b50ba70017ae8c35477a176aa2",
+      "kind": "edited"
+    },
+    "JacobsthalBoundaryRow": {
+      "path": "JacobsthalBoundaryRow.lean",
+      "sha256": "1ec242d08d6525cc0676f75529048a883a6999b069f9af172042dab01c14b842",
+      "normalized_sha256": "1ec242d08d6525cc0676f75529048a883a6999b069f9af172042dab01c14b842",
+      "original_path": "src/JacobsthalBoundaryRow.lean",
+      "original_git_blob": "75149b9828836dd32e075008be718c272274a98b",
+      "kind": "unchanged"
+    },
+    "JacobsthalBridge": {
+      "path": "JacobsthalBridge.lean",
+      "sha256": "2805c667c1084d0e9d2533460464357e73dcfb7ae5107d512639fd9cdf30f359",
+      "normalized_sha256": "2805c667c1084d0e9d2533460464357e73dcfb7ae5107d512639fd9cdf30f359",
+      "original_path": "src/JacobsthalBridge.lean",
+      "original_git_blob": "2b099cd3f0b6a97f7feb2189d01d7270e2ad1bfd",
+      "kind": "unchanged"
+    },
+    "JacobsthalBridgeCover": {
+      "path": "JacobsthalBridgeCover.lean",
+      "sha256": "2b951f63272525fc4404ace83a9b5e4f83b5d1b311827e97775dc5c3b7ba943c",
+      "normalized_sha256": "2b951f63272525fc4404ace83a9b5e4f83b5d1b311827e97775dc5c3b7ba943c",
+      "original_path": "src/JacobsthalBridgeCover.lean",
+      "original_git_blob": "90d7cc8a37949c9f055acc45aa3f06644fc21268",
+      "kind": "unchanged"
+    },
+    "JacobsthalBridgeLaw": {
+      "path": "JacobsthalBridgeLaw.lean",
+      "sha256": "ca9fe792f721d41cd36d1399b43c190da0ff6b954b37f0dbd7d03d0897a028e8",
+      "normalized_sha256": "ca9fe792f721d41cd36d1399b43c190da0ff6b954b37f0dbd7d03d0897a028e8",
+      "original_path": "src/JacobsthalBridgeLaw.lean",
+      "original_git_blob": "27f1570bb8d27500c4c02710b6b468d643cea610",
+      "kind": "unchanged"
+    },
+    "JacobsthalBridgeMass": {
+      "path": "JacobsthalBridgeMass.lean",
+      "sha256": "f4c9089104a28c4ddbfaa629dce65bb7f9b8fa844692b59115b0f3082fec81d2",
+      "normalized_sha256": "f4c9089104a28c4ddbfaa629dce65bb7f9b8fa844692b59115b0f3082fec81d2",
+      "original_path": "src/JacobsthalBridgeMass.lean",
+      "original_git_blob": "7fb19b28499117c2950f31cc222d56bbcef6ef9f",
+      "kind": "unchanged"
+    },
+    "JacobsthalBridgePair": {
+      "path": "JacobsthalBridgePair.lean",
+      "sha256": "cd67e983313c700d12947a998f1b0b8e905fb5a0b69dbc2dddb67b39663f4025",
+      "normalized_sha256": "cd67e983313c700d12947a998f1b0b8e905fb5a0b69dbc2dddb67b39663f4025",
+      "original_path": "src/JacobsthalBridgePair.lean",
+      "original_git_blob": "e99efaddf9688fbf96d755d35c06e859d0d3887c",
+      "kind": "unchanged"
+    },
+    "JacobsthalBridgeScale": {
+      "path": "JacobsthalBridgeScale.lean",
+      "sha256": "658c2083247d2178100bbad6b9af43b7357b5df93344fa0e6c783fbcf13f687d",
+      "normalized_sha256": "658c2083247d2178100bbad6b9af43b7357b5df93344fa0e6c783fbcf13f687d",
+      "original_path": "src/JacobsthalBridgeScale.lean",
+      "original_git_blob": "96a8dc841d279720d14202d21d84990e10f85f98",
+      "kind": "unchanged"
+    },
+    "JacobsthalBuchstab": {
+      "path": "JacobsthalBuchstab.lean",
+      "sha256": "d823501fca55b585ea025fb9172e62e04e4eb52d8dd90b021848af58c25f803b",
+      "normalized_sha256": "d823501fca55b585ea025fb9172e62e04e4eb52d8dd90b021848af58c25f803b",
+      "original_path": "src/JacobsthalBuchstab.lean",
+      "original_git_blob": "88697d6a5c8e6696b4b4c21e7c931cc2c7acb4aa",
+      "kind": "unchanged"
+    },
+    "JacobsthalBuffer": {
+      "path": "JacobsthalBuffer.lean",
+      "sha256": "be24fb7d38efdd50f2cd989eecaaaf3055c565f6518d5092aa0cf27e83e0436b",
+      "normalized_sha256": "be24fb7d38efdd50f2cd989eecaaaf3055c565f6518d5092aa0cf27e83e0436b",
+      "original_path": "src/JacobsthalBuffer.lean",
+      "original_git_blob": "f520b2ff8498569406114bf9fe92b5a7143f33f3",
+      "kind": "unchanged"
+    },
+    "JacobsthalCandidate": {
+      "path": "JacobsthalCandidate.lean",
+      "sha256": "ce3ecef5b21b51dbc4df82a8965bc833a6ccb87fc78095ec42bb9ce4db29e4b9",
+      "normalized_sha256": "ce3ecef5b21b51dbc4df82a8965bc833a6ccb87fc78095ec42bb9ce4db29e4b9",
+      "original_path": "src/JacobsthalCandidate.lean",
+      "original_git_blob": "d5c663c1640c8a5d7373f41e4805a01c21df7914",
+      "kind": "unchanged"
+    },
+    "JacobsthalCatalog": {
+      "path": "JacobsthalCatalog.lean",
+      "sha256": "0f42df65520fb06f4d378e7fce9c7e6002b2870fd0d1d8838536ef4f281bf90f",
+      "normalized_sha256": "0f42df65520fb06f4d378e7fce9c7e6002b2870fd0d1d8838536ef4f281bf90f",
+      "original_path": "src/JacobsthalCatalog.lean",
+      "original_git_blob": "d8fe5865b4de8e5edd7a37d1b81a364d7578704e",
+      "kind": "unchanged"
+    },
+    "JacobsthalCatalogBound": {
+      "path": "JacobsthalCatalogBound.lean",
+      "sha256": "3b6cf709af9425e201df5566d06768e9306602a55302b015af3386c6b0fefd75",
+      "normalized_sha256": "3b6cf709af9425e201df5566d06768e9306602a55302b015af3386c6b0fefd75",
+      "original_path": "src/JacobsthalCatalogBound.lean",
+      "original_git_blob": "d4742706d3f6d4340b7ad6fcb792347b99968e84",
+      "kind": "unchanged"
+    },
+    "JacobsthalCenterCollision": {
+      "path": "JacobsthalCenterCollision.lean",
+      "sha256": "8f2586d9923dbe010111927318e4978938f31230ab70599c4b213c3f805a542e",
+      "normalized_sha256": "8f2586d9923dbe010111927318e4978938f31230ab70599c4b213c3f805a542e",
+      "original_path": "src/JacobsthalCenterCollision.lean",
+      "original_git_blob": "83b5f25732e9ef801ea12ebbe3b78b38fb49e960",
+      "kind": "unchanged"
+    },
+    "JacobsthalCenterPaths": {
+      "path": "JacobsthalCenterPaths.lean",
+      "sha256": "ac4f09177bc5c432c38f72591bf3ab3c434b06253007729e4f0f6774e1d7a4d3",
+      "normalized_sha256": "ac4f09177bc5c432c38f72591bf3ab3c434b06253007729e4f0f6774e1d7a4d3",
+      "original_path": "src/JacobsthalCenterPaths.lean",
+      "original_git_blob": "93e81ed9d0b643676f68f8049fce519fe602f885",
+      "kind": "unchanged"
+    },
+    "JacobsthalCentered": {
+      "path": "JacobsthalCentered.lean",
+      "sha256": "3f108e0d380ed30f489eceafee6e26cacd2689471aa0f66b57ecdf74f74bdcee",
+      "normalized_sha256": "3f108e0d380ed30f489eceafee6e26cacd2689471aa0f66b57ecdf74f74bdcee",
+      "original_path": "src/JacobsthalCentered.lean",
+      "original_git_blob": "e0b16f26f0aba9f363fba7c1a1088500b3bb5d60",
+      "kind": "unchanged"
+    },
+    "JacobsthalCharacter": {
+      "path": "JacobsthalCharacter.lean",
+      "sha256": "f7f2c7f224047b8bb784a578d7dc01d71a14104d145c7b2a40d4338d2c19009f",
+      "normalized_sha256": "f7f2c7f224047b8bb784a578d7dc01d71a14104d145c7b2a40d4338d2c19009f",
+      "original_path": "src/JacobsthalCharacter.lean",
+      "original_git_blob": "96fc7117a33a1ee5cb3247c8183bd38ecfc72d0f",
+      "kind": "edited"
+    },
+    "JacobsthalChildScale": {
+      "path": "JacobsthalChildScale.lean",
+      "sha256": "aa50dbe49e669ef81d7ab1c264091672adcbd45b7d6480622501ffeaa0fd497b",
+      "normalized_sha256": "aa50dbe49e669ef81d7ab1c264091672adcbd45b7d6480622501ffeaa0fd497b",
+      "original_path": "src/JacobsthalChildScale.lean",
+      "original_git_blob": "6620811bd2f179a4f2330971729932d074fcb5d7",
+      "kind": "unchanged"
+    },
+    "JacobsthalClassEnergy": {
+      "path": "JacobsthalClassEnergy.lean",
+      "sha256": "f20a1e398575eacd04b9871472f419784ed282b7d211b54b9f365066be7e0848",
+      "normalized_sha256": "f20a1e398575eacd04b9871472f419784ed282b7d211b54b9f365066be7e0848",
+      "original_path": "src/JacobsthalClassEnergy.lean",
+      "original_git_blob": "724e93e2aa9c876cfe69f8f0be914282b6282503",
+      "kind": "edited"
+    },
+    "JacobsthalCoeffMoment": {
+      "path": "JacobsthalCoeffMoment.lean",
+      "sha256": "66d6cbbadcb049c12d347a5566b65a80e4e94982b7a5bfc7c12a89addd1677b9",
+      "normalized_sha256": "66d6cbbadcb049c12d347a5566b65a80e4e94982b7a5bfc7c12a89addd1677b9",
+      "original_path": "src/JacobsthalCoeffMoment.lean",
+      "original_git_blob": "151ebce88cf3fd6fb0d61eb3a2021414a59d3221",
+      "kind": "unchanged"
+    },
+    "JacobsthalCoefficient": {
+      "path": "JacobsthalCoefficient.lean",
+      "sha256": "99aab37d08f7e4ff75e590d7d10057da892d1dddd41189101261831e88993828",
+      "normalized_sha256": "99aab37d08f7e4ff75e590d7d10057da892d1dddd41189101261831e88993828",
+      "original_path": "src/JacobsthalCoefficient.lean",
+      "original_git_blob": "c5b494b59fb4905a0cb0ce2a556c1425da14ebe3",
+      "kind": "unchanged"
+    },
+    "JacobsthalCollision": {
+      "path": "JacobsthalCollision.lean",
+      "sha256": "8cd5aa0652d698ab4a35085f66b9ad44a9c676d4aa828fa73d840e274215b4aa",
+      "normalized_sha256": "8cd5aa0652d698ab4a35085f66b9ad44a9c676d4aa828fa73d840e274215b4aa",
+      "original_path": "src/JacobsthalCollision.lean",
+      "original_git_blob": "9bd26cb4ca6b4195dcdb445f08a6c9c6743d4731",
+      "kind": "unchanged"
+    },
+    "JacobsthalCommonPaths": {
+      "path": "JacobsthalCommonPaths.lean",
+      "sha256": "6c9da2fcc8e8511593be7bd20743ebd4887c08e9b5559e66af5d9e50ac19f3e6",
+      "normalized_sha256": "6c9da2fcc8e8511593be7bd20743ebd4887c08e9b5559e66af5d9e50ac19f3e6",
+      "original_path": "src/JacobsthalCommonPaths.lean",
+      "original_git_blob": "0676ad5914a18688e1e5b6299bf4af5cfcfb4baa",
+      "kind": "unchanged"
+    },
+    "JacobsthalComponent": {
+      "path": "JacobsthalComponent.lean",
+      "sha256": "b457f9d3c88d7cee9e5075a52c42db99826e11ca11fb33aee6cb410a5e87bdd9",
+      "normalized_sha256": "b457f9d3c88d7cee9e5075a52c42db99826e11ca11fb33aee6cb410a5e87bdd9",
+      "original_path": "src/JacobsthalComponent.lean",
+      "original_git_blob": "2f5c1fc34a2831c6a93453648ec1466483bb0f28",
+      "kind": "unchanged"
+    },
+    "JacobsthalConcrete": {
+      "path": "JacobsthalConcrete.lean",
+      "sha256": "ccf781bd82ddf8802c8a076d85e3ff94b856997d3fc149ad4f45dfbefabcc9f7",
+      "normalized_sha256": "ccf781bd82ddf8802c8a076d85e3ff94b856997d3fc149ad4f45dfbefabcc9f7",
+      "original_path": "src/JacobsthalConcrete.lean",
+      "original_git_blob": "a19645696fb6cd60e4a3cc3c6b7b52cafec51534",
+      "kind": "unchanged"
+    },
+    "JacobsthalCongruence": {
+      "path": "JacobsthalCongruence.lean",
+      "sha256": "cb7fabb16fecc4f3a1d8e636ce6fe9c2fd17f2ac31feebd59d2403aacf7b894b",
+      "normalized_sha256": "cb7fabb16fecc4f3a1d8e636ce6fe9c2fd17f2ac31feebd59d2403aacf7b894b",
+      "original_path": "src/JacobsthalCongruence.lean",
+      "original_git_blob": "d1e88a71aa38fd53f4245ba756fca32c41294316",
+      "kind": "unchanged"
+    },
+    "JacobsthalCopyScale": {
+      "path": "JacobsthalCopyScale.lean",
+      "sha256": "42517041f9479e819a3967accf0d15a6cefcaf50095fc241387dfd2cec65653b",
+      "normalized_sha256": "42517041f9479e819a3967accf0d15a6cefcaf50095fc241387dfd2cec65653b",
+      "original_path": "src/JacobsthalCopyScale.lean",
+      "original_git_blob": "9de62010c21b62175c2caf36e410e21596e644de",
+      "kind": "unchanged"
+    },
+    "JacobsthalCoreLength": {
+      "path": "JacobsthalCoreLength.lean",
+      "sha256": "231ef9ce292004171af548e24f45012cbe29e2871878b1d822308de3dce079ff",
+      "normalized_sha256": "231ef9ce292004171af548e24f45012cbe29e2871878b1d822308de3dce079ff",
+      "original_path": "src/JacobsthalCoreLength.lean",
+      "original_git_blob": "9dbbfedbb979af263d69671a9a26b3460dea4586",
+      "kind": "unchanged"
+    },
+    "JacobsthalCosts": {
+      "path": "JacobsthalCosts.lean",
+      "sha256": "57174a1ef66c2696214728432a0ede9ddab6560a9abafed9902cc9abf129b34d",
+      "normalized_sha256": "57174a1ef66c2696214728432a0ede9ddab6560a9abafed9902cc9abf129b34d",
+      "original_path": "src/JacobsthalCosts.lean",
+      "original_git_blob": "113b76c2665d71fe9c9d0e35d745eead8f939aec",
+      "kind": "unchanged"
+    },
+    "JacobsthalCurve": {
+      "path": "JacobsthalCurve.lean",
+      "sha256": "b455b37d4fca4ae7189287c64a729855175c4e07fac4d0affa27fa96791c2e96",
+      "normalized_sha256": "b455b37d4fca4ae7189287c64a729855175c4e07fac4d0affa27fa96791c2e96",
+      "original_path": "src/JacobsthalCurve.lean",
+      "original_git_blob": "f7cb45e1493f55b5d499028d8d8f926e1d15a865",
+      "kind": "unchanged"
+    },
+    "JacobsthalCurvePaths": {
+      "path": "JacobsthalCurvePaths.lean",
+      "sha256": "c06922b4d3be900509315f2f59380f45b0d061d218e094339a81eefb8e2a3bf7",
+      "normalized_sha256": "c06922b4d3be900509315f2f59380f45b0d061d218e094339a81eefb8e2a3bf7",
+      "original_path": "src/JacobsthalCurvePaths.lean",
+      "original_git_blob": "025dc0a0c6b6deebfc8347a1bef7379752937612",
+      "kind": "unchanged"
+    },
+    "JacobsthalCutoffMass": {
+      "path": "JacobsthalCutoffMass.lean",
+      "sha256": "d70dba2f22835a3f926d71b2964a989f51f5a7aad1dda405e744904d9cd01f6d",
+      "normalized_sha256": "d70dba2f22835a3f926d71b2964a989f51f5a7aad1dda405e744904d9cd01f6d",
+      "original_path": "src/JacobsthalCutoffMass.lean",
+      "original_git_blob": "66cf082c38958ee03f67cda210342db4d57287e4",
+      "kind": "unchanged"
+    },
+    "JacobsthalDecay": {
+      "path": "JacobsthalDecay.lean",
+      "sha256": "54a65669b475f80bb08e0b758bd1225478ce54f8ce617c115b1231c2636058d2",
+      "normalized_sha256": "54a65669b475f80bb08e0b758bd1225478ce54f8ce617c115b1231c2636058d2",
+      "original_path": "src/JacobsthalDecay.lean",
+      "original_git_blob": "b5952d108b420c6b555ef1a2dafbdc7f55c5606b",
+      "kind": "unchanged"
+    },
+    "JacobsthalDecode": {
+      "path": "JacobsthalDecode.lean",
+      "sha256": "bcc74fa34c9bca033c2c80b363908ee14173e67cfaa864aedba7c4b4d58782f3",
+      "normalized_sha256": "bcc74fa34c9bca033c2c80b363908ee14173e67cfaa864aedba7c4b4d58782f3",
+      "original_path": "src/JacobsthalDecode.lean",
+      "original_git_blob": "db2b9b965d977b5d399a039fe77ebc9a28619db0",
+      "kind": "unchanged"
+    },
+    "JacobsthalDecompose": {
+      "path": "JacobsthalDecompose.lean",
+      "sha256": "dbd81434d900dbf99f7f4158c9506e78f09f41f6355354ca7e742e5f56a7612a",
+      "normalized_sha256": "dbd81434d900dbf99f7f4158c9506e78f09f41f6355354ca7e742e5f56a7612a",
+      "original_path": "src/JacobsthalDecompose.lean",
+      "original_git_blob": "9eef630b5d67b660eece8023bd40ee629b85a9af",
+      "kind": "unchanged"
+    },
+    "JacobsthalDenominator": {
+      "path": "JacobsthalDenominator.lean",
+      "sha256": "f78bc989f9699def116466952761e13129b390577c9c6f0736c7d20b1d87c544",
+      "normalized_sha256": "f78bc989f9699def116466952761e13129b390577c9c6f0736c7d20b1d87c544",
+      "original_path": "src/JacobsthalDenominator.lean",
+      "original_git_blob": "211c81c0f2396517adb82a9c37daa8bd6b7cf1bb",
+      "kind": "unchanged"
+    },
+    "JacobsthalDensity": {
+      "path": "JacobsthalDensity.lean",
+      "sha256": "d8b231c919f9f12136765a6f53d00c1c5138c5a5943a068b89f20f09d0a064b4",
+      "normalized_sha256": "d8b231c919f9f12136765a6f53d00c1c5138c5a5943a068b89f20f09d0a064b4",
+      "original_path": "src/JacobsthalDensity.lean",
+      "original_git_blob": "a6512ae377c41f0ef818dd1efb0a6035bd66d5f5",
+      "kind": "unchanged"
+    },
+    "JacobsthalDifference": {
+      "path": "JacobsthalDifference.lean",
+      "sha256": "d0b107c4d1f56be9b4a4fc7279db0864dc5ef3186d308c45469fad3500e82db1",
+      "normalized_sha256": "d0b107c4d1f56be9b4a4fc7279db0864dc5ef3186d308c45469fad3500e82db1",
+      "original_path": "src/JacobsthalDifference.lean",
+      "original_git_blob": "d099c75e77b298d7b662064bb8813a3c779a17e9",
+      "kind": "unchanged"
+    },
+    "JacobsthalDiscrepancy": {
+      "path": "JacobsthalDiscrepancy.lean",
+      "sha256": "8bc8d8adeeac1009b017a7139c66966703aa0a986cd14f82a190b71133e900f7",
+      "normalized_sha256": "8bc8d8adeeac1009b017a7139c66966703aa0a986cd14f82a190b71133e900f7",
+      "original_path": "src/JacobsthalDiscrepancy.lean",
+      "original_git_blob": "865c1305d84b9fe5bb6eef446eff5f5b1c33dc67",
+      "kind": "unchanged"
+    },
+    "JacobsthalDivisorMoment": {
+      "path": "JacobsthalDivisorMoment.lean",
+      "sha256": "ea73d9a00088b0c72a77f645a6177b4d6eef75fe02c14a0fb9ec7356a0848a6e",
+      "normalized_sha256": "ea73d9a00088b0c72a77f645a6177b4d6eef75fe02c14a0fb9ec7356a0848a6e",
+      "original_path": "src/JacobsthalDivisorMoment.lean",
+      "original_git_blob": "c372a7a69b8b7250f7ba7a9fad4dc27ecda23f65",
+      "kind": "unchanged"
+    },
+    "JacobsthalDominant": {
+      "path": "JacobsthalDominant.lean",
+      "sha256": "863d0aa5c430f7a5a35a470c37d2ccfc4eb1feb53afe0d9c74118a1d0e4bc554",
+      "normalized_sha256": "863d0aa5c430f7a5a35a470c37d2ccfc4eb1feb53afe0d9c74118a1d0e4bc554",
+      "original_path": "src/JacobsthalDominant.lean",
+      "original_git_blob": "51f16fc760cc69218dbdcb4ea6a460ce637f51e8",
+      "kind": "unchanged"
+    },
+    "JacobsthalDrift": {
+      "path": "JacobsthalDrift.lean",
+      "sha256": "d967eb41cc105c6093a607e4106d7177fd0541b0486849f0ec775d5d7b4c3ab7",
+      "normalized_sha256": "d967eb41cc105c6093a607e4106d7177fd0541b0486849f0ec775d5d7b4c3ab7",
+      "original_path": "src/JacobsthalDrift.lean",
+      "original_git_blob": "4cb8979d7614bcadde743d33e326f4c5b1e2aea4",
+      "kind": "unchanged"
+    },
+    "JacobsthalDyadic": {
+      "path": "JacobsthalDyadic.lean",
+      "sha256": "fa5df69e4995e8ae412f1e8352994804e8e1836318e1ea9eddca60fae9b867d1",
+      "normalized_sha256": "fa5df69e4995e8ae412f1e8352994804e8e1836318e1ea9eddca60fae9b867d1",
+      "original_path": "src/JacobsthalDyadic.lean",
+      "original_git_blob": "28cb5800403d0cac2106fdc499b5b80be3fa843d",
+      "kind": "unchanged"
+    },
+    "JacobsthalEdges": {
+      "path": "JacobsthalEdges.lean",
+      "sha256": "c8b7fc8401b5ff3ce2cb41cfc9005bbb936a9bec006b414288960e5b6c7fc405",
+      "normalized_sha256": "c8b7fc8401b5ff3ce2cb41cfc9005bbb936a9bec006b414288960e5b6c7fc405",
+      "original_path": "src/JacobsthalEdges.lean",
+      "original_git_blob": "d259161f8a5992daaafba63a5f6b7a6c257910da",
+      "kind": "unchanged"
+    },
+    "JacobsthalEnd": {
+      "path": "JacobsthalEnd.lean",
+      "sha256": "d295e9642010063ba2e2746bcb980cc84a569bf90ea5376d9c2a915905c9a940",
+      "normalized_sha256": "d295e9642010063ba2e2746bcb980cc84a569bf90ea5376d9c2a915905c9a940",
+      "original_path": "src/JacobsthalEnd.lean",
+      "original_git_blob": "208dbffeb78bd78e82ba3c30febb2269678ec374",
+      "kind": "edited"
+    },
+    "JacobsthalEndShape": {
+      "path": "JacobsthalEndShape.lean",
+      "sha256": "4382cd627d48e5f02f8e4eb05fa5a4a6ae356a2e056b327639b5686bdaf960cf",
+      "normalized_sha256": "4382cd627d48e5f02f8e4eb05fa5a4a6ae356a2e056b327639b5686bdaf960cf",
+      "original_path": "src/JacobsthalEndShape.lean",
+      "original_git_blob": "c892e3a0c12a31bfa3f5e9a376b5724163839000",
+      "kind": "unchanged"
+    },
+    "JacobsthalEndpoint": {
+      "path": "JacobsthalEndpoint.lean",
+      "sha256": "cffc1448794033c7f05558065ab7363e8e79e6d5b65168cb405b3f83cf9a576e",
+      "normalized_sha256": "cffc1448794033c7f05558065ab7363e8e79e6d5b65168cb405b3f83cf9a576e",
+      "original_path": "src/JacobsthalEndpoint.lean",
+      "original_git_blob": "9b1045ad5adf9e96b7e3510218de94301ed61bcb",
+      "kind": "unchanged"
+    },
+    "JacobsthalEnergyFloor": {
+      "path": "JacobsthalEnergyFloor.lean",
+      "sha256": "19271bdb4780e5e90283041581d38b506303c84eacb37e9266f1c1cab2cacb0e",
+      "normalized_sha256": "19271bdb4780e5e90283041581d38b506303c84eacb37e9266f1c1cab2cacb0e",
+      "original_path": "src/JacobsthalEnergyFloor.lean",
+      "original_git_blob": "c6d8b3847597ba14a909d03f2618f3b46c6c4950",
+      "kind": "unchanged"
+    },
+    "JacobsthalEnvelope": {
+      "path": "JacobsthalEnvelope.lean",
+      "sha256": "281de1f2d7b7ba937d4e122b946921cf9dbb769d24c331fb523ab43797d5a743",
+      "normalized_sha256": "281de1f2d7b7ba937d4e122b946921cf9dbb769d24c331fb523ab43797d5a743",
+      "original_path": "src/JacobsthalEnvelope.lean",
+      "original_git_blob": "ffdab7729660e00b3457fc041c245f80e9811d27",
+      "kind": "unchanged"
+    },
+    "JacobsthalEulerBelow": {
+      "path": "JacobsthalEulerBelow.lean",
+      "sha256": "087ddec579724fc55ad9ebbfd46a39ff76210ba6c852dcfa1e1f7b7411eae284",
+      "normalized_sha256": "087ddec579724fc55ad9ebbfd46a39ff76210ba6c852dcfa1e1f7b7411eae284",
+      "original_path": "src/JacobsthalEulerBelow.lean",
+      "original_git_blob": "1846b269cc586f3db0ccb67069d73d41bcaf72bd",
+      "kind": "unchanged"
+    },
+    "JacobsthalEulerWeight": {
+      "path": "JacobsthalEulerWeight.lean",
+      "sha256": "88fc0cc8946948f766b38447d568d4f17518ae13fc2d26afc636b66fbdcc7f98",
+      "normalized_sha256": "88fc0cc8946948f766b38447d568d4f17518ae13fc2d26afc636b66fbdcc7f98",
+      "original_path": "src/JacobsthalEulerWeight.lean",
+      "original_git_blob": "762ad7108eb1c9baaa2ff6d811e27b27af99326e",
+      "kind": "unchanged"
+    },
+    "JacobsthalExcursion": {
+      "path": "JacobsthalExcursion.lean",
+      "sha256": "c16841934c901c5608d235ed19d94b8aae725598fff9e2f823035d97304fdcdf",
+      "normalized_sha256": "c16841934c901c5608d235ed19d94b8aae725598fff9e2f823035d97304fdcdf",
+      "original_path": "src/JacobsthalExcursion.lean",
+      "original_git_blob": "2f17e78f6e96814568ae36cf2e70d6aff5f5474f",
+      "kind": "unchanged"
+    },
+    "JacobsthalExpansion": {
+      "path": "JacobsthalExpansion.lean",
+      "sha256": "4b012d9bfe4662e5ccd0f127252b6e3f9ba4386273018fd14410f42cd73ed393",
+      "normalized_sha256": "4b012d9bfe4662e5ccd0f127252b6e3f9ba4386273018fd14410f42cd73ed393",
+      "original_path": "src/JacobsthalExpansion.lean",
+      "original_git_blob": "2b877a0780b3a98b836acf0e6c96f82ec0d19b5f",
+      "kind": "unchanged"
+    },
+    "JacobsthalExplicit": {
+      "path": "JacobsthalExplicit.lean",
+      "sha256": "fdb7570015285cd62f7d7844f4d0441391ea986d67af9acd662c5e71fba51691",
+      "normalized_sha256": "fdb7570015285cd62f7d7844f4d0441391ea986d67af9acd662c5e71fba51691",
+      "original_path": "src/JacobsthalExplicit.lean",
+      "original_git_blob": "528b8f71c3716431366315b98ded724bdf5b0d0d",
+      "kind": "unchanged"
+    },
+    "JacobsthalExposure": {
+      "path": "JacobsthalExposure.lean",
+      "sha256": "dcb68e5baf7284dcad10e299818bb01a94f9842301df1c7013183220ea467671",
+      "normalized_sha256": "dcb68e5baf7284dcad10e299818bb01a94f9842301df1c7013183220ea467671",
+      "original_path": "src/JacobsthalExposure.lean",
+      "original_git_blob": "6aa87cd4618c61e9c4d5a5192ccd4e5ba7fe8324",
+      "kind": "unchanged"
+    },
+    "JacobsthalExtension": {
+      "path": "JacobsthalExtension.lean",
+      "sha256": "c1634c4de76917ee9f67859b95945ccc9fb793dbb4db8db7794e574b8d65ff7b",
+      "normalized_sha256": "c1634c4de76917ee9f67859b95945ccc9fb793dbb4db8db7794e574b8d65ff7b",
+      "original_path": "src/JacobsthalExtension.lean",
+      "original_git_blob": "0fae14c97e09bbe774d082c5d3b69d18ebfd1f57",
+      "kind": "unchanged"
+    },
+    "JacobsthalFactorialDecay": {
+      "path": "JacobsthalFactorialDecay.lean",
+      "sha256": "75026609482c4f193ee4a3986112961ed2b7d52e2c7391bdc6625b12c96e307b",
+      "normalized_sha256": "75026609482c4f193ee4a3986112961ed2b7d52e2c7391bdc6625b12c96e307b",
+      "original_path": "src/JacobsthalFactorialDecay.lean",
+      "original_git_blob": "d1f64c961e7333de0ee73970c245a01d90d7421a",
+      "kind": "unchanged"
+    },
+    "JacobsthalFar": {
+      "path": "JacobsthalFar.lean",
+      "sha256": "446e62f5dc85ccf86c130eec1ff30df197a3bb67e0e7ed5360edbd8577be3b86",
+      "normalized_sha256": "446e62f5dc85ccf86c130eec1ff30df197a3bb67e0e7ed5360edbd8577be3b86",
+      "original_path": "src/JacobsthalFar.lean",
+      "original_git_blob": "0a55f6f75626871d773a486a35e98d77190dff74",
+      "kind": "unchanged"
+    },
+    "JacobsthalFarey": {
+      "path": "JacobsthalFarey.lean",
+      "sha256": "138dc7ce6fddd6f080d87f8999848f1bcedbff5c77f407cbc774b729feb0bdbf",
+      "normalized_sha256": "138dc7ce6fddd6f080d87f8999848f1bcedbff5c77f407cbc774b729feb0bdbf",
+      "original_path": "src/JacobsthalFarey.lean",
+      "original_git_blob": "c7f14d35719f6e4362d94643ea564b2a2598536e",
+      "kind": "unchanged"
+    },
+    "JacobsthalFiberCount": {
+      "path": "JacobsthalFiberCount.lean",
+      "sha256": "b62371f6f08b2a996d096246f1264a102944882fcea26d94e15d24c5a570c9c2",
+      "normalized_sha256": "b62371f6f08b2a996d096246f1264a102944882fcea26d94e15d24c5a570c9c2",
+      "original_path": "src/JacobsthalFiberCount.lean",
+      "original_git_blob": "4410beaecdb39379f34c5586a7069f42a2656baa",
+      "kind": "unchanged"
+    },
+    "JacobsthalFibers": {
+      "path": "JacobsthalFibers.lean",
+      "sha256": "fd40531dfb9ce3a7c57c8467c344c2ab86e6c29404f896be4d6c9b429fc86f63",
+      "normalized_sha256": "fd40531dfb9ce3a7c57c8467c344c2ab86e6c29404f896be4d6c9b429fc86f63",
+      "original_path": "src/JacobsthalFibers.lean",
+      "original_git_blob": "4aeb991f943db7bbdf34732606c1a34911998042",
+      "kind": "unchanged"
+    },
+    "JacobsthalFirstBand": {
+      "path": "JacobsthalFirstBand.lean",
+      "sha256": "661f3efc41b14b5b0c1bd29cdb59fb74725f0c2ddfb66ab1f5210cda3aeab384",
+      "normalized_sha256": "661f3efc41b14b5b0c1bd29cdb59fb74725f0c2ddfb66ab1f5210cda3aeab384",
+      "original_path": "src/JacobsthalFirstBand.lean",
+      "original_git_blob": "c648219478f1c3fe20a904de08785e463172a1fe",
+      "kind": "unchanged"
+    },
+    "JacobsthalFirstLaw": {
+      "path": "JacobsthalFirstLaw.lean",
+      "sha256": "11249055914641372138a53295d7a9b9def3921c4564b4f0fb780e94ca8d18c9",
+      "normalized_sha256": "11249055914641372138a53295d7a9b9def3921c4564b4f0fb780e94ca8d18c9",
+      "original_path": "src/JacobsthalFirstLaw.lean",
+      "original_git_blob": "078fab7cda01cf36e88f0b950fadc2c502ff7899",
+      "kind": "unchanged"
+    },
+    "JacobsthalFirstMismatch": {
+      "path": "JacobsthalFirstMismatch.lean",
+      "sha256": "059e20e52611bc3cc6d607482505f87f142284fc92dd03a02c4f3c75189ebdbe",
+      "normalized_sha256": "059e20e52611bc3cc6d607482505f87f142284fc92dd03a02c4f3c75189ebdbe",
+      "original_path": "src/JacobsthalFirstMismatch.lean",
+      "original_git_blob": "43803551aa8193be140e2030fdee691236ed2466",
+      "kind": "unchanged"
+    },
+    "JacobsthalFlatness": {
+      "path": "JacobsthalFlatness.lean",
+      "sha256": "b66ca9d87bf6e909e00d4f4a1ca5528de2dc275f76c05f01456f62b6891ee6c0",
+      "normalized_sha256": "b66ca9d87bf6e909e00d4f4a1ca5528de2dc275f76c05f01456f62b6891ee6c0",
+      "original_path": "src/JacobsthalFlatness.lean",
+      "original_git_blob": "6d5227e15f1f2ca64754ddfa145945127876244b",
+      "kind": "unchanged"
+    },
+    "JacobsthalFloorBands": {
+      "path": "JacobsthalFloorBands.lean",
+      "sha256": "a2ffaab80dd5fd2e3dee356c941a40fd1e84859e0ff6d1d3e25a0e7cb6433308",
+      "normalized_sha256": "a2ffaab80dd5fd2e3dee356c941a40fd1e84859e0ff6d1d3e25a0e7cb6433308",
+      "original_path": "src/JacobsthalFloorBands.lean",
+      "original_git_blob": "18e4c9db674d785a0e39cbc5295f183a8b421af7",
+      "kind": "unchanged"
+    },
+    "JacobsthalFlow": {
+      "path": "JacobsthalFlow.lean",
+      "sha256": "d61b7f8be9bc123101fcdd5205c569d59c59a434ed06706198ef8c08dcc6e945",
+      "normalized_sha256": "d61b7f8be9bc123101fcdd5205c569d59c59a434ed06706198ef8c08dcc6e945",
+      "original_path": "src/JacobsthalFlow.lean",
+      "original_git_blob": "9a84da8840c387d4daecc5742764d9f14a7eb73d",
+      "kind": "unchanged"
+    },
+    "JacobsthalFrameError": {
+      "path": "JacobsthalFrameError.lean",
+      "sha256": "64f32b81eb0de0cf8e5084f229e146f915a29cb87f136bf51bb767a246a6877d",
+      "normalized_sha256": "64f32b81eb0de0cf8e5084f229e146f915a29cb87f136bf51bb767a246a6877d",
+      "original_path": "src/JacobsthalFrameError.lean",
+      "original_git_blob": "2a2b09c128e0359496a78ceb78740c8a95487dc3",
+      "kind": "unchanged"
+    },
+    "JacobsthalGain": {
+      "path": "JacobsthalGain.lean",
+      "sha256": "1e70bc870a3952926453ba2e1348ecbc8cbccadc397690c7e0824f0346411de8",
+      "normalized_sha256": "1e70bc870a3952926453ba2e1348ecbc8cbccadc397690c7e0824f0346411de8",
+      "original_path": "src/JacobsthalGain.lean",
+      "original_git_blob": "6896b8370d7ad0e746b0ac1c7bd17438136cab97",
+      "kind": "unchanged"
+    },
+    "JacobsthalGapScale": {
+      "path": "JacobsthalGapScale.lean",
+      "sha256": "9d2262846a8efc93e27b0518f316303c304f6a815342a3edee71baef5bbd597f",
+      "normalized_sha256": "9d2262846a8efc93e27b0518f316303c304f6a815342a3edee71baef5bbd597f",
+      "original_path": "src/JacobsthalGapScale.lean",
+      "original_git_blob": "5a36a25b119143d9c99b75145e0a96f442d9fa5a",
+      "kind": "unchanged"
+    },
+    "JacobsthalGridCell": {
+      "path": "JacobsthalGridCell.lean",
+      "sha256": "885728b0109807297088a521c041ce99898cc5ca231d1ed49dc1e68ebc23f40e",
+      "normalized_sha256": "885728b0109807297088a521c041ce99898cc5ca231d1ed49dc1e68ebc23f40e",
+      "original_path": "src/JacobsthalGridCell.lean",
+      "original_git_blob": "0b1c6e0ae0ef508c5de87410c2a07b024837be79",
+      "kind": "edited"
+    },
+    "JacobsthalGridChange": {
+      "path": "JacobsthalGridChange.lean",
+      "sha256": "85871ce719387fb8e33dd526634b63cef2aa14dfec2418532b618f19f17c85ee",
+      "normalized_sha256": "85871ce719387fb8e33dd526634b63cef2aa14dfec2418532b618f19f17c85ee",
+      "original_path": "src/JacobsthalGridChange.lean",
+      "original_git_blob": "180ace07fada70731ffd4771c3055932b9f21af4",
+      "kind": "edited"
+    },
+    "JacobsthalGridCost": {
+      "path": "JacobsthalGridCost.lean",
+      "sha256": "8b356a1a86eaa44c0e5a99108497b522c3eda8cd0c28ebc9458ce3c3bd8c1029",
+      "normalized_sha256": "8b356a1a86eaa44c0e5a99108497b522c3eda8cd0c28ebc9458ce3c3bd8c1029",
+      "original_path": "src/JacobsthalGridCost.lean",
+      "original_git_blob": "548051f90f4b6d74ed5fded0fc44020750a85336",
+      "kind": "unchanged"
+    },
+    "JacobsthalGridCover": {
+      "path": "JacobsthalGridCover.lean",
+      "sha256": "63fe9c3e2e81d6fabef349a1bcc3faeff5663e98dda68909551976a6b17df198",
+      "normalized_sha256": "63fe9c3e2e81d6fabef349a1bcc3faeff5663e98dda68909551976a6b17df198",
+      "original_path": "src/JacobsthalGridCover.lean",
+      "original_git_blob": "ae6bc053dc535e47330842857f5bda31423d0d2a",
+      "kind": "unchanged"
+    },
+    "JacobsthalGridFactors": {
+      "path": "JacobsthalGridFactors.lean",
+      "sha256": "3ee8d91175c24aa828b42be504e0799345fb6d828dffe5d178b271e99e0a8cc8",
+      "normalized_sha256": "3ee8d91175c24aa828b42be504e0799345fb6d828dffe5d178b271e99e0a8cc8",
+      "original_path": "src/JacobsthalGridFactors.lean",
+      "original_git_blob": "d67e6dbadc4eb43754fb02184cdc6a03d461d71c",
+      "kind": "edited"
+    },
+    "JacobsthalGridLift": {
+      "path": "JacobsthalGridLift.lean",
+      "sha256": "a114112e2ee822574980d08929c73960c9fdca6983bb8f33ab72e34a35c0e7eb",
+      "normalized_sha256": "a114112e2ee822574980d08929c73960c9fdca6983bb8f33ab72e34a35c0e7eb",
+      "original_path": "src/JacobsthalGridLift.lean",
+      "original_git_blob": "526ed1031014d97aaaec33cf0d146698f5520c26",
+      "kind": "unchanged"
+    },
+    "JacobsthalGridLine": {
+      "path": "JacobsthalGridLine.lean",
+      "sha256": "d8ec6c873e57bc0a42a205f1112b51d1481aefd45afc4dd48a51a3e9c751e64a",
+      "normalized_sha256": "d8ec6c873e57bc0a42a205f1112b51d1481aefd45afc4dd48a51a3e9c751e64a",
+      "original_path": "src/JacobsthalGridLine.lean",
+      "original_git_blob": "4ae163d02743a0aaf180c43bf9549a2c5fe571fc",
+      "kind": "unchanged"
+    },
+    "JacobsthalGridLoss": {
+      "path": "JacobsthalGridLoss.lean",
+      "sha256": "340695a7617d837078484a39be893957e356ee5e6f0f805e5d17cc68f9ca5d4c",
+      "normalized_sha256": "340695a7617d837078484a39be893957e356ee5e6f0f805e5d17cc68f9ca5d4c",
+      "original_path": "src/JacobsthalGridLoss.lean",
+      "original_git_blob": "23a5a319ab5ace51b64c95430b46479d6ad83c7e",
+      "kind": "unchanged"
+    },
+    "JacobsthalGridMark": {
+      "path": "JacobsthalGridMark.lean",
+      "sha256": "a9d9844200f968def91de8e26d22b2c1ecdf0accb552b885341fc224a830b052",
+      "normalized_sha256": "a9d9844200f968def91de8e26d22b2c1ecdf0accb552b885341fc224a830b052",
+      "original_path": "src/JacobsthalGridMark.lean",
+      "original_git_blob": "9f9c71fc8ed8b8f3b5b7b0f871ffcbbdb4a90719",
+      "kind": "edited"
+    },
+    "JacobsthalGridPairs": {
+      "path": "JacobsthalGridPairs.lean",
+      "sha256": "95ff164e79ab6f2f0addc5f41441adb73d91f1e0a12d724d78bb0148c41d44dc",
+      "normalized_sha256": "95ff164e79ab6f2f0addc5f41441adb73d91f1e0a12d724d78bb0148c41d44dc",
+      "original_path": "src/JacobsthalGridPairs.lean",
+      "original_git_blob": "2fd003070e2b49b414874018b4d2d73a1d8567d4",
+      "kind": "edited"
+    },
+    "JacobsthalGridScale": {
+      "path": "JacobsthalGridScale.lean",
+      "sha256": "ef016b93c323cc14a9f27d83d52df8a68ae8a4f6ee4cdfb45ebaf71560387c4e",
+      "normalized_sha256": "ef016b93c323cc14a9f27d83d52df8a68ae8a4f6ee4cdfb45ebaf71560387c4e",
+      "original_path": "src/JacobsthalGridScale.lean",
+      "original_git_blob": "4b77b2ae16982a85610fefd973e57b3cdfccb33c",
+      "kind": "unchanged"
+    },
+    "JacobsthalGridSplit": {
+      "path": "JacobsthalGridSplit.lean",
+      "sha256": "318e152a94523a0308169c7f39f194c27feee572bd4a3aa42df17cd13c62448e",
+      "normalized_sha256": "318e152a94523a0308169c7f39f194c27feee572bd4a3aa42df17cd13c62448e",
+      "original_path": "src/JacobsthalGridSplit.lean",
+      "original_git_blob": "c764ac31db92f1f195808c721b23d1235f9137f0",
+      "kind": "unchanged"
+    },
+    "JacobsthalGroupChoice": {
+      "path": "JacobsthalGroupChoice.lean",
+      "sha256": "0c90d24deb92fd9d99f6c166c8c10b26e48014cc1cadc4e97113e33667a62825",
+      "normalized_sha256": "0c90d24deb92fd9d99f6c166c8c10b26e48014cc1cadc4e97113e33667a62825",
+      "original_path": "src/JacobsthalGroupChoice.lean",
+      "original_git_blob": "f7e9b4c07cad2bcbccd178a0056df9270fbc6d7c",
+      "kind": "unchanged"
+    },
+    "JacobsthalGrouped": {
+      "path": "JacobsthalGrouped.lean",
+      "sha256": "4a9e670d3fe0bfbeb92ac8b817c500729778ee66e85210db7e0d65fcedd32a2f",
+      "normalized_sha256": "4a9e670d3fe0bfbeb92ac8b817c500729778ee66e85210db7e0d65fcedd32a2f",
+      "original_path": "src/JacobsthalGrouped.lean",
+      "original_git_blob": "88f5f2d23767f229534bd698f7deeedc5dfc6b1f",
+      "kind": "unchanged"
+    },
+    "JacobsthalH2": {
+      "path": "JacobsthalH2.lean",
+      "sha256": "fbb09d29136556a3bd51ffd4570ff5f31ba659eead29f2ca65e86930260f5431",
+      "normalized_sha256": "fbb09d29136556a3bd51ffd4570ff5f31ba659eead29f2ca65e86930260f5431",
+      "original_path": "src/JacobsthalH2.lean",
+      "original_git_blob": "2ae41adc100704bf1d7b869aa180b1d5ae5943f5",
+      "kind": "unchanged"
+    },
+    "JacobsthalHarmonicShell": {
+      "path": "JacobsthalHarmonicShell.lean",
+      "sha256": "355ce7470d0bd314714cf075441c775a672ec49dfa22e59609263d27edaa1469",
+      "normalized_sha256": "355ce7470d0bd314714cf075441c775a672ec49dfa22e59609263d27edaa1469",
+      "original_path": "src/JacobsthalHarmonicShell.lean",
+      "original_git_blob": "12eff005f6b079f1b882116e776690af00c58cb4",
+      "kind": "unchanged"
+    },
+    "JacobsthalHarvest": {
+      "path": "JacobsthalHarvest.lean",
+      "sha256": "06d9b76f605c56ee5a5b6a8c7b5c33bb286804612a8a42afbf3d412a86b2377d",
+      "normalized_sha256": "06d9b76f605c56ee5a5b6a8c7b5c33bb286804612a8a42afbf3d412a86b2377d",
+      "original_path": "src/JacobsthalHarvest.lean",
+      "original_git_blob": "0bb3e4d8a8088cb903b20cdde76c7d324bcf4229",
+      "kind": "unchanged"
+    },
+    "JacobsthalHinge": {
+      "path": "JacobsthalHinge.lean",
+      "sha256": "281f273f04fc04c2e6b4e75651ab2bf1d5fef688b344e4896e55e534aae78b7b",
+      "normalized_sha256": "281f273f04fc04c2e6b4e75651ab2bf1d5fef688b344e4896e55e534aae78b7b",
+      "original_path": "src/JacobsthalHinge.lean",
+      "original_git_blob": "b4a4324789badae1f0720215b11b5d7cf4ac2501",
+      "kind": "unchanged"
+    },
+    "JacobsthalHistory": {
+      "path": "JacobsthalHistory.lean",
+      "sha256": "94f7b7dcf9512083768f865ad8fd90d1ff2dbcedf890a02b2cd93f5f81afb373",
+      "normalized_sha256": "94f7b7dcf9512083768f865ad8fd90d1ff2dbcedf890a02b2cd93f5f81afb373",
+      "original_path": "src/JacobsthalHistory.lean",
+      "original_git_blob": "6ed1dc391a1528b20d6f244e71e4688696962bc6",
+      "kind": "unchanged"
+    },
+    "JacobsthalHitRate": {
+      "path": "JacobsthalHitRate.lean",
+      "sha256": "22fe634117fbdc830a9717cefc68760f1e8821918f4300360e9a58046954e5b8",
+      "normalized_sha256": "22fe634117fbdc830a9717cefc68760f1e8821918f4300360e9a58046954e5b8",
+      "original_path": "src/JacobsthalHitRate.lean",
+      "original_git_blob": "dbd6a4f8a68fd3724ea888e885666fd00355091f",
+      "kind": "unchanged"
+    },
+    "JacobsthalInactive": {
+      "path": "JacobsthalInactive.lean",
+      "sha256": "20c8fde57f62717a82cc3ce9e8e865de109044e7387f6c06802037856b77dbc8",
+      "normalized_sha256": "20c8fde57f62717a82cc3ce9e8e865de109044e7387f6c06802037856b77dbc8",
+      "original_path": "src/JacobsthalInactive.lean",
+      "original_git_blob": "4144722b5cfff3f89542217f4a6bbbd61743aff5",
+      "kind": "unchanged"
+    },
+    "JacobsthalInduced": {
+      "path": "JacobsthalInduced.lean",
+      "sha256": "5cdb2166e6890011d4d488bcbdb0cb8daa6b191a2c05ad67202890d553f937b7",
+      "normalized_sha256": "5cdb2166e6890011d4d488bcbdb0cb8daa6b191a2c05ad67202890d553f937b7",
+      "original_path": "src/JacobsthalInduced.lean",
+      "original_git_blob": "7dcbd3a0807aa7c6cc728a7e7c71b00758413292",
+      "kind": "unchanged"
+    },
+    "JacobsthalIntercept": {
+      "path": "JacobsthalIntercept.lean",
+      "sha256": "f877336037b6c97bb7ea42a9cb850e66f02105f7a788c5b2077188b913d88850",
+      "normalized_sha256": "f877336037b6c97bb7ea42a9cb850e66f02105f7a788c5b2077188b913d88850",
+      "original_path": "src/JacobsthalIntercept.lean",
+      "original_git_blob": "bde4582f3990de0ae1d179f3cc23073f7cbdc336",
+      "kind": "unchanged"
+    },
+    "JacobsthalInterior": {
+      "path": "JacobsthalInterior.lean",
+      "sha256": "cc8da3fed9613ee490590817f11b33eb1a9792aa7ebf0ab298c6b27743427105",
+      "normalized_sha256": "cc8da3fed9613ee490590817f11b33eb1a9792aa7ebf0ab298c6b27743427105",
+      "original_path": "src/JacobsthalInterior.lean",
+      "original_git_blob": "4a8e6cda69d578deeb5d64b5de95499f5a3a91c8",
+      "kind": "unchanged"
+    },
+    "JacobsthalInterpolation": {
+      "path": "JacobsthalInterpolation.lean",
+      "sha256": "f3a4217ff63da3406ee1132be293400b33e8be696bc19ad6d0ee4745bb4b1c90",
+      "normalized_sha256": "f3a4217ff63da3406ee1132be293400b33e8be696bc19ad6d0ee4745bb4b1c90",
+      "original_path": "src/JacobsthalInterpolation.lean",
+      "original_git_blob": "24f2e9891b9411c355442b3ad6ea18e35860ad93",
+      "kind": "unchanged"
+    },
+    "JacobsthalIntersection": {
+      "path": "JacobsthalIntersection.lean",
+      "sha256": "83f401414176600da16394d9588ff3b106c94b5cf5aaa07556ce65a5b1652efb",
+      "normalized_sha256": "83f401414176600da16394d9588ff3b106c94b5cf5aaa07556ce65a5b1652efb",
+      "original_path": "src/JacobsthalIntersection.lean",
+      "original_git_blob": "fd99c9ef018d05ff28cd1a6fee2a8b73c1be4851",
+      "kind": "edited"
+    },
+    "JacobsthalIntersectionSize": {
+      "path": "JacobsthalIntersectionSize.lean",
+      "sha256": "85016a3db844c46da1355d5fb611eef73e02125578d65e65f1d4f0fa4dd22567",
+      "normalized_sha256": "85016a3db844c46da1355d5fb611eef73e02125578d65e65f1d4f0fa4dd22567",
+      "original_path": "src/JacobsthalIntersectionSize.lean",
+      "original_git_blob": "a307e742191ad817765b3f5c25f1e5f949a79297",
+      "kind": "unchanged"
+    },
+    "JacobsthalIntervals": {
+      "path": "JacobsthalIntervals.lean",
+      "sha256": "fcd10b6e5bf91d06c8079ceab6393513dd5f970bc4d4f103c1f8d9913fd106f8",
+      "normalized_sha256": "fcd10b6e5bf91d06c8079ceab6393513dd5f970bc4d4f103c1f8d9913fd106f8",
+      "original_path": "src/JacobsthalIntervals.lean",
+      "original_git_blob": "ce641f15a48a33bd8145c4964a542e026f383ac5",
+      "kind": "unchanged"
+    },
+    "JacobsthalIterate": {
+      "path": "JacobsthalIterate.lean",
+      "sha256": "6e62f26882a630a5369c56c356a9528894963f71752f8937e6268cc94cd17cb8",
+      "normalized_sha256": "6e62f26882a630a5369c56c356a9528894963f71752f8937e6268cc94cd17cb8",
+      "original_path": "src/JacobsthalIterate.lean",
+      "original_git_blob": "c1dcf86aa4ab291b08d73e02f481f940482cfcfb",
+      "kind": "unchanged"
+    },
+    "JacobsthalJoint": {
+      "path": "JacobsthalJoint.lean",
+      "sha256": "c86db4d4b6922a23686898c0653318c5754e19359efa3e8af1be04ff1ee71524",
+      "normalized_sha256": "c86db4d4b6922a23686898c0653318c5754e19359efa3e8af1be04ff1ee71524",
+      "original_path": "src/JacobsthalJoint.lean",
+      "original_git_blob": "e60c32e1c8df2c757a8971374f7db4b79aca3293",
+      "kind": "unchanged"
+    },
+    "JacobsthalKernel": {
+      "path": "JacobsthalKernel.lean",
+      "sha256": "0ffa961dff30c173145e6284cd2d9e3d0d1de8c04dbbe80fe93a9d9a943f6834",
+      "normalized_sha256": "0ffa961dff30c173145e6284cd2d9e3d0d1de8c04dbbe80fe93a9d9a943f6834",
+      "original_path": "src/JacobsthalKernel.lean",
+      "original_git_blob": "b195114d20ddde17cbd2776bcb75e1b71037a541",
+      "kind": "edited"
+    },
+    "JacobsthalLayer": {
+      "path": "JacobsthalLayer.lean",
+      "sha256": "3ace40bf68cd55f7aef357b3e81ca7cbc6d5c14db9a783a7afcd205262863318",
+      "normalized_sha256": "3ace40bf68cd55f7aef357b3e81ca7cbc6d5c14db9a783a7afcd205262863318",
+      "original_path": "src/JacobsthalLayer.lean",
+      "original_git_blob": "872e4b515180d1f244ac6ecb5bd12b52ffba742d",
+      "kind": "unchanged"
+    },
+    "JacobsthalLayerSplit": {
+      "path": "JacobsthalLayerSplit.lean",
+      "sha256": "d098364cd598d52eceeaa9d4895a7dc7c28056011595e0527058c91a52b41c6f",
+      "normalized_sha256": "d098364cd598d52eceeaa9d4895a7dc7c28056011595e0527058c91a52b41c6f",
+      "original_path": "src/JacobsthalLayerSplit.lean",
+      "original_git_blob": "8dea8d55e22d0cd24f32681ee04389dece876538",
+      "kind": "unchanged"
+    },
+    "JacobsthalLeafFloor": {
+      "path": "JacobsthalLeafFloor.lean",
+      "sha256": "9efc09132d1221613c2368beec9e3ded3141fa36df56f56e3be1756d49ae3f88",
+      "normalized_sha256": "9efc09132d1221613c2368beec9e3ded3141fa36df56f56e3be1756d49ae3f88",
+      "original_path": "src/JacobsthalLeafFloor.lean",
+      "original_git_blob": "c180d2392b3943e7ced09b7ada826677606b6ad5",
+      "kind": "unchanged"
+    },
+    "JacobsthalLeastCenter": {
+      "path": "JacobsthalLeastCenter.lean",
+      "sha256": "3a572e360e97977b7a763edb910d8455edd182ef6d2216375899c596c20eeffd",
+      "normalized_sha256": "3a572e360e97977b7a763edb910d8455edd182ef6d2216375899c596c20eeffd",
+      "original_path": "src/JacobsthalLeastCenter.lean",
+      "original_git_blob": "1a5661bf5b6924542109ebb5adcf13a32231f828",
+      "kind": "unchanged"
+    },
+    "JacobsthalLineFamily": {
+      "path": "JacobsthalLineFamily.lean",
+      "sha256": "1bf794903e2fd9a64663aea305ac5b34a878bb0a0f26d08c701e2879d7d34360",
+      "normalized_sha256": "1bf794903e2fd9a64663aea305ac5b34a878bb0a0f26d08c701e2879d7d34360",
+      "original_path": "src/JacobsthalLineFamily.lean",
+      "original_git_blob": "8da8bee6eb3c76213de5b41eb117d6702ac21cb1",
+      "kind": "unchanged"
+    },
+    "JacobsthalLinePaths": {
+      "path": "JacobsthalLinePaths.lean",
+      "sha256": "fdad80d79ff0fe3a88bf134769b1bc8d06d959431a9e56fe4b87f0b1807c761f",
+      "normalized_sha256": "fdad80d79ff0fe3a88bf134769b1bc8d06d959431a9e56fe4b87f0b1807c761f",
+      "original_path": "src/JacobsthalLinePaths.lean",
+      "original_git_blob": "b9e12047e13acee8f86f709273599f71a250060b",
+      "kind": "unchanged"
+    },
+    "JacobsthalLinear": {
+      "path": "JacobsthalLinear.lean",
+      "sha256": "3c005d8ca00ed4637318c728f73eaa0804b518854be8edf26f5da52aa58d25c7",
+      "normalized_sha256": "3c005d8ca00ed4637318c728f73eaa0804b518854be8edf26f5da52aa58d25c7",
+      "original_path": "src/JacobsthalLinear.lean",
+      "original_git_blob": "8b26560dc19d8471d751342a908d679a7ebe0174",
+      "kind": "unchanged"
+    },
+    "JacobsthalLinearFTC": {
+      "path": "JacobsthalLinearFTC.lean",
+      "sha256": "bb1571386799fa4bd553cf7c9a2c631989e5a4b1df982645bcc086b87b272769",
+      "normalized_sha256": "bb1571386799fa4bd553cf7c9a2c631989e5a4b1df982645bcc086b87b272769",
+      "original_path": "src/JacobsthalLinearFTC.lean",
+      "original_git_blob": "039c0dc14dc88958926383e2a814899c1401245b",
+      "kind": "unchanged"
+    },
+    "JacobsthalLinearMain": {
+      "path": "JacobsthalLinearMain.lean",
+      "sha256": "e69225af02fa4102eb07de2c63387262ba54996d2ce31cbcc6c1625a1dc22078",
+      "normalized_sha256": "e69225af02fa4102eb07de2c63387262ba54996d2ce31cbcc6c1625a1dc22078",
+      "original_path": "src/JacobsthalLinearMain.lean",
+      "original_git_blob": "e537e7869f29c5b2d0b3b02a0f058ac2d883d396",
+      "kind": "unchanged"
+    },
+    "JacobsthalLinearSmooth": {
+      "path": "JacobsthalLinearSmooth.lean",
+      "sha256": "5a2bda78139f72fefe6a16f08724a19a8536b49ada60ead9538db0ae4e1b2381",
+      "normalized_sha256": "5a2bda78139f72fefe6a16f08724a19a8536b49ada60ead9538db0ae4e1b2381",
+      "original_path": "src/JacobsthalLinearSmooth.lean",
+      "original_git_blob": "b481014fc7363af212bf6564517ba4fcc4f83dda",
+      "kind": "unchanged"
+    },
+    "JacobsthalList": {
+      "path": "JacobsthalList.lean",
+      "sha256": "a5c39e32f222ab1f27aa01fa85b8ff8d42624290215f1054f9e04f139fdf0adb",
+      "normalized_sha256": "a5c39e32f222ab1f27aa01fa85b8ff8d42624290215f1054f9e04f139fdf0adb",
+      "original_path": "src/JacobsthalList.lean",
+      "original_git_blob": "1cef3e9915483bd2b839556b09aa7fd06d290b36",
+      "kind": "unchanged"
+    },
+    "JacobsthalLive": {
+      "path": "JacobsthalLive.lean",
+      "sha256": "6a03181d37ccdd5753297180ee335d66a6d50c43764a7da7fd337d97aba2a495",
+      "normalized_sha256": "6a03181d37ccdd5753297180ee335d66a6d50c43764a7da7fd337d97aba2a495",
+      "original_path": "src/JacobsthalLive.lean",
+      "original_git_blob": "92308417583e9fc0cac83aadda123eaf6540f33b",
+      "kind": "unchanged"
+    },
+    "JacobsthalLocal": {
+      "path": "JacobsthalLocal.lean",
+      "sha256": "b7afeba877452d6845ff7d359d7f0a16012d41123e4d3cb621041cf49453933c",
+      "normalized_sha256": "b7afeba877452d6845ff7d359d7f0a16012d41123e4d3cb621041cf49453933c",
+      "original_path": "src/JacobsthalLocal.lean",
+      "original_git_blob": "78f520abea6b20927083ee0ddcdaa506e7353e2a",
+      "kind": "unchanged"
+    },
+    "JacobsthalLocalPrime": {
+      "path": "JacobsthalLocalPrime.lean",
+      "sha256": "acd76edd7cfcfd56073dd4744c4ba2363db23fa4182dde330461a270197930d3",
+      "normalized_sha256": "acd76edd7cfcfd56073dd4744c4ba2363db23fa4182dde330461a270197930d3",
+      "original_path": "src/JacobsthalLocalPrime.lean",
+      "original_git_blob": "20c4ff40a18b7b5534364f9bb7f2b85b833ab421",
+      "kind": "unchanged"
+    },
+    "JacobsthalLocalTail": {
+      "path": "JacobsthalLocalTail.lean",
+      "sha256": "58a6b4688d6ee7ded8f6556438e26ea560c6225982a41e93b6e355d6b68c2eb6",
+      "normalized_sha256": "58a6b4688d6ee7ded8f6556438e26ea560c6225982a41e93b6e355d6b68c2eb6",
+      "original_path": "src/JacobsthalLocalTail.lean",
+      "original_git_blob": "7ed1cbe2d68f7f7d7d22ffb024b1c2c72d596879",
+      "kind": "unchanged"
+    },
+    "JacobsthalLocus": {
+      "path": "JacobsthalLocus.lean",
+      "sha256": "210aa53b3683f078bda8e1afcd00f309b03b58d889cd06bbd0d158f5fe5aa5d0",
+      "normalized_sha256": "210aa53b3683f078bda8e1afcd00f309b03b58d889cd06bbd0d158f5fe5aa5d0",
+      "original_path": "src/JacobsthalLocus.lean",
+      "original_git_blob": "ecc469bebece89f4c4fc9344e5b3a0ea9470534b",
+      "kind": "unchanged"
+    },
+    "JacobsthalLocusCost": {
+      "path": "JacobsthalLocusCost.lean",
+      "sha256": "f13a119929d8360b9b721f24e2c4dd679a1ea8fa2e5eab7dc17c91c8b8a52439",
+      "normalized_sha256": "f13a119929d8360b9b721f24e2c4dd679a1ea8fa2e5eab7dc17c91c8b8a52439",
+      "original_path": "src/JacobsthalLocusCost.lean",
+      "original_git_blob": "fa38db1ff1dcd036ac2e6c59c3994031f1ff3a33",
+      "kind": "edited"
+    },
+    "JacobsthalLogInterval": {
+      "path": "JacobsthalLogInterval.lean",
+      "sha256": "43d3ee0647e59a4ee018cfbce0d260cc0c976ebd1e155100204db2cbc5a38f01",
+      "normalized_sha256": "43d3ee0647e59a4ee018cfbce0d260cc0c976ebd1e155100204db2cbc5a38f01",
+      "original_path": "src/JacobsthalLogInterval.lean",
+      "original_git_blob": "1cf0c7817207c8653ecbcdd05a30e49fcaab45a6",
+      "kind": "edited"
+    },
+    "JacobsthalMarginal": {
+      "path": "JacobsthalMarginal.lean",
+      "sha256": "cc4831f1c9c86ddd1d8ec666ff2d722aa56a52af210bc371c0fa00bec3127084",
+      "normalized_sha256": "cc4831f1c9c86ddd1d8ec666ff2d722aa56a52af210bc371c0fa00bec3127084",
+      "original_path": "src/JacobsthalMarginal.lean",
+      "original_git_blob": "c5da88689bb4c4aeb51a6faf7f53685750e7232a",
+      "kind": "unchanged"
+    },
+    "JacobsthalMass": {
+      "path": "JacobsthalMass.lean",
+      "sha256": "618867b743381e3c4ab7985e1c83f7c2515ce70e21b2cd7d15181269cce62a74",
+      "normalized_sha256": "618867b743381e3c4ab7985e1c83f7c2515ce70e21b2cd7d15181269cce62a74",
+      "original_path": "src/JacobsthalMass.lean",
+      "original_git_blob": "d3b74d3d608e12fb26fdae691623be0f39679b6a",
+      "kind": "unchanged"
+    },
+    "JacobsthalMassFormulas": {
+      "path": "JacobsthalMassFormulas.lean",
+      "sha256": "dfc9f3be51f61cbe8952a261bfff6398a82b1b32a50d49d2d8c181e0ca15ac3d",
+      "normalized_sha256": "dfc9f3be51f61cbe8952a261bfff6398a82b1b32a50d49d2d8c181e0ca15ac3d",
+      "original_path": "src/JacobsthalMassFormulas.lean",
+      "original_git_blob": "7d0f8da0954705672645055e64949e0c11b2489c",
+      "kind": "unchanged"
+    },
+    "JacobsthalMertens": {
+      "path": "JacobsthalMertens.lean",
+      "sha256": "cff9609b2e0999d5ad555b204c3d1149ad780a2933925a528ae09676da1b1230",
+      "normalized_sha256": "cff9609b2e0999d5ad555b204c3d1149ad780a2933925a528ae09676da1b1230",
+      "original_path": "src/JacobsthalMertens.lean",
+      "original_git_blob": "66e29587e8b48c439cbe82b3c463b96cb82f2d01",
+      "kind": "edited"
+    },
+    "JacobsthalMiddle": {
+      "path": "JacobsthalMiddle.lean",
+      "sha256": "234e287a65fe7140b02fa1f259c047ff03e9ef0c484d6cd10b67ba1e0dd46555",
+      "normalized_sha256": "234e287a65fe7140b02fa1f259c047ff03e9ef0c484d6cd10b67ba1e0dd46555",
+      "original_path": "src/JacobsthalMiddle.lean",
+      "original_git_blob": "d18824ad9c115b84ecff4e51705ced2a4ae56479",
+      "kind": "unchanged"
+    },
+    "JacobsthalMissingPrime": {
+      "path": "JacobsthalMissingPrime.lean",
+      "sha256": "b39497f9d3f7b0348202d3e820924d31c7a4cad9225ce33480e23e9619f4ad75",
+      "normalized_sha256": "b39497f9d3f7b0348202d3e820924d31c7a4cad9225ce33480e23e9619f4ad75",
+      "original_path": "src/JacobsthalMissingPrime.lean",
+      "original_git_blob": "7416b8a8ffc503d369e0951f38a15905b0037590",
+      "kind": "edited"
+    },
+    "JacobsthalModuli": {
+      "path": "JacobsthalModuli.lean",
+      "sha256": "88936a9d3ca2ab412ec1bb9b29c3b1c7f3ad371f5593fc59390b1afaf54a6b7a",
+      "normalized_sha256": "88936a9d3ca2ab412ec1bb9b29c3b1c7f3ad371f5593fc59390b1afaf54a6b7a",
+      "original_path": "src/JacobsthalModuli.lean",
+      "original_git_blob": "ac77da9a4a8d41b3ab923bfc41588f38c24c40bc",
+      "kind": "unchanged"
+    },
+    "JacobsthalMoment": {
+      "path": "JacobsthalMoment.lean",
+      "sha256": "920343dbc79bbb04f566dd9480c2eb63b35f843a58a4ade97fcf45fbbec7771a",
+      "normalized_sha256": "920343dbc79bbb04f566dd9480c2eb63b35f843a58a4ade97fcf45fbbec7771a",
+      "original_path": "src/JacobsthalMoment.lean",
+      "original_git_blob": "8778e4dc4c3f43c48e8b25c57f5cd83424fc89f1",
+      "kind": "unchanged"
+    },
+    "JacobsthalNear": {
+      "path": "JacobsthalNear.lean",
+      "sha256": "e9a8acf819f029562eb50f7c50ba29773c4d3ec1525346853a2b35c1124b012b",
+      "normalized_sha256": "e9a8acf819f029562eb50f7c50ba29773c4d3ec1525346853a2b35c1124b012b",
+      "original_path": "src/JacobsthalNear.lean",
+      "original_git_blob": "da1ee99bee566b05f6d3b23e6edf420dd6386529",
+      "kind": "unchanged"
+    },
+    "JacobsthalNormalize": {
+      "path": "JacobsthalNormalize.lean",
+      "sha256": "f9d0009c7b9ce99310927880662244b0058463ec7d2d694d1323c76cd599f0c3",
+      "normalized_sha256": "f9d0009c7b9ce99310927880662244b0058463ec7d2d694d1323c76cd599f0c3",
+      "original_path": "src/JacobsthalNormalize.lean",
+      "original_git_blob": "800ccf74ce8a268285ac4243c926caf1524347bf",
+      "kind": "unchanged"
+    },
+    "JacobsthalOmegaMoment": {
+      "path": "JacobsthalOmegaMoment.lean",
+      "sha256": "60b77da71e20065a5361c26c091be6da72c0eed338c69108f9deeae6e380bff0",
+      "normalized_sha256": "60b77da71e20065a5361c26c091be6da72c0eed338c69108f9deeae6e380bff0",
+      "original_path": "src/JacobsthalOmegaMoment.lean",
+      "original_git_blob": "748544c2deefdfc82d83ff648480faf06a1082f0",
+      "kind": "unchanged"
+    },
+    "JacobsthalOrthogonal": {
+      "path": "JacobsthalOrthogonal.lean",
+      "sha256": "a6f8d354ae2943bc24059c39926a402afb23fcc9486ff966c27cfabac6acad3a",
+      "normalized_sha256": "a6f8d354ae2943bc24059c39926a402afb23fcc9486ff966c27cfabac6acad3a",
+      "original_path": "src/JacobsthalOrthogonal.lean",
+      "original_git_blob": "d0a91fa82ac1b4ece87bfd045e47565db6f17c3d",
+      "kind": "unchanged"
+    },
+    "JacobsthalPacking": {
+      "path": "JacobsthalPacking.lean",
+      "sha256": "407b312727e112374675239ab80b0cb9ddf439d1077b89ed7c1bd3d607b39535",
+      "normalized_sha256": "407b312727e112374675239ab80b0cb9ddf439d1077b89ed7c1bd3d607b39535",
+      "original_path": "src/JacobsthalPacking.lean",
+      "original_git_blob": "006a37b413939f6eb83786b9a3070a0c82a3b450",
+      "kind": "unchanged"
+    },
+    "JacobsthalPage": {
+      "path": "JacobsthalPage.lean",
+      "sha256": "41bb9ef99ade2b944e300c2717f19ac4e7344acc75bbb1c8fd422dc4e3e7ff2f",
+      "normalized_sha256": "41bb9ef99ade2b944e300c2717f19ac4e7344acc75bbb1c8fd422dc4e3e7ff2f",
+      "original_path": "src/JacobsthalPage.lean",
+      "original_git_blob": "a52ff481383690906f83d3a5dbcb8340b60ba2af",
+      "kind": "unchanged"
+    },
+    "JacobsthalPageBound": {
+      "path": "JacobsthalPageBound.lean",
+      "sha256": "95e3663e55a77fc5a8df1da4037407d94c79c67a20332d96e4439ed9fd3a9337",
+      "normalized_sha256": "95e3663e55a77fc5a8df1da4037407d94c79c67a20332d96e4439ed9fd3a9337",
+      "original_path": "src/JacobsthalPageBound.lean",
+      "original_git_blob": "cb563051d47d183b71b39297df7695aa9a2638d8",
+      "kind": "unchanged"
+    },
+    "JacobsthalPageChoice": {
+      "path": "JacobsthalPageChoice.lean",
+      "sha256": "2f6dee97c2f8cad77a8eb8550f0dcca6eae16f239be5e501da196c6ed665a9d0",
+      "normalized_sha256": "2f6dee97c2f8cad77a8eb8550f0dcca6eae16f239be5e501da196c6ed665a9d0",
+      "original_path": "src/JacobsthalPageChoice.lean",
+      "original_git_blob": "7f3de95539cc25e8a6cbf075196be78aced42742",
+      "kind": "unchanged"
+    },
+    "JacobsthalPageDecay": {
+      "path": "JacobsthalPageDecay.lean",
+      "sha256": "48d44be67fc98e814a03f9f18ba49a49399e3ecb3955f5d60e88a58477af68e1",
+      "normalized_sha256": "48d44be67fc98e814a03f9f18ba49a49399e3ecb3955f5d60e88a58477af68e1",
+      "original_path": "src/JacobsthalPageDecay.lean",
+      "original_git_blob": "d4c52bf6e83d542f018c1b64af7a79e1cb50484a",
+      "kind": "unchanged"
+    },
+    "JacobsthalPageProfile": {
+      "path": "JacobsthalPageProfile.lean",
+      "sha256": "1508cd664967b94723aab279c0725bd40b7d4d22d432aa420d52da248123f1c9",
+      "normalized_sha256": "1508cd664967b94723aab279c0725bd40b7d4d22d432aa420d52da248123f1c9",
+      "original_path": "src/JacobsthalPageProfile.lean",
+      "original_git_blob": "f0b240574150442d3a97bca1d0c691c82806e9da",
+      "kind": "unchanged"
+    },
+    "JacobsthalPageTarget": {
+      "path": "JacobsthalPageTarget.lean",
+      "sha256": "21a1f2cb4ff07d7e5d8bc5967b8a75f9f51c996ee163c24c8c7219ca50cd4909",
+      "normalized_sha256": "21a1f2cb4ff07d7e5d8bc5967b8a75f9f51c996ee163c24c8c7219ca50cd4909",
+      "original_path": "src/JacobsthalPageTarget.lean",
+      "original_git_blob": "2912a5485e745d8c06de82f67579de96a1dd018b",
+      "kind": "unchanged"
+    },
+    "JacobsthalPairCount": {
+      "path": "JacobsthalPairCount.lean",
+      "sha256": "ee48b75f37f1c742b5c0db0fbe1d2c9edbc72f3a6196c01b101e70d0520a661f",
+      "normalized_sha256": "ee48b75f37f1c742b5c0db0fbe1d2c9edbc72f3a6196c01b101e70d0520a661f",
+      "original_path": "src/JacobsthalPairCount.lean",
+      "original_git_blob": "a6f3be100b2f7400087e18c5fd95f6fa82fe5411",
+      "kind": "unchanged"
+    },
+    "JacobsthalPairing": {
+      "path": "JacobsthalPairing.lean",
+      "sha256": "9244e57a963edafd3dfb1f30558c3fc564fb2017f2fea03762b84aabceabc6ee",
+      "normalized_sha256": "9244e57a963edafd3dfb1f30558c3fc564fb2017f2fea03762b84aabceabc6ee",
+      "original_path": "src/JacobsthalPairing.lean",
+      "original_git_blob": "393f0cd59c55fa83ac93bb078fa3610238e157ab",
+      "kind": "unchanged"
+    },
+    "JacobsthalPanel": {
+      "path": "JacobsthalPanel.lean",
+      "sha256": "21e6f1ffe123c4b7445f832a848e5bdd5d573b5af06890256899a7f1b588d29d",
+      "normalized_sha256": "21e6f1ffe123c4b7445f832a848e5bdd5d573b5af06890256899a7f1b588d29d",
+      "original_path": "src/JacobsthalPanel.lean",
+      "original_git_blob": "843a8360cd90bd905cd8fd5e8daad843c5c45023",
+      "kind": "unchanged"
+    },
+    "JacobsthalPanelChoice": {
+      "path": "JacobsthalPanelChoice.lean",
+      "sha256": "ffa22c3f8ac0bb68146a8ffff11fd40b6e0344610d5460af57c9a58babd24a01",
+      "normalized_sha256": "ffa22c3f8ac0bb68146a8ffff11fd40b6e0344610d5460af57c9a58babd24a01",
+      "original_path": "src/JacobsthalPanelChoice.lean",
+      "original_git_blob": "c62ba230b4cfc903997cfb97592707217ab24bb1",
+      "kind": "unchanged"
+    },
+    "JacobsthalPanelGain": {
+      "path": "JacobsthalPanelGain.lean",
+      "sha256": "fc985ea4492fcad2439722a539223c13ab98dab56d2f5f4f44f6018004df008d",
+      "normalized_sha256": "fc985ea4492fcad2439722a539223c13ab98dab56d2f5f4f44f6018004df008d",
+      "original_path": "src/JacobsthalPanelGain.lean",
+      "original_git_blob": "775cb8860ef55056d6aca6bfb491250b29d00582",
+      "kind": "unchanged"
+    },
+    "JacobsthalPanelScale": {
+      "path": "JacobsthalPanelScale.lean",
+      "sha256": "c5399c199cce385f2d3f5681198f906cfe272c1ce7d438bbc0db1d8fbb2cfae3",
+      "normalized_sha256": "c5399c199cce385f2d3f5681198f906cfe272c1ce7d438bbc0db1d8fbb2cfae3",
+      "original_path": "src/JacobsthalPanelScale.lean",
+      "original_git_blob": "62cb46c8b1fc8040fe77d6586c94459c63b1368c",
+      "kind": "unchanged"
+    },
+    "JacobsthalParseval": {
+      "path": "JacobsthalParseval.lean",
+      "sha256": "663315efd1f392d0c938e7834a85a5366c0adf1dd07e1b203cc5a79b9a07fe2f",
+      "normalized_sha256": "663315efd1f392d0c938e7834a85a5366c0adf1dd07e1b203cc5a79b9a07fe2f",
+      "original_path": "src/JacobsthalParseval.lean",
+      "original_git_blob": "50d10100795d6c93ac29d4ed31dcb98aaa82c85c",
+      "kind": "unchanged"
+    },
+    "JacobsthalPathLaw": {
+      "path": "JacobsthalPathLaw.lean",
+      "sha256": "f5c41a3d9a3604bdeb8c6d2057e6322a1ce55e7831231b0e1227a26ca7096502",
+      "normalized_sha256": "f5c41a3d9a3604bdeb8c6d2057e6322a1ce55e7831231b0e1227a26ca7096502",
+      "original_path": "src/JacobsthalPathLaw.lean",
+      "original_git_blob": "a9f551216da8ef8f0af5ecd09b837977191bfa5a",
+      "kind": "unchanged"
+    },
+    "JacobsthalPaths": {
+      "path": "JacobsthalPaths.lean",
+      "sha256": "4ba888b32a7394c127094ac254be57c78bac1c3a73543799299e45cf4962baf9",
+      "normalized_sha256": "4ba888b32a7394c127094ac254be57c78bac1c3a73543799299e45cf4962baf9",
+      "original_path": "src/JacobsthalPaths.lean",
+      "original_git_blob": "25f06e16ca0dfe8453506ab806435c7249b381ae",
+      "kind": "edited"
+    },
+    "JacobsthalPhase": {
+      "path": "JacobsthalPhase.lean",
+      "sha256": "0eac9f4f81a648570a11b887d01079445ddc9752a8700e9ba237b7149b33c815",
+      "normalized_sha256": "0eac9f4f81a648570a11b887d01079445ddc9752a8700e9ba237b7149b33c815",
+      "original_path": "src/JacobsthalPhase.lean",
+      "original_git_blob": "db502a334e223f720f860eba4fe3fe662ae2826c",
+      "kind": "edited"
+    },
+    "JacobsthalPlate": {
+      "path": "JacobsthalPlate.lean",
+      "sha256": "fe8b21038305faaa3d97ebd8f4dfb4df94563def95751cf6d185316c72f77bf8",
+      "normalized_sha256": "fe8b21038305faaa3d97ebd8f4dfb4df94563def95751cf6d185316c72f77bf8",
+      "original_path": "src/JacobsthalPlate.lean",
+      "original_git_blob": "6abae37d9f1ae26948efe1f606942ee60f514420",
+      "kind": "unchanged"
+    },
+    "JacobsthalPlatePoints": {
+      "path": "JacobsthalPlatePoints.lean",
+      "sha256": "bd0b6c687faa544e4f3497bdd634f962e77be727f9d64078d399bb07ce14c319",
+      "normalized_sha256": "bd0b6c687faa544e4f3497bdd634f962e77be727f9d64078d399bb07ce14c319",
+      "original_path": "src/JacobsthalPlatePoints.lean",
+      "original_git_blob": "4f614d0777540c6419e05f15f227fba4d159ac01",
+      "kind": "unchanged"
+    },
+    "JacobsthalPlayed": {
+      "path": "JacobsthalPlayed.lean",
+      "sha256": "189770780c655d8f9c2cc718270d66f9a4d182cd4d9ed25b82c7a6e6ad2f24ea",
+      "normalized_sha256": "189770780c655d8f9c2cc718270d66f9a4d182cd4d9ed25b82c7a6e6ad2f24ea",
+      "original_path": "src/JacobsthalPlayed.lean",
+      "original_git_blob": "7c6654607b170f08b1ba48b6c7e3416c4c53c764",
+      "kind": "unchanged"
+    },
+    "JacobsthalPointCost": {
+      "path": "JacobsthalPointCost.lean",
+      "sha256": "8f57d7b4d42cd4207d1360f6dd1075c14374491ff86700dd94871b7b115c2b9c",
+      "normalized_sha256": "8f57d7b4d42cd4207d1360f6dd1075c14374491ff86700dd94871b7b115c2b9c",
+      "original_path": "src/JacobsthalPointCost.lean",
+      "original_git_blob": "d50b2fba4c67a9d46d04c1a0873d2c1f75f2c914",
+      "kind": "unchanged"
+    },
+    "JacobsthalPositiveBlocks": {
+      "path": "JacobsthalPositiveBlocks.lean",
+      "sha256": "e3682a5e69714538bf1cc259e40a24731507c09df68f8ff6c42942776a181c82",
+      "normalized_sha256": "e3682a5e69714538bf1cc259e40a24731507c09df68f8ff6c42942776a181c82",
+      "original_path": "src/JacobsthalPositiveBlocks.lean",
+      "original_git_blob": "8a9b3c648173a5f593b955b0a1fa0b2e8a3251e2",
+      "kind": "unchanged"
+    },
+    "JacobsthalPrefix": {
+      "path": "JacobsthalPrefix.lean",
+      "sha256": "fbbcde47bfedc83bc78bb2843723df42adea37c2a5f251ef1a7645acc444190a",
+      "normalized_sha256": "fbbcde47bfedc83bc78bb2843723df42adea37c2a5f251ef1a7645acc444190a",
+      "original_path": "src/JacobsthalPrefix.lean",
+      "original_git_blob": "2a47f9dd23de1654d3496d71b4b99a774c2c1468",
+      "kind": "unchanged"
+    },
+    "JacobsthalPrimeBlocks": {
+      "path": "JacobsthalPrimeBlocks.lean",
+      "sha256": "26155a2ddea175f10f1d77d3a0796de03952f97f6236b54647b873e04dc018f9",
+      "normalized_sha256": "26155a2ddea175f10f1d77d3a0796de03952f97f6236b54647b873e04dc018f9",
+      "original_path": "src/JacobsthalPrimeBlocks.lean",
+      "original_git_blob": "30c4d3d1c733ddf28fb42a068764b0dce79f469c",
+      "kind": "unchanged"
+    },
+    "JacobsthalPrimeSupply": {
+      "path": "JacobsthalPrimeSupply.lean",
+      "sha256": "59eabe6ebd853b20e53eb3c01effee5fa984853c73ae4622d35407c866dce292",
+      "normalized_sha256": "59eabe6ebd853b20e53eb3c01effee5fa984853c73ae4622d35407c866dce292",
+      "original_path": "src/JacobsthalPrimeSupply.lean",
+      "original_git_blob": "c80a3055450002b237636c3d0075ee97a16f9dc2",
+      "kind": "unchanged"
+    },
+    "JacobsthalPrimeWindow": {
+      "path": "JacobsthalPrimeWindow.lean",
+      "sha256": "89c7475beb7922d62262a80480e5b92d8b4fabf382789ffacea07301ce7ea7f6",
+      "normalized_sha256": "89c7475beb7922d62262a80480e5b92d8b4fabf382789ffacea07301ce7ea7f6",
+      "original_path": "src/JacobsthalPrimeWindow.lean",
+      "original_git_blob": "84a347efeaa99ced53bd2ccfc00ea7c39258fe0b",
+      "kind": "unchanged"
+    },
+    "JacobsthalProductTail": {
+      "path": "JacobsthalProductTail.lean",
+      "sha256": "65de522ea2045b9b3aafa240bfdc01c1d0367950c4e12d8f13a646bb4f1b2860",
+      "normalized_sha256": "65de522ea2045b9b3aafa240bfdc01c1d0367950c4e12d8f13a646bb4f1b2860",
+      "original_path": "src/JacobsthalProductTail.lean",
+      "original_git_blob": "85c3780b4fca36ddc622e7ee9846fd5059883307",
+      "kind": "edited"
+    },
+    "JacobsthalProgression": {
+      "path": "JacobsthalProgression.lean",
+      "sha256": "c3987c04fdf7711261bc1751067dabf5c79821517607c065f94ccc5017056014",
+      "normalized_sha256": "c3987c04fdf7711261bc1751067dabf5c79821517607c065f94ccc5017056014",
+      "original_path": "src/JacobsthalProgression.lean",
+      "original_git_blob": "2ca132bcc6d61baa000d6bb62633aba554272d78",
+      "kind": "unchanged"
+    },
+    "JacobsthalPsiAP": {
+      "path": "JacobsthalPsiAP.lean",
+      "sha256": "e83ba82f25d3094536891c0c10c7f4ae114207c8207aa885d8c2f379715acaf7",
+      "normalized_sha256": "e83ba82f25d3094536891c0c10c7f4ae114207c8207aa885d8c2f379715acaf7",
+      "original_path": "src/JacobsthalPsiAP.lean",
+      "original_git_blob": "509533ac9069c323e723c5f5c32b3a4679ff9725",
+      "kind": "unchanged"
+    },
+    "JacobsthalPsiAverage": {
+      "path": "JacobsthalPsiAverage.lean",
+      "sha256": "d3431c6ee6b948a32ca0dcf21c3b1c92ad78211af916a801d9f3675bf92f451b",
+      "normalized_sha256": "d3431c6ee6b948a32ca0dcf21c3b1c92ad78211af916a801d9f3675bf92f451b",
+      "original_path": "src/JacobsthalPsiAverage.lean",
+      "original_git_blob": "a56711c7fd180126cbfce5967d10cae6c9a0dd8a",
+      "kind": "unchanged"
+    },
+    "JacobsthalPullback": {
+      "path": "JacobsthalPullback.lean",
+      "sha256": "457636f742769dedd66d53485a18b11058f9a11cade401c0335f1924028cdbd6",
+      "normalized_sha256": "457636f742769dedd66d53485a18b11058f9a11cade401c0335f1924028cdbd6",
+      "original_path": "src/JacobsthalPullback.lean",
+      "original_git_blob": "14f6d8a07b35c44648e94657ea29655430bdc056",
+      "kind": "unchanged"
+    },
+    "JacobsthalQuadrature": {
+      "path": "JacobsthalQuadrature.lean",
+      "sha256": "d0114cabb43a1b6925239ae3756601af4217d963970c4b588542b93757ff6ca4",
+      "normalized_sha256": "d0114cabb43a1b6925239ae3756601af4217d963970c4b588542b93757ff6ca4",
+      "original_path": "src/JacobsthalQuadrature.lean",
+      "original_git_blob": "b0176affddf5cd1c7ca45fcbe489e9ed9fdb735f",
+      "kind": "unchanged"
+    },
+    "JacobsthalRadical": {
+      "path": "JacobsthalRadical.lean",
+      "sha256": "3de4f7bd390698a17e383ba0552ea674c1a7ee9e6ce0da05ce29d5da60d0d0bd",
+      "normalized_sha256": "3de4f7bd390698a17e383ba0552ea674c1a7ee9e6ce0da05ce29d5da60d0d0bd",
+      "original_path": "src/JacobsthalRadical.lean",
+      "original_git_blob": "2b9275d27175f07a89310939f500fd52d13b1ec9",
+      "kind": "edited"
+    },
+    "JacobsthalRange": {
+      "path": "JacobsthalRange.lean",
+      "sha256": "c927a47934f46706a5560317650cdf9232f03d85b65d061ccfd5c5178dc14211",
+      "normalized_sha256": "c927a47934f46706a5560317650cdf9232f03d85b65d061ccfd5c5178dc14211",
+      "original_path": "src/JacobsthalRange.lean",
+      "original_git_blob": "794818fda803d3a54c0da748097a2ee157c9d8e4",
+      "kind": "unchanged"
+    },
+    "JacobsthalRecolor": {
+      "path": "JacobsthalRecolor.lean",
+      "sha256": "ecc3b52cf394b11b713ede4559abce0dbe761d27919de22f5d27e6036d2c9953",
+      "normalized_sha256": "ecc3b52cf394b11b713ede4559abce0dbe761d27919de22f5d27e6036d2c9953",
+      "original_path": "src/JacobsthalRecolor.lean",
+      "original_git_blob": "a0d47a09da63ca40ded396795e86cee9e0ae88f0",
+      "kind": "unchanged"
+    },
+    "JacobsthalRecord": {
+      "path": "JacobsthalRecord.lean",
+      "sha256": "fded5d8eef8e67008d255fbb90251f928ccc1a570310aba0ca0f58491964b6a3",
+      "normalized_sha256": "fded5d8eef8e67008d255fbb90251f928ccc1a570310aba0ca0f58491964b6a3",
+      "original_path": "src/JacobsthalRecord.lean",
+      "original_git_blob": "2d83702f1bc890a2c100ecf1b3b76bc04cc61051",
+      "kind": "unchanged"
+    },
+    "JacobsthalReduced": {
+      "path": "JacobsthalReduced.lean",
+      "sha256": "43aca48d60bb560165e9b5218f047325b848f1057700c179a79a67afbf738c50",
+      "normalized_sha256": "43aca48d60bb560165e9b5218f047325b848f1057700c179a79a67afbf738c50",
+      "original_path": "src/JacobsthalReduced.lean",
+      "original_git_blob": "7967047b328f5553d29a3b8fea6830f2deaaa19c",
+      "kind": "unchanged"
+    },
+    "JacobsthalRegularity": {
+      "path": "JacobsthalRegularity.lean",
+      "sha256": "3e068babac712b1082e5b0a6f8429b3110344483af582299798e7555b7f5118a",
+      "normalized_sha256": "3e068babac712b1082e5b0a6f8429b3110344483af582299798e7555b7f5118a",
+      "original_path": "src/JacobsthalRegularity.lean",
+      "original_git_blob": "1e026a0b83663cb2437dbe390f392395aee3cd13",
+      "kind": "unchanged"
+    },
+    "JacobsthalReplace": {
+      "path": "JacobsthalReplace.lean",
+      "sha256": "dd43d5c08d621aacc5226425621d5cedb5f9bac0c22a3e1449f9cd33a7add5aa",
+      "normalized_sha256": "dd43d5c08d621aacc5226425621d5cedb5f9bac0c22a3e1449f9cd33a7add5aa",
+      "original_path": "src/JacobsthalReplace.lean",
+      "original_git_blob": "f8f0d325a25757f6a9624078cd20daf746dd54b4",
+      "kind": "unchanged"
+    },
+    "JacobsthalResolution": {
+      "path": "JacobsthalResolution.lean",
+      "sha256": "1e56bdaf6a978b88a3c38ebad4486649264f7d03b23623a1dd2b71ab51886af5",
+      "normalized_sha256": "1e56bdaf6a978b88a3c38ebad4486649264f7d03b23623a1dd2b71ab51886af5",
+      "original_path": "src/JacobsthalResolution.lean",
+      "original_git_blob": "720d5d5174d0c2f21ca5c6e95864e7eee7a0b200",
+      "kind": "unchanged"
+    },
+    "JacobsthalRetained": {
+      "path": "JacobsthalRetained.lean",
+      "sha256": "955acdca944b922200e49516dc3f3a18fac5a25658deff6363821348ec59fc31",
+      "normalized_sha256": "955acdca944b922200e49516dc3f3a18fac5a25658deff6363821348ec59fc31",
+      "original_path": "src/JacobsthalRetained.lean",
+      "original_git_blob": "4c9398fe90d03d0ce8d20104494be01f74622908",
+      "kind": "unchanged"
+    },
+    "JacobsthalReturn": {
+      "path": "JacobsthalReturn.lean",
+      "sha256": "bf6ac21c350dfb4189e63e0a56af9fee015b5c0e2abfc314bb6300771530ba25",
+      "normalized_sha256": "bf6ac21c350dfb4189e63e0a56af9fee015b5c0e2abfc314bb6300771530ba25",
+      "original_path": "src/JacobsthalReturn.lean",
+      "original_git_blob": "9c22b1d8b490fd212b6be8396065e9a203c9c841",
+      "kind": "unchanged"
+    },
+    "JacobsthalReturnLaw": {
+      "path": "JacobsthalReturnLaw.lean",
+      "sha256": "7b1915456fc15f98c6e2809eefae42c0c0ca1daed6d2ab09a3dee01fd2f1d8c2",
+      "normalized_sha256": "7b1915456fc15f98c6e2809eefae42c0c0ca1daed6d2ab09a3dee01fd2f1d8c2",
+      "original_path": "src/JacobsthalReturnLaw.lean",
+      "original_git_blob": "558e335a0448952650c3f67f0dbf640c53b07554",
+      "kind": "unchanged"
+    },
+    "JacobsthalRho": {
+      "path": "JacobsthalRho.lean",
+      "sha256": "8e39e5952486c9583ebb8e403ef71e6fab69fb512c93378ce8db9bbacea2d027",
+      "normalized_sha256": "8e39e5952486c9583ebb8e403ef71e6fab69fb512c93378ce8db9bbacea2d027",
+      "original_path": "src/JacobsthalRho.lean",
+      "original_git_blob": "d3a7fa7a1f3f0e54dc7ac86237f219beba8404d3",
+      "kind": "unchanged"
+    },
+    "JacobsthalRoot": {
+      "path": "JacobsthalRoot.lean",
+      "sha256": "9e9481aa9e252a1a5be0270db431214ab2e521eb8e25206a14cc4019f9cbc524",
+      "normalized_sha256": "9e9481aa9e252a1a5be0270db431214ab2e521eb8e25206a14cc4019f9cbc524",
+      "original_path": "src/JacobsthalRoot.lean",
+      "original_git_blob": "f017b29792610f3ff10175303ede2119f0c40b71",
+      "kind": "unchanged"
+    },
+    "JacobsthalRootAccess": {
+      "path": "JacobsthalRootAccess.lean",
+      "sha256": "a65deef0eeb714529068fcd457de8c53f828d3a30a8ce646705a12535e107181",
+      "normalized_sha256": "a65deef0eeb714529068fcd457de8c53f828d3a30a8ce646705a12535e107181",
+      "original_path": "src/JacobsthalRootAccess.lean",
+      "original_git_blob": "bdddfd36b5a8ce2a0feafbcdf50f3b907acba243",
+      "kind": "unchanged"
+    },
+    "JacobsthalRootMean": {
+      "path": "JacobsthalRootMean.lean",
+      "sha256": "5d3a159ac788b02bed9d60b91b0fef9f64c107120bb4b03c0ef634273fb6fe24",
+      "normalized_sha256": "5d3a159ac788b02bed9d60b91b0fef9f64c107120bb4b03c0ef634273fb6fe24",
+      "original_path": "src/JacobsthalRootMean.lean",
+      "original_git_blob": "0aa5603bac90d77f623cbf5841568b28e077dcad",
+      "kind": "unchanged"
+    },
+    "JacobsthalRoutes": {
+      "path": "JacobsthalRoutes.lean",
+      "sha256": "75b3ffcb7f8940a444f93ec76cfcf859ecda80afa05ebba1780ab671bafc21ab",
+      "normalized_sha256": "75b3ffcb7f8940a444f93ec76cfcf859ecda80afa05ebba1780ab671bafc21ab",
+      "original_path": "src/JacobsthalRoutes.lean",
+      "original_git_blob": "ac174885adc5a3447893d7cf1c93ee9c9120681f",
+      "kind": "unchanged"
+    },
+    "JacobsthalRowCost": {
+      "path": "JacobsthalRowCost.lean",
+      "sha256": "c92057b4e77e0d014c129c92833d2fd5a154b8ead497df23e08b624c38ca6714",
+      "normalized_sha256": "c92057b4e77e0d014c129c92833d2fd5a154b8ead497df23e08b624c38ca6714",
+      "original_path": "src/JacobsthalRowCost.lean",
+      "original_git_blob": "0d7f630d3157f2638e107e975c19a192f683ac18",
+      "kind": "unchanged"
+    },
+    "JacobsthalSampleList": {
+      "path": "JacobsthalSampleList.lean",
+      "sha256": "621d158600310bef427f0e83c77faa8b5bdb1552c950b68932bf11190d444442",
+      "normalized_sha256": "621d158600310bef427f0e83c77faa8b5bdb1552c950b68932bf11190d444442",
+      "original_path": "src/JacobsthalSampleList.lean",
+      "original_git_blob": "d276209e0678bb32d35848872a6f64f4358158a3",
+      "kind": "unchanged"
+    },
+    "JacobsthalSamplePaths": {
+      "path": "JacobsthalSamplePaths.lean",
+      "sha256": "db4ff83af6815494428b81d6674aaa2eb2a84f8e1fd6d180197b65d4141aea88",
+      "normalized_sha256": "db4ff83af6815494428b81d6674aaa2eb2a84f8e1fd6d180197b65d4141aea88",
+      "original_path": "src/JacobsthalSamplePaths.lean",
+      "original_git_blob": "ccc65aeb39d6fdfe27d259984d6625c27f3d5a17",
+      "kind": "unchanged"
+    },
+    "JacobsthalSampleRow": {
+      "path": "JacobsthalSampleRow.lean",
+      "sha256": "fc9a3c3571c41235fab08497cc80a6d3abc34c3549819f0616ba224d1a85e1b0",
+      "normalized_sha256": "fc9a3c3571c41235fab08497cc80a6d3abc34c3549819f0616ba224d1a85e1b0",
+      "original_path": "src/JacobsthalSampleRow.lean",
+      "original_git_blob": "f650f2b54b9dff8745c551140c753eeb03dd4a4c",
+      "kind": "unchanged"
+    },
+    "JacobsthalSamples": {
+      "path": "JacobsthalSamples.lean",
+      "sha256": "52d9465a07b0f685ecd74b1493dfba07d04093c0c6876a80c7e1482a9104674a",
+      "normalized_sha256": "52d9465a07b0f685ecd74b1493dfba07d04093c0c6876a80c7e1482a9104674a",
+      "original_path": "src/JacobsthalSamples.lean",
+      "original_git_blob": "0a33a1ece28cc0da00587755daa80ad564d5dc69",
+      "kind": "unchanged"
+    },
+    "JacobsthalSampling": {
+      "path": "JacobsthalSampling.lean",
+      "sha256": "fe8a8ec99626b7d1c34cd022b1f755b92c9c67a44a417b605fb153ed032185d1",
+      "normalized_sha256": "fe8a8ec99626b7d1c34cd022b1f755b92c9c67a44a417b605fb153ed032185d1",
+      "original_path": "src/JacobsthalSampling.lean",
+      "original_git_blob": "7f8af1f01dbc335d484786d9f91c6d05fbf206fe",
+      "kind": "unchanged"
+    },
+    "JacobsthalSavings": {
+      "path": "JacobsthalSavings.lean",
+      "sha256": "ba0fa31dd6ef1ba90b9349119bf3f532477ba7601e958d3490b5f19e3c6a9f7b",
+      "normalized_sha256": "ba0fa31dd6ef1ba90b9349119bf3f532477ba7601e958d3490b5f19e3c6a9f7b",
+      "original_path": "src/JacobsthalSavings.lean",
+      "original_git_blob": "81809a3df96c7671b083092ecdb7cefda4dc1e25",
+      "kind": "unchanged"
+    },
+    "JacobsthalScaleStep": {
+      "path": "JacobsthalScaleStep.lean",
+      "sha256": "4c773eb89333909a3e1a1a0fb3bbe6e56c0e46a3558c0bdea9c127605535f001",
+      "normalized_sha256": "4c773eb89333909a3e1a1a0fb3bbe6e56c0e46a3558c0bdea9c127605535f001",
+      "original_path": "src/JacobsthalScaleStep.lean",
+      "original_git_blob": "1f9d407476ab73c3f01507ef762bc22bdd23db2c",
+      "kind": "unchanged"
+    },
+    "JacobsthalScaled": {
+      "path": "JacobsthalScaled.lean",
+      "sha256": "2a6dde0ff8be93a7f681b088a537d154c56c2f2d3d64cc692844970a383e34dd",
+      "normalized_sha256": "2a6dde0ff8be93a7f681b088a537d154c56c2f2d3d64cc692844970a383e34dd",
+      "original_path": "src/JacobsthalScaled.lean",
+      "original_git_blob": "ddf0032e79fe55e7f3d46406507fba0132adb0ed",
+      "kind": "unchanged"
+    },
+    "JacobsthalScales": {
+      "path": "JacobsthalScales.lean",
+      "sha256": "6279a007d9b54b03d7d75fe5e22dcf4915bbf808d17d4d75063585f699f42ad0",
+      "normalized_sha256": "6279a007d9b54b03d7d75fe5e22dcf4915bbf808d17d4d75063585f699f42ad0",
+      "original_path": "src/JacobsthalScales.lean",
+      "original_git_blob": "246476a49d9e353e05663c7b6127073ba96cd11c",
+      "kind": "unchanged"
+    },
+    "JacobsthalScarcity": {
+      "path": "JacobsthalScarcity.lean",
+      "sha256": "ab2d60ae039db583153c9c2820912b88872b128cc0df025fb31a4765a54b45a5",
+      "normalized_sha256": "ab2d60ae039db583153c9c2820912b88872b128cc0df025fb31a4765a54b45a5",
+      "original_path": "src/JacobsthalScarcity.lean",
+      "original_git_blob": "f5973583bde8f5f3619fdbc52396553cce9fb35a",
+      "kind": "unchanged"
+    },
+    "JacobsthalSchedule": {
+      "path": "JacobsthalSchedule.lean",
+      "sha256": "b6933489db60be81376e4e97299a300f22fb7a8fa03ccb00252f2d11fa153c6f",
+      "normalized_sha256": "b6933489db60be81376e4e97299a300f22fb7a8fa03ccb00252f2d11fa153c6f",
+      "original_path": "src/JacobsthalSchedule.lean",
+      "original_git_blob": "55a09963353ccce55eddc6c477cafbbf9380dbc2",
+      "kind": "unchanged"
+    },
+    "JacobsthalScheduled": {
+      "path": "JacobsthalScheduled.lean",
+      "sha256": "788eca535a86ef150b379ee59fe697c04d3471de019e239ffeb97de1f06809e2",
+      "normalized_sha256": "788eca535a86ef150b379ee59fe697c04d3471de019e239ffeb97de1f06809e2",
+      "original_path": "src/JacobsthalScheduled.lean",
+      "original_git_blob": "8a72499e7f9cbdc594858120f2b5a98166ba9d41",
+      "kind": "unchanged"
+    },
+    "JacobsthalScore": {
+      "path": "JacobsthalScore.lean",
+      "sha256": "d45fb87f57d01ee20bb16e7ba443e0bdd538553d490b6f1d5c0e40df0b109120",
+      "normalized_sha256": "d45fb87f57d01ee20bb16e7ba443e0bdd538553d490b6f1d5c0e40df0b109120",
+      "original_path": "src/JacobsthalScore.lean",
+      "original_git_blob": "052c39343ff30c9e45560f9343069dcf209df6b8",
+      "kind": "unchanged"
+    },
+    "JacobsthalShortVector": {
+      "path": "JacobsthalShortVector.lean",
+      "sha256": "0f4c0aed5212f232a6d98bf2f6cefebff35b5fe8ac911547b0164c8d740e6301",
+      "normalized_sha256": "0f4c0aed5212f232a6d98bf2f6cefebff35b5fe8ac911547b0164c8d740e6301",
+      "original_path": "src/JacobsthalShortVector.lean",
+      "original_git_blob": "02605317d02d789c5bea38779357cf05b3b5e1f8",
+      "kind": "unchanged"
+    },
+    "JacobsthalSieve": {
+      "path": "JacobsthalSieve.lean",
+      "sha256": "11c01ed5b463aaa0da3be7875c553c9af58bd9e6b78f14cb608c75d0e4dc3ef9",
+      "normalized_sha256": "11c01ed5b463aaa0da3be7875c553c9af58bd9e6b78f14cb608c75d0e4dc3ef9",
+      "original_path": "src/JacobsthalSieve.lean",
+      "original_git_blob": "f703637e868a33e10979423e9b71021426e5b4ea",
+      "kind": "unchanged"
+    },
+    "JacobsthalSignal": {
+      "path": "JacobsthalSignal.lean",
+      "sha256": "9f07aae7ee0998fc34c9bc7cf11ed07dadfc988793fc3f9d6c8c40f74a4cfcd2",
+      "normalized_sha256": "9f07aae7ee0998fc34c9bc7cf11ed07dadfc988793fc3f9d6c8c40f74a4cfcd2",
+      "original_path": "src/JacobsthalSignal.lean",
+      "original_git_blob": "36b359111ff61386af181efd974cd89f5c9b4ec8",
+      "kind": "unchanged"
+    },
+    "JacobsthalSignalPaths": {
+      "path": "JacobsthalSignalPaths.lean",
+      "sha256": "71adfc2d65e610d7282b0507d7d7cc645b93464c8975ac4ed8ca29d2fa6b1912",
+      "normalized_sha256": "71adfc2d65e610d7282b0507d7d7cc645b93464c8975ac4ed8ca29d2fa6b1912",
+      "original_path": "src/JacobsthalSignalPaths.lean",
+      "original_git_blob": "c357c065a6883c880d77cfe158c22c351dfac62a",
+      "kind": "unchanged"
+    },
+    "JacobsthalSigned": {
+      "path": "JacobsthalSigned.lean",
+      "sha256": "fc6ec4acee9160831edd9fb92b489cf2c1188c4f43f2980a1cec738d84ab5c53",
+      "normalized_sha256": "fc6ec4acee9160831edd9fb92b489cf2c1188c4f43f2980a1cec738d84ab5c53",
+      "original_path": "src/JacobsthalSigned.lean",
+      "original_git_blob": "b5357c1be463b7c6534ce6b87f8dc2ac388324fe",
+      "kind": "unchanged"
+    },
+    "JacobsthalSkip": {
+      "path": "JacobsthalSkip.lean",
+      "sha256": "f5c71819cd7650f3a8f91502d45ce295b3d2657b9752dd1b704a616bf5f439b4",
+      "normalized_sha256": "f5c71819cd7650f3a8f91502d45ce295b3d2657b9752dd1b704a616bf5f439b4",
+      "original_path": "src/JacobsthalSkip.lean",
+      "original_git_blob": "14332c780add6160d99effd6b6df0e0351185e33",
+      "kind": "unchanged"
+    },
+    "JacobsthalSlabMass": {
+      "path": "JacobsthalSlabMass.lean",
+      "sha256": "c935328d1b5c30f03c942f7b5b708d06bbb5bf33d09ea5d8aff5c1f99840d8d0",
+      "normalized_sha256": "c935328d1b5c30f03c942f7b5b708d06bbb5bf33d09ea5d8aff5c1f99840d8d0",
+      "original_path": "src/JacobsthalSlabMass.lean",
+      "original_git_blob": "e0ee8deb8a5aaca43d838279e03a8100b02ea086",
+      "kind": "unchanged"
+    },
+    "JacobsthalSlice": {
+      "path": "JacobsthalSlice.lean",
+      "sha256": "5abade137e0082e9c3a51b9149d93fc4a57872102ec5d03087e17e2a3ff8a96c",
+      "normalized_sha256": "5abade137e0082e9c3a51b9149d93fc4a57872102ec5d03087e17e2a3ff8a96c",
+      "original_path": "src/JacobsthalSlice.lean",
+      "original_git_blob": "451f93f0c40082d57f6bd721a9e9db8b9db11f51",
+      "kind": "unchanged"
+    },
+    "JacobsthalSlope": {
+      "path": "JacobsthalSlope.lean",
+      "sha256": "dcca7882ebc9999c05d717427ada2b62b0b4801879a5f09bcbb8bf7aa1ccd1a1",
+      "normalized_sha256": "dcca7882ebc9999c05d717427ada2b62b0b4801879a5f09bcbb8bf7aa1ccd1a1",
+      "original_path": "src/JacobsthalSlope.lean",
+      "original_git_blob": "1cf61e6228960b5d6e25423fbb447eb45cfe1125",
+      "kind": "unchanged"
+    },
+    "JacobsthalSlopeError": {
+      "path": "JacobsthalSlopeError.lean",
+      "sha256": "d4d5de1f8539833da9586ef3cb7a40df124d6908383f91af4a1169de05597b1b",
+      "normalized_sha256": "d4d5de1f8539833da9586ef3cb7a40df124d6908383f91af4a1169de05597b1b",
+      "original_path": "src/JacobsthalSlopeError.lean",
+      "original_git_blob": "99b466c6bafcd96bdc7ea91c48ac9a395cabe4df",
+      "kind": "unchanged"
+    },
+    "JacobsthalSlots": {
+      "path": "JacobsthalSlots.lean",
+      "sha256": "877b472c815e9aaf5efefa5c50d2dd834e3731d59de56045114ce6a7027c4989",
+      "normalized_sha256": "877b472c815e9aaf5efefa5c50d2dd834e3731d59de56045114ce6a7027c4989",
+      "original_path": "src/JacobsthalSlots.lean",
+      "original_git_blob": "2a25834b4c5a60e3dc065ce485285fe9790b6861",
+      "kind": "unchanged"
+    },
+    "JacobsthalSmallBand": {
+      "path": "JacobsthalSmallBand.lean",
+      "sha256": "17cf61d126a19dcf0b87e430169cdde208e3b4ebeb8dbbc4a5ae2727b5666bae",
+      "normalized_sha256": "17cf61d126a19dcf0b87e430169cdde208e3b4ebeb8dbbc4a5ae2727b5666bae",
+      "original_path": "src/JacobsthalSmallBand.lean",
+      "original_git_blob": "436a3e5bb08d6cc52d6efdd9493e2ab9fac06e06",
+      "kind": "unchanged"
+    },
+    "JacobsthalSpaced": {
+      "path": "JacobsthalSpaced.lean",
+      "sha256": "1f9be59b69b30c76e182eb646e2a6e06f5f41ef7b2372eab66b02274a888ad47",
+      "normalized_sha256": "1f9be59b69b30c76e182eb646e2a6e06f5f41ef7b2372eab66b02274a888ad47",
+      "original_path": "src/JacobsthalSpaced.lean",
+      "original_git_blob": "f372b63ae32dcf4907331775ca127fe2bec09f1f",
+      "kind": "unchanged"
+    },
+    "JacobsthalSpan": {
+      "path": "JacobsthalSpan.lean",
+      "sha256": "c6c41560a6794aed641d2cd7d9f83dc3d457031dd3301d33ced4a2f582f0d383",
+      "normalized_sha256": "c6c41560a6794aed641d2cd7d9f83dc3d457031dd3301d33ced4a2f582f0d383",
+      "original_path": "src/JacobsthalSpan.lean",
+      "original_git_blob": "741af4863fcf3ae7fb18299392afda547210c7b7",
+      "kind": "unchanged"
+    },
+    "JacobsthalSparsePaths": {
+      "path": "JacobsthalSparsePaths.lean",
+      "sha256": "037ea3267d600bf68a6e2bd9d609fe9b199520b81ccf0344f580d6edf3e58c01",
+      "normalized_sha256": "037ea3267d600bf68a6e2bd9d609fe9b199520b81ccf0344f580d6edf3e58c01",
+      "original_path": "src/JacobsthalSparsePaths.lean",
+      "original_git_blob": "5e2ad0f3aa1d80ddb581284211b9dc3797421049",
+      "kind": "unchanged"
+    },
+    "JacobsthalSplitBand": {
+      "path": "JacobsthalSplitBand.lean",
+      "sha256": "08a0811cc2017f8f0fbd7ef36af3d7cf55e0f9736e9ff6f70209da912a586309",
+      "normalized_sha256": "08a0811cc2017f8f0fbd7ef36af3d7cf55e0f9736e9ff6f70209da912a586309",
+      "original_path": "src/JacobsthalSplitBand.lean",
+      "original_git_blob": "a055f406631c37b73f00d94f89db62dde8d7de44",
+      "kind": "unchanged"
+    },
+    "JacobsthalSquare": {
+      "path": "JacobsthalSquare.lean",
+      "sha256": "554d561aa591f600a5647d5ec13878b4011b37e5bf12b8155cc7743509512eb7",
+      "normalized_sha256": "554d561aa591f600a5647d5ec13878b4011b37e5bf12b8155cc7743509512eb7",
+      "original_path": "src/JacobsthalSquare.lean",
+      "original_git_blob": "44ff6a0586301fe004df3c2ca6fd0251b0f72516",
+      "kind": "unchanged"
+    },
+    "JacobsthalStamp": {
+      "path": "JacobsthalStamp.lean",
+      "sha256": "f2dda5deca8ed47cc0823ecd40a2f75c56362ec1d0fe0122d97b1fd8a576a161",
+      "normalized_sha256": "f2dda5deca8ed47cc0823ecd40a2f75c56362ec1d0fe0122d97b1fd8a576a161",
+      "original_path": "src/JacobsthalStamp.lean",
+      "original_git_blob": "d0c25370bf200e4172f3e261d76963fef0cd1a24",
+      "kind": "unchanged"
+    },
+    "JacobsthalStampBounds": {
+      "path": "JacobsthalStampBounds.lean",
+      "sha256": "f573cd3b0b2567cf18560b8341d92b38d66aebfdf63b1c39074c256fef2b0e87",
+      "normalized_sha256": "f573cd3b0b2567cf18560b8341d92b38d66aebfdf63b1c39074c256fef2b0e87",
+      "original_path": "src/JacobsthalStampBounds.lean",
+      "original_git_blob": "5286f3f1acdafe80a8ce4e3f7c6bd067c1d70ffb",
+      "kind": "unchanged"
+    },
+    "JacobsthalStopCharge": {
+      "path": "JacobsthalStopCharge.lean",
+      "sha256": "13ed5fc00eb4a3ad15b235962c8b086a846ffa23de114df8ac4d8c1076291d97",
+      "normalized_sha256": "13ed5fc00eb4a3ad15b235962c8b086a846ffa23de114df8ac4d8c1076291d97",
+      "original_path": "src/JacobsthalStopCharge.lean",
+      "original_git_blob": "00425fb1b6644d70e4e9d967132e59b83daa0262",
+      "kind": "unchanged"
+    },
+    "JacobsthalStopMean": {
+      "path": "JacobsthalStopMean.lean",
+      "sha256": "11faad86dbe34f3f9e7b1c3f53924e956930a38a2c470c2f65c5248c1407cc1f",
+      "normalized_sha256": "11faad86dbe34f3f9e7b1c3f53924e956930a38a2c470c2f65c5248c1407cc1f",
+      "original_path": "src/JacobsthalStopMean.lean",
+      "original_git_blob": "0a9726b07fe29df824f4b3d28428d923e752487b",
+      "kind": "unchanged"
+    },
+    "JacobsthalStopPath": {
+      "path": "JacobsthalStopPath.lean",
+      "sha256": "f41622561f11bf336764c9057ef8367847606421424a779799738f615c73d389",
+      "normalized_sha256": "f41622561f11bf336764c9057ef8367847606421424a779799738f615c73d389",
+      "original_path": "src/JacobsthalStopPath.lean",
+      "original_git_blob": "54f9b26023c06d1e0951dfa3b51194361d6fa967",
+      "kind": "unchanged"
+    },
+    "JacobsthalStopRow": {
+      "path": "JacobsthalStopRow.lean",
+      "sha256": "f954d153c20c9e919c620587094324152a256c67812aaf5ae43b18ad91c5eb8f",
+      "normalized_sha256": "f954d153c20c9e919c620587094324152a256c67812aaf5ae43b18ad91c5eb8f",
+      "original_path": "src/JacobsthalStopRow.lean",
+      "original_git_blob": "01124fc6920e0c56ba3a55ab955e863651a7ad11",
+      "kind": "edited"
+    },
+    "JacobsthalStopTail": {
+      "path": "JacobsthalStopTail.lean",
+      "sha256": "6c97b0220f923e90d4dd3d8126c9e392f8576a0b9630a393da221f0ba6830700",
+      "normalized_sha256": "6c97b0220f923e90d4dd3d8126c9e392f8576a0b9630a393da221f0ba6830700",
+      "original_path": "src/JacobsthalStopTail.lean",
+      "original_git_blob": "9f8f685f6f5c93a35e871cd3da0da691ef1b131a",
+      "kind": "unchanged"
+    },
+    "JacobsthalStrongProduct": {
+      "path": "JacobsthalStrongProduct.lean",
+      "sha256": "a7366b643ece142b2ad72aca9515408ae75b0711cee172389536b4197884f4d4",
+      "normalized_sha256": "a7366b643ece142b2ad72aca9515408ae75b0711cee172389536b4197884f4d4",
+      "original_path": "src/JacobsthalStrongProduct.lean",
+      "original_git_blob": "90c4035ee514c748b33471f58ca83018f3da3957",
+      "kind": "unchanged"
+    },
+    "JacobsthalSuffix": {
+      "path": "JacobsthalSuffix.lean",
+      "sha256": "d52ced86b65d600ddd3c4352fc74713bd006126cae9225f2add2ec4732eb555e",
+      "normalized_sha256": "d52ced86b65d600ddd3c4352fc74713bd006126cae9225f2add2ec4732eb555e",
+      "original_path": "src/JacobsthalSuffix.lean",
+      "original_git_blob": "49e39fa324df4759f6bb5f47e74ef1b6cd0e187b",
+      "kind": "unchanged"
+    },
+    "JacobsthalSupport": {
+      "path": "JacobsthalSupport.lean",
+      "sha256": "c3e0fb40b322998b47f0877a2c4e05c7a53f59f6426295409666bf9699a00b56",
+      "normalized_sha256": "c3e0fb40b322998b47f0877a2c4e05c7a53f59f6426295409666bf9699a00b56",
+      "original_path": "src/JacobsthalSupport.lean",
+      "original_git_blob": "c9f6f70610e9839f9a4242092c63a4cc4b868028",
+      "kind": "unchanged"
+    },
+    "JacobsthalSylvesterDegree": {
+      "path": "JacobsthalSylvesterDegree.lean",
+      "sha256": "b4670291d308020e6fe1963eb2306b674258fdb1021f7d4f8232bbf2c0d1bd87",
+      "normalized_sha256": "b4670291d308020e6fe1963eb2306b674258fdb1021f7d4f8232bbf2c0d1bd87",
+      "original_path": "src/JacobsthalSylvesterDegree.lean",
+      "original_git_blob": "e111252a841eafd168f44b2b5d00caa18ba28c39",
+      "kind": "edited"
+    },
+    "JacobsthalSylvesterNonzero": {
+      "path": "JacobsthalSylvesterNonzero.lean",
+      "sha256": "6b5c13de042b40a9e91433162ea140748d64cceb2bf751de1881e5411213f166",
+      "normalized_sha256": "6b5c13de042b40a9e91433162ea140748d64cceb2bf751de1881e5411213f166",
+      "original_path": "src/JacobsthalSylvesterNonzero.lean",
+      "original_git_blob": "a4b5a971d5bbe3103790bbbe80f595aa9a2f51cf",
+      "kind": "edited"
+    },
+    "JacobsthalSynchronized": {
+      "path": "JacobsthalSynchronized.lean",
+      "sha256": "fc5a89f99eda3b59b49a103c9612e868ebcb9a31a4ee9ad63243ba56b277c101",
+      "normalized_sha256": "fc5a89f99eda3b59b49a103c9612e868ebcb9a31a4ee9ad63243ba56b277c101",
+      "original_path": "src/JacobsthalSynchronized.lean",
+      "original_git_blob": "565639750fd9fc178d721b1c8cd1466823584ce0",
+      "kind": "unchanged"
+    },
+    "JacobsthalTailSplit": {
+      "path": "JacobsthalTailSplit.lean",
+      "sha256": "0711ad8e46dbfea3fe86cb5e0083698bc4497b3709ef15e63aa7c25ee6e30d13",
+      "normalized_sha256": "0711ad8e46dbfea3fe86cb5e0083698bc4497b3709ef15e63aa7c25ee6e30d13",
+      "original_path": "src/JacobsthalTailSplit.lean",
+      "original_git_blob": "3f52d7a1f130987b4fe4525cfa98664f3b21888d",
+      "kind": "unchanged"
+    },
+    "JacobsthalTerminal": {
+      "path": "JacobsthalTerminal.lean",
+      "sha256": "2b101b13fdd43dbb35c7708a214ea1e4ed021c7e339422d0820e87504b1ce041",
+      "normalized_sha256": "2b101b13fdd43dbb35c7708a214ea1e4ed021c7e339422d0820e87504b1ce041",
+      "original_path": "src/JacobsthalTerminal.lean",
+      "original_git_blob": "48096e67781e6dcd86027fce69638d4a55728e31",
+      "kind": "unchanged"
+    },
+    "JacobsthalThetaInterval": {
+      "path": "JacobsthalThetaInterval.lean",
+      "sha256": "6405ac33df96364ff14e7ae6fcb82301d1e00e1868e747520d5fa81a630b5dc0",
+      "normalized_sha256": "6405ac33df96364ff14e7ae6fcb82301d1e00e1868e747520d5fa81a630b5dc0",
+      "original_path": "src/JacobsthalThetaInterval.lean",
+      "original_git_blob": "91f09e53bbaa3da600cf6cbbf0ae88b195b0b9a5",
+      "kind": "unchanged"
+    },
+    "JacobsthalThinBand": {
+      "path": "JacobsthalThinBand.lean",
+      "sha256": "37b653fdefb432d9c8c718da30f70f92cbb38d7ec132849750b803d51ab069c0",
+      "normalized_sha256": "37b653fdefb432d9c8c718da30f70f92cbb38d7ec132849750b803d51ab069c0",
+      "original_path": "src/JacobsthalThinBand.lean",
+      "original_git_blob": "92b454c69d79cf97318757ef647ca1aec6465382",
+      "kind": "unchanged"
+    },
+    "JacobsthalTilt": {
+      "path": "JacobsthalTilt.lean",
+      "sha256": "deaab8680cb0d72266a4ba258e1d61e7f0bf7449f314681a6a216607fa550044",
+      "normalized_sha256": "deaab8680cb0d72266a4ba258e1d61e7f0bf7449f314681a6a216607fa550044",
+      "original_path": "src/JacobsthalTilt.lean",
+      "original_git_blob": "bcf309f923f865b72c2488a7f05563a1f5619ee5",
+      "kind": "unchanged"
+    },
+    "JacobsthalTouchRow": {
+      "path": "JacobsthalTouchRow.lean",
+      "sha256": "a8e9131595deee1e7bc2baf534f0e8646dc215b7a45d599eadb0fd3d5c690f29",
+      "normalized_sha256": "a8e9131595deee1e7bc2baf534f0e8646dc215b7a45d599eadb0fd3d5c690f29",
+      "original_path": "src/JacobsthalTouchRow.lean",
+      "original_git_blob": "82a7cf81defecf8f8aaa93983347621159ea6d83",
+      "kind": "unchanged"
+    },
+    "JacobsthalTouchSupply": {
+      "path": "JacobsthalTouchSupply.lean",
+      "sha256": "56be10311ce33ee63f83969863ca30f18355cbd9db4c380095e4dfe375bb7b2c",
+      "normalized_sha256": "56be10311ce33ee63f83969863ca30f18355cbd9db4c380095e4dfe375bb7b2c",
+      "original_path": "src/JacobsthalTouchSupply.lean",
+      "original_git_blob": "9ea8aacaf792b0c04c0e244f81f48851030f246e",
+      "kind": "unchanged"
+    },
+    "JacobsthalTransition": {
+      "path": "JacobsthalTransition.lean",
+      "sha256": "a94315d682a33ee102f23574d756896d50aa87798bc3b719ee4f2d184ab00555",
+      "normalized_sha256": "a94315d682a33ee102f23574d756896d50aa87798bc3b719ee4f2d184ab00555",
+      "original_path": "src/JacobsthalTransition.lean",
+      "original_git_blob": "c1edc616dbcf03213f0e329028af749a9a1ce575",
+      "kind": "unchanged"
+    },
+    "JacobsthalTranslate": {
+      "path": "JacobsthalTranslate.lean",
+      "sha256": "10ea0be5266046a0e58ec615466b058f161684839bea116f725343f1edcda7ba",
+      "normalized_sha256": "10ea0be5266046a0e58ec615466b058f161684839bea116f725343f1edcda7ba",
+      "original_path": "src/JacobsthalTranslate.lean",
+      "original_git_blob": "df294a5b55ffbdf8e364f0e29316aa253a5f8577",
+      "kind": "edited"
+    },
+    "JacobsthalTrigger": {
+      "path": "JacobsthalTrigger.lean",
+      "sha256": "e93b0e04a057a30a17ed1af7229775b55b4278c85f0c8deeeb4cde901a7b0ab5",
+      "normalized_sha256": "e93b0e04a057a30a17ed1af7229775b55b4278c85f0c8deeeb4cde901a7b0ab5",
+      "original_path": "src/JacobsthalTrigger.lean",
+      "original_git_blob": "583b12902d49f1d826112b4292a5b687109b2d82",
+      "kind": "edited"
+    },
+    "JacobsthalTrim": {
+      "path": "JacobsthalTrim.lean",
+      "sha256": "4d8c907f3072b1c198ffc4fb6f17565f4e01987bc9b7b0b6baf5e571a4d1fdc4",
+      "normalized_sha256": "4d8c907f3072b1c198ffc4fb6f17565f4e01987bc9b7b0b6baf5e571a4d1fdc4",
+      "original_path": "src/JacobsthalTrim.lean",
+      "original_git_blob": "ffd4adb0d2c59923c08c052d66691560037fd2a8",
+      "kind": "unchanged"
+    },
+    "JacobsthalTruncate": {
+      "path": "JacobsthalTruncate.lean",
+      "sha256": "b08006011664b650eb4fa404f322043fe9d7be9295bfd9974e3a6626f616a4af",
+      "normalized_sha256": "b08006011664b650eb4fa404f322043fe9d7be9295bfd9974e3a6626f616a4af",
+      "original_path": "src/JacobsthalTruncate.lean",
+      "original_git_blob": "26f15cff5bb143e885054fe1ccdf2fb659676f5c",
+      "kind": "unchanged"
+    },
+    "JacobsthalTupleCost": {
+      "path": "JacobsthalTupleCost.lean",
+      "sha256": "daabcf22c60a87a09791645c3cdc600079f79fb937a34b7c21d6588043976e06",
+      "normalized_sha256": "daabcf22c60a87a09791645c3cdc600079f79fb937a34b7c21d6588043976e06",
+      "original_path": "src/JacobsthalTupleCost.lean",
+      "original_git_blob": "cbe7de98638feb47992d1bff47721a7a9faa909c",
+      "kind": "unchanged"
+    },
+    "JacobsthalTwoLeaf": {
+      "path": "JacobsthalTwoLeaf.lean",
+      "sha256": "02d9ca1981e0093be41015565d3a449b045e15e779f3de5cd8faab3f9c5a4546",
+      "normalized_sha256": "02d9ca1981e0093be41015565d3a449b045e15e779f3de5cd8faab3f9c5a4546",
+      "original_path": "src/JacobsthalTwoLeaf.lean",
+      "original_git_blob": "559af40ec9cefd333ab5fc38e07c0880941c352e",
+      "kind": "unchanged"
+    },
+    "JacobsthalUniversalCover": {
+      "path": "JacobsthalUniversalCover.lean",
+      "sha256": "4ddeb387b71ac41b300659a7a69f87962f3e97ee309ac71bda9821332f2fd347",
+      "normalized_sha256": "4ddeb387b71ac41b300659a7a69f87962f3e97ee309ac71bda9821332f2fd347",
+      "original_path": "src/JacobsthalUniversalCover.lean",
+      "original_git_blob": "21c2b13e8d1aaff2ba4251b32ecebb1fdcdf19e6",
+      "kind": "unchanged"
+    },
+    "JacobsthalUnweight": {
+      "path": "JacobsthalUnweight.lean",
+      "sha256": "a484781b9027bf36b7901866e31d9b3328d47a55a4a540ce073a93d34128b1e7",
+      "normalized_sha256": "a484781b9027bf36b7901866e31d9b3328d47a55a4a540ce073a93d34128b1e7",
+      "original_path": "src/JacobsthalUnweight.lean",
+      "original_git_blob": "86148e30999185d55ac5aa8785e03822be4f089d",
+      "kind": "unchanged"
+    },
+    "JacobsthalVisitPotential": {
+      "path": "JacobsthalVisitPotential.lean",
+      "sha256": "7786b1cb84117106f242f9826ebb1e790813f50f9b04fec4399e0409f8668439",
+      "normalized_sha256": "7786b1cb84117106f242f9826ebb1e790813f50f9b04fec4399e0409f8668439",
+      "original_path": "src/JacobsthalVisitPotential.lean",
+      "original_git_blob": "9f96f2bb413a86f0f503d130189acafcf8207080",
+      "kind": "unchanged"
+    },
+    "JacobsthalVisitSum": {
+      "path": "JacobsthalVisitSum.lean",
+      "sha256": "8dea96d43bac2fe6a1db198c76dbc1413e0a4257869ca285d97a5fc7ced74fec",
+      "normalized_sha256": "8dea96d43bac2fe6a1db198c76dbc1413e0a4257869ca285d97a5fc7ced74fec",
+      "original_path": "src/JacobsthalVisitSum.lean",
+      "original_git_blob": "97de55abfac56d6e5656243a8ac91f5756b177a8",
+      "kind": "unchanged"
+    },
+    "JacobsthalWeighted": {
+      "path": "JacobsthalWeighted.lean",
+      "sha256": "876f55eb738ac4931fbc309c3afd0165fe13734c35210b8e4a1ef1e570bda119",
+      "normalized_sha256": "876f55eb738ac4931fbc309c3afd0165fe13734c35210b8e4a1ef1e570bda119",
+      "original_path": "src/JacobsthalWeighted.lean",
+      "original_git_blob": "f070c8a8e2d9e778c6679ffdc445ebe3ef55c84c",
+      "kind": "unchanged"
+    },
+    "JacobsthalWord": {
+      "path": "JacobsthalWord.lean",
+      "sha256": "1e469747e14c50ef2106a5b67253f06de2758ded5cf28eb58ebb01da2394eedb",
+      "normalized_sha256": "1e469747e14c50ef2106a5b67253f06de2758ded5cf28eb58ebb01da2394eedb",
+      "original_path": "src/JacobsthalWord.lean",
+      "original_git_blob": "7731ca66be615c7c74bef36d41e05c62000dab8c",
+      "kind": "unchanged"
+    },
+    "JacobsthalZeroMass": {
+      "path": "JacobsthalZeroMass.lean",
+      "sha256": "de34c868e28ecc971556a831ffa652fe7baf5a30ebb80f5523915ea7114c9681",
+      "normalized_sha256": "de34c868e28ecc971556a831ffa652fe7baf5a30ebb80f5523915ea7114c9681",
+      "original_path": "src/JacobsthalZeroMass.lean",
+      "original_git_blob": "d56eed24882094fc56842eb38bf1ab5a2f77a108",
+      "kind": "unchanged"
+    }
+  }
+}

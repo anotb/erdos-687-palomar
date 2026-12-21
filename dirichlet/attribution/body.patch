@@ -1,0 +1,383 @@
+--- a/OAI/NumberTheory/DirichletL/CubicSieve/FrequencyBlocks.lean
++++ b/OAI/NumberTheory/DirichletL/CubicSieve/FrequencyBlocks.lean
+@@ -477,9 +477,9 @@
+ omit [DecidableEq ι] [∀ (i : ι), (span {p i}).IsMaximal] in
+ theorem actualSecondLabel_span
+     (B C E V : Finset ι) (v₁ v₂ : ι → ℕ) (ε₁ ε₂ : ι → Bool) :
+-    Ideal.span {primeSubsetGenerator (fun i => Ideal.span {p i}) C *
++    Ideal.span {(primeSubsetGenerator (fun i => Ideal.span {p i}) C *
+       jLabel p B (fun i => v₁ i + v₂ i) ε₁ ε₂ *
+-      primeSubsetGenerator (fun i => Ideal.span {p i}) E * (∏ i ∈ V, p i)} =
++      primeSubsetGenerator (fun i => Ideal.span {p i}) E * (∏ i ∈ V, p i))} =
+       actualSecondLabel p B C E V v₁ v₂ ε₁ ε₂ := by
+   simp only [actualSecondLabel, ← Ideal.span_singleton_mul_span_singleton,
+     primeSubsetGenerator, ConcretePrimeRowBridge.span_idealGenerator,
+--- a/OAI/NumberTheory/DirichletL/CubicSieve/GlobalEncoding.lean
++++ b/OAI/NumberTheory/DirichletL/CubicSieve/GlobalEncoding.lean
+@@ -503,8 +503,8 @@
+     x.cube.leftExponent x.cube.rightExponent x.cube.leftBit x.cube.rightBit x.source.frequency
+ 
+ def globalSecondFixedTriple (x : GlobalSecondData ι) : Ideal O × Ideal O × Ideal O :=
+-  (Ideal.span {b0Label p x.cube.support
+-    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit},
++  (Ideal.span {(b0Label p x.cube.support
++    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)},
+    ∏ i ∈ x.firstCommon,Ideal.span {p i},
+    ∏ i ∈ x.source.sourceCommon\x.source.divisor,Ideal.span {p i})
+ 
+--- a/OAI/NumberTheory/DirichletL/Descent/ActualSecondEnergy.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/ActualSecondEnergy.lean
+@@ -30,11 +30,11 @@
+     (actualSecondChild p u v x).1.q0 ≠ 0 ∧
+     (actualSecondChild p u v x).1.quotient ≠ 0 ∧
+     (actualSecondChild p u v x).1.residual ≠ 0 := by
+-  have hj : Ideal.span {jLabel p x.cube.support
+-      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit} ≠ (0 : Ideal Eis) :=
++  have hj : Ideal.span {(jLabel p x.cube.support
++      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)} ≠ (0 : Ideal Eis) :=
+     Ideal.span_singleton_eq_bot.not.mpr (primeProduct_ne_zero p hp _ _)
+-  have hb : Ideal.span {b0Label p x.cube.support
+-      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit} ≠ (0 : Ideal Eis) :=
++  have hb : Ideal.span {(b0Label p x.cube.support
++      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)} ≠ (0 : Ideal Eis) :=
+     Ideal.span_singleton_eq_bot.not.mpr (primeProduct_ne_zero p hp _ _)
+   change _ ≠ 0 ∧ _ ≠ 0 ∧ x.quotient ≠ 0 ∧ _ ≠ 0
+   refine ⟨?_,hb,ht,sourceIdeal_ne_zero p hp _⟩
+--- a/OAI/NumberTheory/DirichletL/Descent/CanonicalChildSupport.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/CanonicalChildSupport.lean
+@@ -60,8 +60,8 @@
+ include hp hg hc in
+ lemma actual_second_label_supported {Jo Jn:ℕ}(x:MarkedSecondSource ι Jo Jn):
+     Supported (actualSecondChild p 1 1 x).2.1 :=by
+-  change Supported ((Ideal.span {jLabel p x.cube.support
+-    (fun i=>x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit})*
++  change Supported ((Ideal.span {(jLabel p x.cube.support
++    (fun i=>x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)})*
+     sourceIdeal p x.firstCommon*sourceIdeal p x.second.divisor*sourceIdeal p x.second.overlap)
+   simp only [supported_mul_iff]
+   exact ⟨⟨⟨canonical_prime_product_supported p hp hg hc _ _,canonical_source_ideal_supported p hp hg hc _⟩,
+--- a/OAI/NumberTheory/DirichletL/Descent/SecondAdmissible.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/SecondAdmissible.lean
+@@ -24,11 +24,11 @@
+     (u v : Eisˣ) (m : Eis) (hm : m ≠ 0) :
+     actualSecondInheritedPuncture m (actualSecondChild p u v x).1 ≠ 0 := by
+   change ((m*ConcretePrimeRowBridge.idealGenerator x.quotient)*
+-    primaryGenerator (Ideal.span {b0Label p x.cube.support
+-      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}))*
++    primaryGenerator (Ideal.span {(b0Label p x.cube.support
++      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}))*
+     primaryGenerator (sourceIdeal p (x.second.sourceCommon\x.second.divisor)) ≠ 0
+-  rw [show primaryGenerator (Ideal.span {b0Label p x.cube.support
+-      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}) =
++  rw [show primaryGenerator (Ideal.span {(b0Label p x.cube.support
++      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}) =
+       b0Label p x.cube.support (fun i => x.cube.leftExponent i+x.cube.rightExponent i)
+         x.cube.leftBit x.cube.rightBit from primaryGenerator_primeProduct p hp hpr _ _,
+     sourceIdeal_gen p hp hpr]
+--- a/OAI/NumberTheory/DirichletL/Descent/SecondCanonicalChild.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/SecondCanonicalChild.lean
+@@ -65,8 +65,8 @@
+   change Ideal.span {(m*b0Label p _ _ _ _)*secondExpansionQuotient p x.second} =
+     Ideal.span {(m*primaryGenerator (Ideal.span {b0Label p _ _ _ _}))*
+       primaryGenerator (sourceIdeal p (x.second.sourceCommon\x.second.divisor))}
+-  rw [show primaryGenerator (Ideal.span {b0Label p x.cube.support
+-      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}) =
++  rw [show primaryGenerator (Ideal.span {(b0Label p x.cube.support
++      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}) =
+       b0Label p x.cube.support (fun i => x.cube.leftExponent i+x.cube.rightExponent i)
+         x.cube.leftBit x.cube.rightBit from primaryGenerator_primeProduct p hp hpr _ _,
+     sourceIdeal_gen p hp hpr,secondExpansionQuotient_of_subset p x.second hE]
+@@ -98,8 +98,8 @@
+     rw [primaryGenerator_mul,primaryGenerator_mul,primaryGenerator_mul]
+     apply mul_ne_zero (mul_ne_zero (mul_ne_zero ?_ (hgp _)) (hgp _)) (hgp _)
+     change primaryGenerator (Ideal.span {jLabel p _ _ _ _}) ≠ 0
+-    rw [show primaryGenerator (Ideal.span {jLabel p x.cube.support
+-      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}) =
++    rw [show primaryGenerator (Ideal.span {(jLabel p x.cube.support
++      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}) =
+       jLabel p x.cube.support (fun i => x.cube.leftExponent i+x.cube.rightExponent i)
+         x.cube.leftBit x.cube.rightBit from primaryGenerator_primeProduct p hp hpr _ _]
+     exact primeProduct_ne_zero p hp _ _
+--- a/OAI/NumberTheory/DirichletL/Descent/SecondCellParameters.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/SecondCellParameters.lean
+@@ -50,8 +50,8 @@
+   have hn(S:Finset ι):(Ideal.absNorm (sourceIdeal p S):ℝ)=primeProductNorm p S:=by
+     simpa only [sourceIdeal,primeProductNorm,map_prod] using
+       (eisEmbedding_norm_sq_eq_absNorm_span (∏i∈S,p i)).symm
+-  change (Ideal.absNorm (Ideal.span {jLabel p x.cube.support
+-      (fun i=>x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit} *
++  change (Ideal.absNorm (Ideal.span {(jLabel p x.cube.support
++      (fun i=>x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)} *
+       sourceIdeal p x.firstCommon * sourceIdeal p x.second.divisor * sourceIdeal p x.second.overlap):ℝ)=_
+   simp only [map_mul,Nat.cast_mul,hn,←eisEmbedding_norm_sq_eq_absNorm_span]
+ 
+--- a/OAI/NumberTheory/DirichletL/Descent/SecondPuncture.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/SecondPuncture.lean
+@@ -64,8 +64,8 @@
+     (fun i => b0Exponent (x.cube.leftExponent i+x.cube.rightExponent i) (x.cube.leftBit i) (x.cube.rightBit i)))
+   have hb := Nat.le_of_dvd (Nat.pos_iff_ne_zero.mpr (Ideal.absNorm_eq_zero_iff.not.mpr
+     (sourceIdeal_ne_zero p hp x.cube.support))) hd
+-  change (Ideal.absNorm (Ideal.span {b0Label p x.cube.support
+-    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}).radical : ℝ) ≤ _
++  change (Ideal.absNorm (Ideal.span {(b0Label p x.cube.support
++    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}).radical : ℝ) ≤ _
+   have he : (Ideal.absNorm (sourceIdeal p x.cube.support) : ℝ) = primeProductNorm p x.cube.support := by
+     simpa only [sourceIdeal,primeProductNorm,map_prod] using
+       (eisEmbedding_norm_sq_eq_absNorm_span (∏ i ∈ x.cube.support,p i)).symm
+@@ -113,8 +113,8 @@
+         primeProductNorm p x.cube.support * primeProductNorm p (x.second.sourceCommon\x.second.divisor) := by
+   have hspan : Ideal.span {actualSecondPuncture m (actualSecondChild p u v x).1} =
+       (Ideal.span {m} : Ideal Eis) *
+-      Ideal.span {b0Label p x.cube.support (fun i => x.cube.leftExponent i+x.cube.rightExponent i)
+-        x.cube.leftBit x.cube.rightBit} * sourceIdeal p (x.second.sourceCommon\x.second.divisor) := by
++      Ideal.span {(b0Label p x.cube.support (fun i => x.cube.leftExponent i+x.cube.rightExponent i)
++        x.cube.leftBit x.cube.rightBit)} * sourceIdeal p (x.second.sourceCommon\x.second.divisor) := by
+     rw [←actual_second_puncture_span p hp hpr x hE u v m]
+     simp only [←Ideal.span_singleton_mul_span_singleton,secondExpansionQuotient_of_subset p x.second hE,
+       secondMaskQuotient_span,sourceIdeal,FiniteGaussPhase.span_finset_prod]
+--- a/OAI/NumberTheory/DirichletL/Descent/SecondSharpPuncture.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/SecondSharpPuncture.lean
+@@ -27,8 +27,8 @@
+         (Ideal.absNorm (actualSecondChild p u v x).1.q0 : ℝ) * primeProductNorm p (x.second.sourceCommon\x.second.divisor) := by
+   have hspan : Ideal.span {actualSecondPuncture m (actualSecondChild p u v x).1} =
+       (Ideal.span {m} : Ideal Eis) *
+-      Ideal.span {b0Label p x.cube.support (fun i => x.cube.leftExponent i+x.cube.rightExponent i)
+-        x.cube.leftBit x.cube.rightBit} * sourceIdeal p (x.second.sourceCommon\x.second.divisor) := by
++      Ideal.span {(b0Label p x.cube.support (fun i => x.cube.leftExponent i+x.cube.rightExponent i)
++        x.cube.leftBit x.cube.rightBit)} * sourceIdeal p (x.second.sourceCommon\x.second.divisor) := by
+     rw [←actual_second_puncture_span p hp hpr x hE u v m]
+     simp only [←Ideal.span_singleton_mul_span_singleton,secondExpansionQuotient_of_subset p x.second hE,
+       secondMaskQuotient_span,sourceIdeal,FiniteGaussPhase.span_finset_prod]
+@@ -74,8 +74,8 @@
+     (h1 : ‖eisEmbedding (primeProduct p x.cube.support x.cube.leftExponent)‖^2 ≤ B)
+     (h2 : ‖eisEmbedding (primeProduct p x.cube.support x.cube.rightExponent)‖^2 ≤ B) :
+     (Ideal.absNorm (actualSecondChild p u v x).1.q0 : ℝ) ≤ B := by
+-  change (Ideal.absNorm (Ideal.span {b0Label p x.cube.support
+-    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}) : ℝ) ≤ B
++  change (Ideal.absNorm (Ideal.span {(b0Label p x.cube.support
++    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}) : ℝ) ≤ B
+   rw [←eisEmbedding_norm_sq_eq_absNorm_span]
+   exact (cube_label_norm_bounds p hp _ _ _ _ _ x.cube.support_pos B hB h1 h2).2.1
+ 
+--- a/OAI/NumberTheory/DirichletL/Descent/SecondSquarefree.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/SecondSquarefree.lean
+@@ -142,8 +142,8 @@
+     (hE : x.second.divisor ⊆ x.second.sourceCommon)
+     (hw : actualSecondSignedWeight p hp hcop hg Ψ m z x ≠ 0) (u v : Eisˣ) :
+     Squarefree (actualSecondChild p u v x).2.1 := by
+-  let J : Ideal Eis := Ideal.span {jLabel p x.cube.support
+-    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}
++  let J : Ideal Eis := Ideal.span {(jLabel p x.cube.support
++    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}
+   let C := sourceIdeal p x.firstCommon
+   let E := sourceIdeal p x.second.divisor
+   let G := sourceIdeal p x.second.sourceCommon
+@@ -156,8 +156,8 @@
+   have hJC : IsCoprime J C :=
+     (sourceIdeal_coprime_of_disjoint p hcop x.cube.support x.firstCommon hCB.symm).of_isCoprime_of_dvd_left hj
+   have hdg : E ∣ G := sourceIdeal_dvd p _ _ hE
+-  have hcspan : Ideal.span {(∏ i ∈ x.firstCommon,p i)*jLabel p x.cube.support
+-      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit} = C*J :=
++  have hcspan : Ideal.span {((∏ i ∈ x.firstCommon,p i)*jLabel p x.cube.support
++      (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)} = C*J :=
+     (Ideal.span_singleton_mul_span_singleton _ _).symm
+   obtain ⟨hgmask,hvmask⟩ := secondSignedSourceWeight_nonzero_masks p hp hcop hg Ψ _ _ _ z x.second hE hw
+   rw [hcspan] at hgmask hvmask
+--- a/OAI/NumberTheory/DirichletL/Descent/SecondTripleBounds.lean
++++ b/OAI/NumberTheory/DirichletL/Descent/SecondTripleBounds.lean
+@@ -72,8 +72,8 @@
+     rw [←Real.rpow_mul_natCast hZ.le]
+     norm_num
+     simpa only [primeProductNorm,map_prod,norm_prod] using hactive
+-  change (Ideal.absNorm (Ideal.span {b0Label p x.cube.support
+-    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit}) : ℝ) ≤ _
++  change (Ideal.absNorm (Ideal.span {(b0Label p x.cube.support
++    (fun i => x.cube.leftExponent i+x.cube.rightExponent i) x.cube.leftBit x.cube.rightBit)}) : ℝ) ≤ _
+   rw [←eisEmbedding_norm_sq_eq_absNorm_span]
+   apply hb.trans
+   calc
+--- a/OAI/NumberTheory/DirichletL/Detector/PhysicalCoefficient.lean
++++ b/OAI/NumberTheory/DirichletL/Detector/PhysicalCoefficient.lean
+@@ -27,7 +27,7 @@
+     Ideal.mem_span_singleton.mpr ((dvd_mul_left A C.generator).trans hd)
+   unfold calibratedNumerator CalibrationData.residueMonoid
+   simp only [MonoidHom.comp_apply, RingHom.toMonoidHom_eq_coe,
+-    MonoidHom.coe_coe, hb, idealRowHom_congr_mod (Ideal.span {A}) m n hA]
++    MonoidHom.coe_ofClass, hb, idealRowHom_congr_mod (Ideal.span {A}) m n hA]
+ 
+ def calibratedQuotient (C : CalibrationData) (A : O)
+     (m : O ⧸ Ideal.span {C.generator*A}) : ℂ :=
+--- a/OAI/NumberTheory/DirichletL/Eisenstein/SmoothTests.lean
++++ b/OAI/NumberTheory/DirichletL/Eisenstein/SmoothTests.lean
+@@ -554,8 +554,8 @@
+ 
+ def cubeParityKey (x : CubeCoordinates ι) : Ideal O × Ideal O :=
+   (Ideal.span {squarefreeLabel p x.support (fun i => x.leftExponent i+x.rightExponent i)},
+-   Ideal.span {b0Label p x.support (fun i => x.leftExponent i+x.rightExponent i) x.leftBit x.rightBit*
+-     j2Label p x.support (fun i => x.leftExponent i+x.rightExponent i) x.leftBit x.rightBit})
++   Ideal.span {(b0Label p x.support (fun i => x.leftExponent i+x.rightExponent i) x.leftBit x.rightBit*
++     j2Label p x.support (fun i => x.leftExponent i+x.rightExponent i) x.leftBit x.rightBit)})
+ 
+ def cubeDivisorKey (x : CubeCoordinates ι) : Fin 3 → Ideal O :=
+   ![Ideal.span {primeProduct p x.support x.leftExponent},
+--- a/OAI/NumberTheory/DirichletL/Energy/FirstRightAdmission.lean
++++ b/OAI/NumberTheory/DirichletL/Energy/FirstRightAdmission.lean
+@@ -81,8 +81,8 @@
+       frozenCoefficient B.val D R s.ν s.W s.P ≠ 0 →
+       let Km := mainRadius D C (swapSubset C D E) K (volume s) Z σ (frequencyLoss Z (32*Csec) ξ) reserve
+       F.right.modulus = s.η.modulus*Ideal.span {fixedBadMask}*Ideal.span {(72:O)}*
+-        Ideal.span {primeSubsetGenerator (fun P : CommonIndex D C => P.val)
+-          (swapSubset C D E)*activeConductor D C} ∧
++        Ideal.span {(primeSubsetGenerator (fun P : CommonIndex D C => P.val)
++          (swapSubset C D E)*activeConductor D C)} ∧
+       Ready (child s D R B F.right t) (R*D) Km Z ξ (readyBudget A P) ∧
+       (∀ I : Ideal O, coefficient (child s D R B F.right t) (R*D) innerL I ≠ 0 →
+         lowerFactor N l a * volume (child s D R B F.right t) ≤ (I.absNorm : ℝ)) := by
+@@ -147,8 +147,8 @@
+       let Re := (R*D)*(Ideal.span {p})^k
+       let Ke := errorRadius D C (swapSubset C D E) K (volume s) Z σ (frequencyLoss Z (32*Csec) ξ) reserve p k
+       F.right.modulus = s.η.modulus*Ideal.span {fixedBadMask}*Ideal.span {(72:O)}*
+-        Ideal.span {primeSubsetGenerator (fun P : CommonIndex D C => P.val)
+-          (swapSubset C D E)*activeConductor D C} ∧
++        Ideal.span {(primeSubsetGenerator (fun P : CommonIndex D C => P.val)
++          (swapSubset C D E)*activeConductor D C)} ∧
+       (((∀ I : Ideal O, coefficient d Re innerL I = 0) ∧ normalizedGaussSource d Re innerL ballProfile Ke = 0) ∨
+       (Ready d Re Ke Z ξ (readyBudget A P) ∧
+         (∀ I : Ideal O, coefficient d Re innerL I ≠ 0 →
+--- a/OAI/NumberTheory/DirichletL/GaussSum/ActiveReindexing.lean
++++ b/OAI/NumberTheory/DirichletL/GaussSum/ActiveReindexing.lean
+@@ -412,8 +412,8 @@
+ lemma activeModelPrimeEquiv_span
+     (P:PrimeIndex (rowResidualPart J.val (maskIdeal q m F)) ⊕
+       FreeReflection.reflectionActivePool R (maskIdeal q m F) (freeConductor q) e) :
+-    Ideal.span {freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal (freeConductor q)
+-      (activeModelPrimeEquiv q hq m hm rows R F hR hF hrows v e J P).val}=
++    Ideal.span {(freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal (freeConductor q)
++      (activeModelPrimeEquiv q hq m hm rows R F hR hF hrows v e J P).val)}=
+       Sum.elim Subtype.val Subtype.val P := by
+   rw [freePrimaryPrime_span _ _ (data q m hm rows R F hF hrows v J).movingSupported]
+   exact activeModelPrimeEquiv_prime_val q hq m hm rows R F hR hF hrows v e J P
+--- a/OAI/NumberTheory/DirichletL/Moments/AmplificationSourceDomain.lean
++++ b/OAI/NumberTheory/DirichletL/Moments/AmplificationSourceDomain.lean
+@@ -17,8 +17,8 @@
+ local notation "O" => ActualEisensteinCubic.O
+ 
+ def residualIdeal (p : O) (hp : Prime p) (I : Ideal O) : Ideal O :=
+-  if hI : Supported I then Ideal.span {primeRemainder p hp (primaryGenerator I)
+-    (supported_primaryGenerator_ne_zero I hI)} else 0
++  if hI : Supported I then Ideal.span {(primeRemainder p hp (primaryGenerator I)
++    (supported_primaryGenerator_ne_zero I hI))} else 0
+ 
+ theorem residualIdeal_supported (p : O) (hp : Prime p) (I : Ideal O) (hI : Supported I) :
+     Supported (residualIdeal p hp I) := by
+--- a/OAI/NumberTheory/DirichletL/Moments/CommonAllocationSum.lean
++++ b/OAI/NumberTheory/DirichletL/Moments/CommonAllocationSum.lean
+@@ -40,7 +40,7 @@
+   convert hh using 1
+   apply Finset.sum_congr rfl
+   intro B hB
+-  congr 1
++  refine congrArg (fun U : Finset (ι → Ideal O) => ∑ v∈U, F v) ?_
+   ext v
+   simp only [sourceFiber,Finset.mem_filter,funext_iff]
+ 
+--- a/OAI/NumberTheory/DirichletL/Moments/FirstMixedRightTransport.lean
++++ b/OAI/NumberTheory/DirichletL/Moments/FirstMixedRightTransport.lean
+@@ -66,8 +66,8 @@
+     omega
+ 
+ lemma swapped_modulus_factor (C D : Ideal O) (E : Finset (CommonIndex C D)) :
+-    Ideal.span {primeSubsetGenerator (fun P : CommonIndex D C=>P.val)
+-      (swapSubset C D E)*activeConductor D C}=
++    Ideal.span {(primeSubsetGenerator (fun P : CommonIndex D C=>P.val)
++      (swapSubset C D E)*activeConductor D C)}=
+     Ideal.span {primeSubsetGenerator (fun P : CommonIndex C D=>P.val) E*activeConductor C D} := by
+   rw [swapSubset_generator,←Ideal.span_singleton_mul_span_singleton,
+     ←Ideal.span_singleton_mul_span_singleton,active_span_swap]
+@@ -76,8 +76,8 @@
+     (E : Finset (CommonIndex C D)) (ξ₁ ξ₂ : RayFourExpansion.RayCharacter)
+     (F : FixedPair η C D hC E ξ₁ ξ₂) :
+     F.right.modulus=η.modulus*Ideal.span {fixedBadMask}*Ideal.span {(72:O)}*
+-      Ideal.span {primeSubsetGenerator (fun P : CommonIndex D C=>P.val)
+-        (swapSubset C D E)*activeConductor D C} := by
++      Ideal.span {(primeSubsetGenerator (fun P : CommonIndex D C=>P.val)
++        (swapSubset C D E)*activeConductor D C)} := by
+   rw [swapped_modulus_factor]
+   exact F.right_modulus
+ 
+--- a/OAI/NumberTheory/DirichletL/Moments/FirstSectors.lean
++++ b/OAI/NumberTheory/DirichletL/Moments/FirstSectors.lean
+@@ -103,7 +103,7 @@
+   · apply Finset.sum_congr rfl
+     intro p hp
+     rcases p with ⟨C,D⟩
+-    congr 1
++    refine congrArg (fun U : Finset (Ideal O × Ideal O) => ∑ q∈U, F q.1 q.2) ?_
+     ext q
+     simp only [pairSector,Finset.mem_filter,Prod.mk.injEq]
+   · exact (Finset.sum_product S T (fun p : Ideal O × Ideal O => F p.1 p.2)).symm
+--- a/OAI/NumberTheory/DirichletL/Reflection/SectorData.lean
++++ b/OAI/NumberTheory/DirichletL/Reflection/SectorData.lean
+@@ -59,7 +59,7 @@
+     }⟩
+   · let G0 : PrimeFamily (ULift.{v} φ) := ⟨fun x => F.ideal x.down,fun x => F.maximal x.down,fun x => F.good x.down⟩
+     obtain ⟨D0⟩ := G0.exists_controlled N a c mode hc hN hbase hac
+-      (fun x y hxy => hF (fun h => hxy (ULift.ext x y h))) (fun x => hNF x.down)
++      (fun x y hxy => hF (fun h => hxy (ULift.ext h))) (fun x => hNF x.down)
+     exact ⟨{
+       referenceIndex := ULift.{v} φ
+       referencePrimes := G0
+--- a/OAI/NumberTheory/DirichletL/RowCompletion/BranchDecoding.lean
++++ b/OAI/NumberTheory/DirichletL/RowCompletion/BranchDecoding.lean
+@@ -267,8 +267,8 @@
+   let E:=selectedActiveEquiv (splitIndex q hq m hm rows R F hR hF hrows v J) B
+   let j:A→ℕ:=fun P=>(UniqueFactorizationMonoid.normalizedFactors lengthScale).count P.val.val.val%6
+   let : ∀P:sourcePrimeSet q hq m hm rows R F hR hF hrows v B J,
+-      (Ideal.span {freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal
+-        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val}:Ideal Eis).IsMaximal:=
++      (Ideal.span {(freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal
++        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val)}:Ideal Eis).IsMaximal:=
+     fun P=>freePrimaryPrime_maximal _ _ (data q m hm rows R F hF hrows v J).movingSupported P.val
+   have hjres (P:PrimeIndex (rowResidualPart J.val (maskIdeal q m F))) : j (E (Sum.inl P))=1:=by
+     change (UniqueFactorizationMonoid.normalizedFactors lengthScale).count
+--- a/OAI/NumberTheory/DirichletL/RowCompletion/ReflectedFibers.lean
++++ b/OAI/NumberTheory/DirichletL/RowCompletion/ReflectedFibers.lean
+@@ -264,8 +264,8 @@
+   let A:=sourcePrimeSet q hq m hm rows R F hR hF hrows v B J
+   let G:=fixedFourierGeometry (reflectionConductor q) (reflectionConductor_ne_zero q hq) h
+   letI : ∀P:sourcePrimeSet q hq m hm rows R F hR hF hrows v B J,
+-      (Ideal.span {freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal
+-        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val}:Ideal Eis).IsMaximal:=
++      (Ideal.span {(freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal
++        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val)}:Ideal Eis).IsMaximal:=
+     fun P=>freePrimaryPrime_maximal _ _ (data q m hm rows R F hF hrows v J).movingSupported P.val
+   exact @ControlledStratumArithmetic.smoothedValue A (Finset.Subtype.fintype A)
+     _ _ _ _ _ (sourceStratum q hq m hm rows R F hR hF hrows v h B J) _
+@@ -300,12 +300,12 @@
+               sourceStratumValue q hq m hm rows R F hR hF hrows v h B J W X := by
+   let D:=data q m hm rows R F hF hrows v J
+   let : ∀P:FreePrimeIndex D.movingIdeal (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}),
+-      (Ideal.span {freePrimaryPrime D.movingIdeal
+-        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P}:Ideal Eis).IsMaximal:=
++      (Ideal.span {(freePrimaryPrime D.movingIdeal
++        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P)}:Ideal Eis).IsMaximal:=
+     freePrimaryPrime_maximal D.movingIdeal _ D.movingSupported
+   let (A:Finset (FreePrimeIndex D.movingIdeal (freeConductor q))) :
+-      ∀P:A,(Ideal.span {freePrimaryPrime D.movingIdeal
+-        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val}:Ideal Eis).IsMaximal:=
++      ∀P:A,(Ideal.span {(freePrimaryPrime D.movingIdeal
++        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val)}:Ideal Eis).IsMaximal:=
+     fun P=>freePrimaryPrime_maximal D.movingIdeal _ D.movingSupported P.val
+   have hJ:J.val≠0:=hrows J.val (Finset.mem_filter.mp J.property).1
+   have hz:Ideal.span {v.val*ConcretePrimeRowBridge.idealGenerator J.val}=J.val:=by
+@@ -677,8 +677,8 @@
+   let G:=fixedFourierGeometry (reflectionConductor q) (reflectionConductor_ne_zero q hq) h
+   let E:=selectedActiveEquiv (splitIndex q hq m hm rows R F hR hF hrows v J) B
+   letI : ∀P:sourcePrimeSet q hq m hm rows R F hR hF hrows v B J,
+-      (Ideal.span {freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal
+-        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val}:Ideal Eis).IsMaximal:=
++      (Ideal.span {(freePrimaryPrime (data q m hm rows R F hF hrows v J).movingIdeal
++        (CanonicalCoefficientClass.fixedBaseConductor q*Ideal.span {(72:Eis)}) P.val)}:Ideal Eis).IsMaximal:=
+     fun P=>freePrimaryPrime_maximal _ _ (data q m hm rows R F hF hrows v J).movingSupported P.val
+   exact ∑'x:ℕ×NonzeroDualIdeal×NonzeroDualIdeal,
+     @FixedFourierGeometry.stratumBranchTerm _ _ G A (Finset.Subtype.fintype A) _ _

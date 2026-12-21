@@ -1,0 +1,122 @@
+--- a/AnalyticNumberTheory/SieveMethods/BuchstabFunction.lean
++++ b/AnalyticNumberTheory/SieveMethods/BuchstabFunction.lean
+@@ -17,7 +17,10 @@
+ open scoped Topology
+ namespace AnalyticNumberTheory.SieveMethods
+ 
+-private def c : ℝ := 2*exp eulerMascheroniConstant
++namespace BuchstabFunction
++def c : ℝ := 2*exp eulerMascheroniConstant
++end BuchstabFunction
++open BuchstabFunction
+ private theorem c_pos : 0<c := by unfold c; positivity
+ 
+ /-- Buchstab's function on [1,∞), extended by the constant 1 on the left. -/
+--- a/AnalyticNumberTheory/SieveMethods/DickmanFunction.lean
++++ b/AnalyticNumberTheory/SieveMethods/DickmanFunction.lean
+@@ -18,7 +18,10 @@
+ open scoped Topology
+ namespace AnalyticNumberTheory.SieveMethods
+ 
+-private def c : ℝ := 2*exp eulerMascheroniConstant
++namespace DickmanFunction
++def c : ℝ := 2*exp eulerMascheroniConstant
++end DickmanFunction
++open DickmanFunction
+ private theorem c_pos : 0<c := by unfold c; positivity
+ 
+ /-- The Dickman function on the half-line, extended constantly to negative
+--- a/AnalyticNumberTheory/SieveMethods/LinearSieveFunctions.lean
++++ b/AnalyticNumberTheory/SieveMethods/LinearSieveFunctions.lean
+@@ -18,9 +18,9 @@
+ open scoped Topology
+ namespace AnalyticNumberTheory.SieveMethods
+ 
+-private def seed (upper : Bool) : ℝ := if upper then 2*exp eulerMascheroniConstant else 0
+-
+-private def stage : ℕ → Bool → ℝ → ℝ
++def seed (upper : Bool) : ℝ := if upper then 2*exp eulerMascheroniConstant else 0
++
++def stage : ℕ → Bool → ℝ → ℝ
+   | 0,b,_ => seed b
+   | n+1,b,u => seed b+∫ v in (2:ℝ)..max 2 u, stage n (!b) (v-1)/max 1 (v-1)
+ 
+@@ -60,7 +60,7 @@
+     have h : (n:ℝ)≤m := by exact_mod_cast hnm
+     exact (stage_stable m b (by linarith)).trans ih
+ 
+-private def weighted (b : Bool) (u : ℝ) := stage ⌈u⌉₊ b u
++def weighted (b : Bool) (u : ℝ) := stage ⌈u⌉₊ b u
+ 
+ private theorem weighted_eq_stage (n : ℕ) (b : Bool) {u : ℝ} (hu : u≤n+2) :
+     weighted b u=stage n b u := by
+--- a/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorFinite.lean
++++ b/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/SelbergDenominatorFinite.lean
+@@ -73,7 +73,10 @@
+   | 0 => (0,true)
+   | n+1 =>
+     let prev := selbergCertificate n
+-    let count := prev.1 + (if Squarefree (n+1) then 100000 / (n+1).totient else 0)
++    -- On squarefree inputs, Euler's product evaluates the same totient
++    -- with much less memory during kernel reduction of the certificate.
++    let count := prev.1 + (if Squarefree (n+1) then
++      100000 / (∏ p ∈ (n+1).primeFactors, (p-1)) else 0)
+     let ok := n+1<6 || (107600*32 + 69400*((n+2)^32).log2.succ ≤ count*32)
+     (count,prev.2 && ok)
+ 
+@@ -90,7 +93,11 @@
+     rw [sum_Icc_succ_top (by omega),mul_add]
+     simp only [selbergCertificate,Nat.cast_add,Nat.cast_ite,Nat.cast_zero]
+     split_ifs with h
+-    · exact add_le_add ih hbound
++    · have he : (n+1).totient = ∏ p ∈ (n+1).primeFactors, (p-1) := by
++        rw [Nat.totient_eq_div_primeFactors_mul, Nat.prod_primeFactors_of_squarefree h,
++          Nat.div_self n.succ_pos, one_mul]
++      rw [← he]
++      exact add_le_add ih hbound
+     · simpa using ih
+ 
+ private theorem certificate_entry {n N : ℕ} (h₆ : 6≤ n) (hn : n≤ N)
+--- a/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertMatrix.lean
++++ b/Conjectures/Goldbach/MontgomeryVaughan1973ExplicitBrunTitchmarsh/WeightedHilbertMatrix.lean
+@@ -19,9 +19,9 @@
+ noncomputable def weightedHilbertMatrix (x w : ι→ℝ) : Matrix ι ι ℂ :=
+   fun s t => I*(w s*w t/(x s-x t) : ℝ)
+ 
+-private noncomputable def poleSum (x w : ι→ℝ) (s : ι) : ℝ := ∑r,w r^2/(x r-x s)
++noncomputable def poleSum (x w : ι→ℝ) (s : ι) : ℝ := ∑r,w r^2/(x r-x s)
+ 
+-private noncomputable def poleDiagonal (x w : ι→ℝ) : Matrix ι ι ℂ :=
++noncomputable def poleDiagonal (x w : ι→ℝ) : Matrix ι ι ℂ :=
+   diagonal fun s => (-I)*(poleSum x w s : ℂ)
+ 
+  
+--- a/H2ANT/DirichletLFunctions/FunctionalEquation.lean
++++ b/H2ANT/DirichletLFunctions/FunctionalEquation.lean
+@@ -9,6 +9,7 @@
+ public import Mathlib.NumberTheory.Harmonic.ZetaAsymp
+ public import Mathlib.NumberTheory.LSeries.DirichletContinuation
+ public import Mathlib.NumberTheory.LSeries.Nonvanishing
++public import Mathlib.NumberTheory.MulChar.Lemmas
+ public import H2Compat.Dirichlet
+ public import Mathlib.NumberTheory.LSeries.RiemannZeta
+ public import H2ANT.AnalyticTools.ComplexAnalysis.PhragmenLindelof
+@@ -534,7 +535,7 @@
+   exact (Equiv.sum_comp (Equiv.addLeft ((M + 1 : ℕ) : ZMod q)) χ).trans
+     (χ.sum_eq_zero_of_ne_one hχ)
+ 
+-private def partialCharSum {q : ℕ} (χ : DirichletCharacter ℂ q) (n : ℕ) : ℂ :=
++def partialCharSum {q : ℕ} (χ : DirichletCharacter ℂ q) (n : ℕ) : ℂ :=
+   ∑ k ∈ Finset.Icc 1 n, χ k
+ 
+ private lemma partialCharSum_add_period {q : ℕ} [NeZero q] {χ : DirichletCharacter ℂ q}
+--- a/H2ANT/DirichletLFunctions/GaussSums.lean
++++ b/H2ANT/DirichletLFunctions/GaussSums.lean
+@@ -9,6 +9,7 @@
+ public import Mathlib.NumberTheory.DirichletCharacter.GaussSum
+ public import Mathlib.NumberTheory.GaussSum
+ public import Mathlib.NumberTheory.LSeries.Nonvanishing
++public import Mathlib.NumberTheory.MulChar.Lemmas
+ public import H2Compat.Dirichlet
+ 
+ @[expose] public section

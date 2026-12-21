@@ -1,0 +1,106 @@
+Mathlib/Analysis/Distribution/SchwartzSpace/CompactSupport.lean
+/-
+Copyright (c) 2026 Terence Tao. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Terence Tao
+-/
+
+Mathlib/Analysis/SpecialFunctions/Gamma/Deligne.lean
+/-
+Copyright (c) 2024 David Loeffler. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: David Loeffler
+-/
+
+Mathlib/Analysis/SpecialFunctions/Gamma/Deriv.lean
+/-
+Copyright (c) 2022 David Loeffler. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: David Loeffler
+-/
+
+Mathlib/Analysis/SpecialFunctions/ImproperIntegrals.lean
+/-
+Copyright (c) 2023 David Loeffler. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: David Loeffler
+-/
+
+Mathlib/Data/Nat/Choose/Central.lean
+/-
+Copyright (c) 2021 Patrick Stevens. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Patrick Stevens, Thomas Browning
+-/
+
+Mathlib/Data/Nat/Choose/Factorization.lean
+/-
+Copyright (c) 2022 Bolton Bailey. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Bolton Bailey, Patrick Stevens, Thomas Browning
+-/
+
+Mathlib/NumberTheory/Chebyshev.lean
+/-
+Copyright (c) 2025 Alastair Irving. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Alastair Irving, Terry Tao, Ruben Van de Velde
+-/
+
+Mathlib/NumberTheory/DirichletCharacter/Basic.lean
+/-
+Copyright (c) 2023 Ashvni Narayanan. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Ashvni Narayanan, Moritz Firsching, Michael Stoll
+-/
+
+Mathlib/NumberTheory/DirichletCharacter/Bounds.lean
+/-
+Copyright (c) 2023 Michael Stoll. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Michael Stoll
+-/
+
+Mathlib/NumberTheory/GaussSum.lean
+/-
+Copyright (c) 2022 Michael Stoll. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Michael Stoll
+-/
+
+Mathlib/NumberTheory/Harmonic/GammaDeriv.lean
+/-
+Copyright (c) 2024 David Loeffler. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: David Loeffler
+-/
+
+Mathlib/NumberTheory/Harmonic/ZetaAsymp.lean
+/-
+Copyright (c) 2024 David Loeffler. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: David Loeffler, Terence Tao
+-/
+
+Mathlib/NumberTheory/LSeries/Nonvanishing.lean
+/-
+Copyright (c) 2024 Michael Stoll. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Michael Stoll, David Loeffler, Terence Tao
+-/
+
+Mathlib/NumberTheory/LSeries/WeakPNT.lean
+/-
+Copyright (c) 2026 The PrimeNumberTheoremAnd contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Jose Francisco Antonio Balderas, Vincent Beffara, Alex Kontorovich, Terence Tao,
+  Ruben Van de Velde, Arend Mellendijk, Alastair Irving
+-/
+
+Mathlib/NumberTheory/LSeries/WienerIkehara.lean
+/-
+Copyright (c) 2026 The PrimeNumberTheoremAnd contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Jose Francisco Antonio Balderas, Vincent Beffara, Alex Kontorovich, Terence Tao,
+  Ruben Van de Velde, Arend Mellendijk, Alastair Irving
+-/

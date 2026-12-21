@@ -3,15 +3,6 @@
   "packagesDir": ".lake/packages",
   "packages": [
     {
-      "type": "path",
-      "scope": "",
-      "name": "jacobsthalProofDeps",
-      "manifestFile": "lake-manifest.json",
-      "inherited": false,
-      "dir": "deps",
-      "configFile": "lakefile.toml"
-    },
-    {
       "url": "https://github.com/leanprover-community/mathlib4.git",
       "type": "git",
       "subDir": null,
@@ -120,7 +111,7 @@
       "configFile": "lakefile.toml"
     }
   ],
-  "name": "primeCoverings",
+  "name": "intervalRate",
   "lakeDir": ".lake",
-  "fixedToolchain": false
+  "fixedToolchain": true
 }

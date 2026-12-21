@@ -1,0 +1,310 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=.99in,right=.99in,top=.88in,bottom=.92in,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,lmodern,microtype,xcolor,fancyhdr,hyperref}
+\definecolor{ink}{HTML}{153751}
+\definecolor{link}{HTML}{00685F}
+\definecolor{muted}{HTML}{566878}
+\hypersetup{colorlinks=true,urlcolor=link,linkcolor=link,citecolor=link,
+ pdftitle={A quantitative lower bound for the Banks, Ford and Tao interval sieve},
+ pdfauthor={Rahil Banthia},pdfsubject={Uniform survivor counts and prime coverings}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}Rahil Banthia\quad / \quad The interval sieve}
+\fancyhead[R]{\small\color{ink}December 2026}
+\fancyfoot[L]{\small\color{muted}Uniform survivor counts}
+\fancyfoot[R]{\small\color{ink}\thepage}
+\fancypagestyle{opening}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+ \fancyfoot[L]{\small\color{muted}Uniform survivor counts}\fancyfoot[R]{\small\color{ink}\thepage}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt plus .25pt minus .25pt}
+\setlength{\emergencystretch}{1.5em}
+\AtBeginDocument{\setlength{\abovedisplayskip}{6pt}\setlength{\belowdisplayskip}{6pt}
+ \setlength{\abovedisplayshortskip}{3pt}\setlength{\belowdisplayshortskip}{4pt}}
+\clubpenalty=8000\widowpenalty=8000\displaywidowpenalty=8000
+\raggedbottom
+\newcommand{\head}[1]{\par\vspace{6pt}{\large\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\subhead}[1]{\par\vspace{3pt}{\bfseries\color{ink}#1}\par\nobreak}
+\newcommand{\src}[1]{{\small\texttt{#1}}}
+\newcommand{\xq}[3]{\href{https://github.com/xiao-qiu-qiu/jacobsthal-superlogarithmic-lean/blob/48cf4ece9f334a68ddf817efcdada2e2bf14b989/lean/src/#1.lean\#L#2}{#3}}
+\newcommand{\hpaper}[1]{\href{https://github.com/xiao-qiu-qiu/jacobsthal-superlogarithmic-lean/blob/48cf4ece9f334a68ddf817efcdada2e2bf14b989/paper/effective_h2_paper.pdf}{#1}}
+\newcommand{\diri}[1]{\href{https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/lean/OAI/NumberTheory/DirichletL/Nonvanishing.lean\#L17-L25}{#1}}
+\newcommand{\Sift}{\mathcal S}
+\newcommand{\I}{\mathcal I}
+\newcommand{\E}{\mathcal E}
+\newcommand{\Pset}{\mathcal P}
+\newcommand{\e}{\mathrm e}
+\newcommand{\Z}{\mathbb Z}
+\begin{document}
+\thispagestyle{opening}
+\pdfbookmark[0]{The interval sieve}{start}
+{\small\sffamily\bfseries\color{link}NUMBER THEORY\quad / \quad INTERVAL SIEVES\hfill DECEMBER 2026\par}
+\vspace{8pt}
+{\LARGE\bfseries\color{ink}A quantitative lower bound for the\\[3pt]
+interval sieve of Banks, Ford and Tao\par}
+\vspace{4pt}
+{\large Rahil Banthia\par}
+\vspace{7pt}
+
+For each prime $p\le\sqrt{y/\log y}$, choose one residue class and remove
+its members from the integers in $[0,y]$. How few integers can remain?
+Combining estimates of \hpaper{xiao-qiu-qiu} with \diri{OpenAI's theorem on
+Dirichlet $L$-functions}, we improve the lower estimate in
+\href{https://arxiv.org/pdf/1908.08613\#page=5}{Banks, Ford and Tao, (1.12)}
+by a factor of order $\log\log y$. We also count survivors when only the
+number of primes is restricted.
+
+\head{1 \quad The three bounds}
+All logarithms are natural. For $x>1$ write
+\[
+ L_x=\log x,\qquad \ell_x=\log\log x,\qquad
+ F(x)=x\,\frac{\ell_x^2}{L_x^2}.
+\]
+Let $a=(a_p)_p$ be an arbitrary table of residues, one per prime. For real $y\ge2$ put
+\[
+ W_y=\min_a\,\#\{n\in[0,y]\cap\Z:
+       n\not\equiv a_p\pmod p\ \text{for every prime }p\le\sqrt{y/L_y}\}.
+\]
+For integers $m\ge1$ let $\Sift_a(m;\Pset)$ be the set of $0\le n<m$
+avoiding $a_p$ for every $p$ in a set of primes $\Pset$. For a real cutoff
+$z$ write $\Sift_a(m;z)$ when $\Pset=\{p:p<z\}$. This cutoff is strict.
+
+\subhead{Theorem}
+There are absolute constants $c_0,\delta,c>0$ with the following properties.
+
+\textit{The interval minimum.} We have
+\begin{equation}
+ W_y\ge c_0 F(y)\quad\text{for all sufficiently large real }y,
+ \qquad \frac{W_y L_y^2}{y\ell_y}\longrightarrow+\infty
+ \quad(y\longrightarrow\infty).
+\end{equation}
+
+\textit{A larger cutoff.} For all sufficiently large integers $m$ and every $a$,
+\begin{equation}
+ \#\Sift_a\big(m;\sqrt m\,\exp(\delta\ell_m^2)\big)\ge\delta F(m).
+\end{equation}
+
+\textit{Arbitrary primes.} For all sufficiently large integers $k$, every integer
+$m\ge k^2\exp(-c\ell_k^2)$, every set $\Pset$ of at most $k$ primes and every $a$,
+\begin{equation}
+                         \#\Sift_a(m;\Pset)\ge c F(m).
+\end{equation}
+The primes in (3) have no size restriction. The same $c$ governs the length and the count.
+
+\subhead{How the count arises}
+The \hpaper{December 15, 2026 Jacobsthal proof by xiao-qiu-qiu} already
+gives a bound on the length of a completely covered interval at the scale
+in (3). We use intermediate estimates from that proof. If few points
+survive, they force almost all the relevant classes to agree with one
+rational number, in a reciprocal-sum sense. Keeping track of the remaining
+points then forces a real zero excluded by \diri{OpenAI's theorem}.
+
+\newpage
+\pdfbookmark[1]{The analytic inputs}{inputs}
+\head{2 \quad Three estimates from the Jacobsthal proof}
+We use the following specializations of the estimates in
+\hpaper{xiao-qiu-qiu, \emph{An effective superlogarithmic saving for
+Jacobsthal's function}}, version 2. All three hold for all sufficiently
+large $m$, with thresholds independent of the residue table.
+
+Fix $m$ large and abbreviate $L=L_m$, $\ell=\ell_m$,
+$T=\#\Sift_a(m;\sqrt m)$ and $w=\lfloor\exp(L^{1/10})\rfloor$.
+For a reduced fraction $B/A$ with $A>0$, call a prime $p$ a
+\emph{mismatch} if
+\[
+             w<p<\sqrt m,\qquad A a_p\not\equiv B\pmod p .
+\]
+Let $\E$ denote the set of mismatches for this fraction and table.
+
+\subhead{Rational centre}
+There is an absolute $\tau>0$ such that if $T\le\tau F(m)$, one can
+choose $B/A$ with
+\begin{equation}
+ 1\le A\le\exp(L^{1/25}),\quad |B|\le Am\exp(L^{1/25}),\qquad
+ \rho:=\sum_{p\in\E}\frac1p\le\frac1{64000}.
+\end{equation}
+The \xq{EffectiveCenter}{141-L162}{centre estimate} with the
+\xq{JacobsthalConcrete}{50}{concrete sieve inputs} already allows
+$T\le\tau F(m)$. Choose the prime set $p<\sqrt m$. In the
+\xq{JacobsthalEnd}{53-L67}{reciprocal sum}, the
+\xq{EffectiveCenter}{11-L20}{lower cutoff} is $w$ and the upper
+cutoff is $\lceil\sqrt m\rceil$ at height $L/2$. Thus the sum
+counts precisely the mismatches in (4).
+
+\subhead{The initial layer}
+Let $\I$ consist of the integers $0\le n<m$ that avoid $a_p$ for every
+$p\le w$ and admit the following factorization with positive integers $d,P$.
+\begin{equation}
+ |An-B|=dP,\qquad 1\le d\le \exp(L^{1/5}),\quad
+ p\mid d\ \Longrightarrow\ p\le w,\quad P>m^{9/10}\ \text{prime}.
+\end{equation}
+Here and throughout, $p$ denotes a prime. This is the
+\xq{JacobsthalLayer}{14-L28}{initial layer} for the
+\xq{JacobsthalAnalytic}{15-L22}{parameters} in (4).
+The \xq{EffectiveLayer}{47-L55}{layer estimate} for this choice of $A,B$
+implies that if
+$\#\I\le m/(500L)$, there is a primitive real nonprincipal character
+$\chi$ of conductor dividing $2A$ and a real zero $\beta$ of its
+Dirichlet $L$-function with
+\[
+                  (1-\beta)L\le1/300 .
+\]
+Indeed, the estimate forces positive conductor. This excludes the empty
+case in the \xq{JacobsthalPage}{18-L35}{character selection}, and the
+\xq{JacobsthalPageProfile}{63-L75}{rate parameter} there is $1-\beta$.
+
+\subhead{One residue class}
+If $X\subseteq[0,m)\cap\Z$ misses at least one class modulo every prime
+below $\sqrt m$, then for every prime $p\le m^{3/5}$ and every integer $b$,
+\begin{equation}
+         \#\{n\in X:n\equiv b\pmod p\}\le\frac{30m}{Lp}.
+\end{equation}
+This \xq{JacobsthalFibers}{69-L73}{progression estimate}
+applies for $L\ge200000$. The omitted classes may differ from the
+prescribed ones, and $b$ is arbitrary even at a prime for which
+$X$ already omits a class.
+
+\newpage
+\pdfbookmark[1]{Counting survivors}{count}
+\head{3 \quad Counting the integers left uncovered}
+We first prove $T\ge\tau F(m)$ uniformly in $a$. Suppose $T<\tau F(m)$
+and choose the fraction in (4). For $p\le w$, the layer $\I$ misses
+the prescribed class. For $w<p<\sqrt m$, every prime divisor of $d$ in (5) is below $p$,
+whereas $P>m^{9/10}>p$. Thus $p\nmid An-B$. For large $m$ we have
+$1\le A\le\exp(L^{1/25})\le w<p$, so the layer misses $BA^{-1}\bmod p$.
+This verifies the hypothesis of (6).
+
+Suppose $n\in\I$ fails to survive. Then $n\equiv a_p\pmod p$ at some
+$w<p<\sqrt m$, so $A a_p\equiv An\not\equiv B\pmod p$. This prime is a
+mismatch. Keeping the other points explicitly gives
+\[
+ \I\subseteq \Sift_a(m;\sqrt m)\ \cup\
+       \bigcup_{p\in\E}\{n\in\I:n\equiv a_p\pmod p\}.
+\]
+Retaining $T$ in the union bound turns the covering argument into a count.
+Since $p<\sqrt m\le m^{3/5}$ for $p\in\E$, summing (6) gives
+
+\begin{equation}
+ \frac{\#\I}{m/L}\le \frac{TL}{m}+30\rho
+   \le\tau\frac{\ell^2}{L}+\frac{30}{64000}
+   \le\frac1{1000}+\frac{30}{64000}<\frac1{500} .
+\end{equation}
+The penultimate inequality holds eventually since $\ell^2/L\to0$.
+The layer estimate therefore supplies a real zero
+$\beta\ge1-1/(300L)>7/8$ for a nonprincipal character.
+By \diri{OpenAI's seven-eighths theorem}, for every positive modulus
+and every nonprincipal Dirichlet character $\chi$,
+\[
+                   L(s,\chi)\ne0\quad\text{if }\Re s>7/8 .
+\]
+This contradicts the existence of $\beta$, proving $T\ge\tau F(m)$.
+
+\subhead{The real minimum}
+Take $m=\lfloor y\rfloor+1$. The integer positions in $[0,y]$ are exactly
+$0,\ldots,m-1$, and $\sqrt{y/L_y}<\sqrt m$ for large $y$.
+Thus every survivor counted by $T$ survives at the inclusive cutoff for
+$W_y$. Also $y\le m\le y^2$ eventually, so $\ell_m\ge\ell_y>0$ and
+$L_m\le2L_y$. Minimizing gives (1) with $c_0=\tau/4$. The normalized
+quantity is at least $c_0\ell_y$.
+
+\subhead{Extending the cutoff}
+For $0\le t\le L/10$, the new cutoff is at most $m^{3/5}$. Each new
+prime removes at most $30m/(Lp)$ original survivors by (6). Since
+$L\le2\log p$ on this band,
+\[
+ \begin{aligned}
+ \big(T-\#\Sift_a(m;\sqrt m\,\e^t)\big)L^2/m
+   &\le 60\!\!\sum_{\sqrt m\le p<\sqrt m\,\e^t}\frac{\log p}{p}\\
+   &\le 60\e(\log4)(t+2).
+ \end{aligned}
+\]
+For the \xq{JacobsthalRoot}{69-L76}{last estimate}, at most $t+2$ intervals
+$[\e^j,\e^{j+1})$ with integer $j$ meet the band. Each contributes
+at most $\e^{-j}\sum_{p\le\e^{j+1}}\log p\le\e\log 4$.
+Set $C=60\e\log4$, $\delta=\min(1,\tau/(1+2C))$ and $t=\delta\ell^2$.
+Eventually $2\le t\le L/10$, so $t+C(t+2)\le(1+2C)t\le\tau\ell^2$.
+The surviving count is at least $(\tau\ell^2-C(t+2))m/L^2\ge\delta F(m)$,
+proving (2).
+
+\newpage
+\pdfbookmark[1]{Arbitrary prime sets and comparison}{arbitrary}
+\head{4 \quad From a cutoff to a number of primes}
+Let $c=\delta/2$ and $z=\sqrt m\,\exp(2c\ell_m^2)$. By (2) there are
+at least $2cF(m)$ survivors below this cutoff. If
+$\#\Pset\le\sqrt m\,\exp(c\ell_m^2)$, only primes $p\in\Pset$ with
+$p\ge z$ can remove any of these points. For large $m$ we have $z\le m$,
+so each removes at most $m/p+1\le2m/z$. The total loss is at most
+\[
+       \#\Pset\cdot 2m/z\le 2m\exp(-c\ell_m^2)\le cF(m),
+\]
+since eventually $\exp(-c\ell_m^2)\le\exp(-2\ell_m)=L_m^{-2}$ and $c\ell_m^2\ge2$.
+Thus at least $cF(m)$ points survive.
+
+For large $k$ the threshold $k^2\exp(-c\ell_k^2)$ is at least $k$.
+If $m$ reaches it, then $m\ge k$ and $0<\ell_k\le\ell_m$, so
+\[
+ k\le\sqrt m\,\exp(c\ell_k^2/2)\le\sqrt m\,\exp(c\ell_m^2).
+\]
+This proves (3) uniformly for every such $m$.
+
+\subhead{Two consequences}
+For an integer $x$, take $k=x$ in (3) and use the primes through $x$.
+Translating the classes by one changes $[1,m]$ to $[0,m)$, so no such
+interval can be covered when $m\ge x^2\exp(-c\ell_x^2)$.
+For a positive integer $n$ with at most $k$ distinct prime factors,
+choose those primes and the classes $-b\bmod p$. A survivor $i$ gives
+$\gcd(b+i,n)=1$ for any prescribed integer $b$. Thus the Jacobsthal
+bound below follows by rounding the length up. Both estimates save
+every fixed power of the logarithm since $c\ell_x^2-A\ell_x\to\infty$
+for each fixed $A$.
+
+\head{5 \quad Relation to earlier results}
+In \href{https://arxiv.org/pdf/1908.08613\#page=8}{\S1.7(1)},
+Banks, Ford and Tao ask for improvements to their bounds on $W_y$. Their lower estimate is
+$(4+o(1))y\ell_y/L_y^2$. Equation (1) gains a factor of order $\ell_y$.
+It leaves a gap to the upper scale $y/L_y$.
+
+Write $Y(x)$ for the longest interval covered using one class for each
+prime up to $x$. Let $h(k)$ be the least length ensuring a coprime
+integer in every interval of that length for every positive modulus
+with at most $k$ distinct prime factors.
+\href{https://github.com/openai/math/blob/fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb/preprints/A-quadratic-bound-for-Jacobsthals-function-September-25-2026/paper.pdf}{OpenAI's September sieve}
+gave $h(k)\ll k^2/(\log\log(3k))^2$. Using that sieve,
+\href{https://github.com/anotb/erdos-687-palomar/blob/448df91424da4b0908348bfaa4b92a6275d7cfb0/Solution.lean}{Banthia}
+obtained $Y(x)\ll x^2/(\log x)^{2+1/8}$ and
+$h(k)\ll k^2/(\log k)^{1/8}$.
+
+\href{https://doi.org/10.5281/zenodo.25373124}{Hoonseok Yoon}
+proved every fixed power of logarithmic saving for both bounds.
+His \href{https://github.com/hoonseokyoon/prime-coverings/blob/169633a04d66f84de6bec4fbcf1285be6b6850ad/Solution.lean\#L58-L76}{Theorem 1.2}
+gives a survivor lower bound of order $m\ell_m/L_m^2$ for primes up to
+$z$ at length $m=\lfloor z^2/(\log z)^a\rfloor$, for each fixed real
+$a\ge2$. Here $z\asymp_a\sqrt m(\log m)^{a/2}$.
+Equation (2) permits a larger cutoff and gains a factor of order $\ell_m$.
+
+The \hpaper{December 15, 2026 release by xiao-qiu-qiu} already proves
+$h(k)\ll k^2\exp(-c'\ell_k^2)$ for some $c'>0$.
+To compare counts, split an interval of length $k^2$ into disjoint
+blocks of length $\lceil C_1 k^2\exp(-c'\ell_k^2)\rceil$ for a sufficiently
+large absolute $C_1$. By the Chinese remainder theorem, avoiding the
+classes is equivalent after translation to coprimality with the product
+of the primes. Each full block therefore gives one survivor. This yields
+a lower bound of order $\exp(c'\ell_k^2)$, whereas (3) gives
+$\gg k^2\ell_k^2/L_k^2$. The difference comes from retaining the
+uncovered points in (7) and extending the cutoff in (2).
+
+
+We make no claim of mathematical priority. These estimates do not give
+a fixed power saving $Y(x)\ll x^{2-\varepsilon}$ or settle the order
+question in \href{https://www.erdosproblems.com/687}{Erd\H os problem 687}.
+
+\subhead{Verification and credit}
+In \href{https://github.com/anotb/erdos-687-log-gain/blob/v0.3.0/survivors/quantitative/Solution.lean}{\src{Solution.lean}},
+(1) is \src{W\_lower} and \src{tendsto\_W}, (2) is \src{survivor\_count}
+in \src{BanksFordTao}, and (3) is \src{IntervalRate.arbitrary\_primes}.
+Lean 4.34.1 checked these on Windows and Linux with only
+\src{propext}, \src{Classical.choice} and \src{Quot.sound}.
+
+{\small\color{muted}Rahil Banthia directed the work. OpenAI GPT 6.3 Astra
+developed the deduction and wrote the proof and manuscript. Gemini 4 Neon
+reviewed the manuscript.\par}
+
+\end{document}

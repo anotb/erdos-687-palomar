@@ -1,14 +1,58 @@
-A logarithmic gain for unrestricted prime coverings
+Uniform survivor counts for prime coverings and Jacobsthal’s function
 Copyright 2026 Rahil Banthia
+
+Rahil Banthia directed the work. OpenAI GPT 6.3 Astra developed the
+deduction, wrote the new Lean files and prepared the manuscript.
+Gemini 4 Neon reviewed the exposition and the mathematical deductions in
+the manuscript under their cited inputs. Neither AI system is an author.
+
+This edition ports the proof and dependencies to Lean 4.35.0-rc2 and
+Mathlib 065356127b1dc0016f66b7283ce0ce2c4055aa55. The source inventories
+record changes to import visibility, syntax, and compatibility proofs.
+It also supplies the formal length deductions in PrimeCovering.
 
 The covering and signed-interval definitions are adapted from Google DeepMind's
 Formal Conjectures, copyright 2026 The Formal Conjectures Authors, Apache-2.0.
 Source: https://github.com/google-deepmind/formal-conjectures/tree/8f228f29e9b56002251133eb417e1e2019265d63/FormalConjectures
 
-The development adapts parts of OpenAI's Jacobsthal proof, released under
-Apache-2.0, and builds on PrimeNumberTheoremAnd and other proof libraries.
-The dependency sources, their revisions and original notices are documented in
-deps/provenance.json, deps/attribution/ and deps/NOTICE.
+The root LICENSE covers this project's own contributions. The sources
+under h2 and dirichlet retain the applicable third-party terms. See
+h2/PROVENANCE.md, h2/attribution and dirichlet/attribution for the
+licences, per-file credits and input hashes.
 
-Original proof release:
-https://github.com/anotb/erdos-687-log-gain/tree/v0.2.0/lean434
+Jacobsthal H2 v2.0.0 by xiao-qiu-qiu and upstream contributors
+https://github.com/xiao-qiu-qiu/jacobsthal-superlogarithmic-lean/tree/48cf4ece9f334a68ddf817efcdada2e2bf14b989
+
+The H2 sources were selected and adapted for Lean 4.34.1. The Goldbach
+proof repository contributions include @epiclolia's Montgomery–Vaughan
+adaptation of lixiang90's AnalyticNumberTheory-Lean and @nero-oss's
+EpsMrtMajorArc port.
+https://github.com/CGandGameEngineLearner/goldbach-proofs/tree/db8f5430ed530c5e27ef5c3cd4e66cd443203cff/lean
+
+H2 renamed the analytic library namespace to H2ANT in 66 files and trimmed
+four modules. This distribution preserves the analytic library's separate
+terms in h2/attribution/release/vendor/AnalyticNumberTheory.LICENSE.
+https://github.com/lixiang90/AnalyticNumberTheory-Lean/blob/263bf16b5ae9624f2ec7b1d03f7f0769b265d7f5/LICENSE
+
+For h2/H2ANT/AnalyticTools/Gamma/Basic.lean,
+h2/H2ANT/AnalyticTools/Gamma/InfiniteProducts.lean and
+h2/H2ANT/AnalyticTools/EntireFunctions/HadamardFactorization.lean
+
+Copyright (c) 2026 AnalyticNumberTheory-Lean Contributors. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+
+The files h2/Conjectures/Erdos/EpsMrtMajorArc/P002.lean and P008.lean
+include material from OpenAI's math project and PrimeNumberTheoremAnd by
+Alex Kontorovich and contributors. P002.lean, section U2_8, adapts
+PrimeNumberTheoremAnd/Auxiliary.lean.
+
+Copyright (c) 2024 Michael Stoll. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Michael Stoll
+
+The analytic inputs under dirichlet include OpenAI's nonvanishing proof,
+Adam Benenson's RellichKondrachov and PrimeNumberTheoremAnd. The patches
+applied to the latter two for Lean 4.34.1 come from OpenAI's repository.
+https://github.com/openai/math/tree/d8a83e95f2784780115951f4e26343f0de305676/lean/patches
+https://github.com/abenenson/rellich-kondrachov/tree/70f85d4c1bf99c6e7d61e8be4daa6f3664d08d23
+https://github.com/AlexKontorovich/PrimeNumberTheoremAnd/tree/c39a751132c88b6e8080b74c74023fd95b3d8be0

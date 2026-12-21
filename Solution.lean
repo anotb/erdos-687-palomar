@@ -1,49 +1,85 @@
-/-
-Copyright 2026 The Formal Conjectures Authors (covering and Jacobsthal definitions).
-Copyright 2026 Rahil Banthia (adaptation). Released under the Apache License, Version 2.0.
--/
 module
 
-public import Mathlib.Analysis.SpecialFunctions.Pow.Asymptotics
-public import Mathlib.Data.Nat.ModEq
-public import Mathlib.Order.Interval.Finset.Nat
-public import Mathlib.Data.Nat.PrimeFin
-import JacobsthalLogGain.ExplicitUnrestricted
-import JacobsthalLogGain.GeneralKExact
+public import PrimeCovering.Consequences
+public import IntervalRate.Minimum
+public import IntervalRate.Main
+public import IntervalRate.Arbitrary
+
+@[expose] public section
 
 /-!
-# Fixed logarithmic upper bounds for prime coverings and Jacobsthal's function
+# A quantitative lower bound for the interval sieve
 
-The two functions below use the interval conventions of Erdős problems 687 and 970.
+The interval counts, their uniformity in the residue classes and the
+extremum over the real cutoff are specified without any analytic hypothesis.
 -/
-@[expose] public section
+
+open Filter Finset
+open scoped Classical
+noncomputable section
+
+namespace BanksFordTao
+
+theorem W_lower :
+    ∃ c : ℝ, 0 < c ∧ ∀ᶠ y : ℝ in atTop,
+      c * y * (Real.log (Real.log y))^2 / (Real.log y)^2 ≤ (W y : ℝ) :=
+  of_integer_bound IntervalRate.root_bound
+
+theorem tendsto_W :
+    Tendsto (fun y : ℝ => (W y : ℝ) * Real.log y ^ 2 / (y * Real.log (Real.log y)))
+      atTop atTop :=
+  tendsto_of_rate W_lower
+
+theorem survivor_count :
+    ∃ δ : ℝ, 0 < δ ∧ ∀ᶠ m : ℕ in atTop, ∀ a : ℕ → ℕ,
+      δ * (m : ℝ) * (Real.log (Real.log m))^2 / (Real.log m)^2 ≤
+        (((range m).filter fun n =>
+          ∀ p : ℕ, p.Prime →
+            (p : ℝ) < Real.sqrt m * Real.exp (δ * (Real.log (Real.log m))^2) →
+            n % p ≠ a p % p).card : ℝ) :=
+  IntervalRate.beyond_root_bound
+
+end BanksFordTao
+
+namespace IntervalRate
+
+/-- A quantitative form of the covering bound. Only the cardinality of the
+set of primes is restricted. The cutoff is uniform in all residue classes. -/
+theorem arbitrary_primes :
+    ∃ c : ℝ, 0 < c ∧ ∀ᶠ k : ℕ in atTop, ∀ m : ℕ,
+      (k : ℝ)^2 * Real.exp (-c * Real.log (Real.log k)^2) ≤ (m : ℝ) →
+      ∀ P : Finset ℕ, (∀ p ∈ P, p.Prime) → P.card ≤ k → ∀ r : ℕ → ℕ,
+      c * (m : ℝ) * Real.log (Real.log m)^2 / Real.log m^2 ≤
+        (((range m).filter fun n => ∀ p ∈ P, n % p ≠ r p % p).card : ℝ) :=
+  length_form (arbitrary_of_beyond beyond_root_bound)
+
+end IntervalRate
+
 namespace PrimeCovering
-open Filter Asymptotics
-
-/-- The chosen classes modulo the primes up to `x` cover every position from 1 to `y`. -/
-def Covered (x y : ℕ) : Prop :=
-  ∃ a : ℕ → ℕ, ∀ m ∈ Finset.Icc 1 y, ∃ p ≤ x, p.Prime ∧ m ≡ a p [MOD p]
-
-/-- The greatest length of a covered interval for a given prime cutoff. -/
-noncomputable def Y (x : ℕ) : ℕ := sSup {y : ℕ | Covered x y}
-
-/-- Every signed interval of length `m` meets the integers coprime to each positive
-modulus with at most `k` distinct prime factors. -/
-def IsJacobsthalBound (k m : ℕ) : Prop :=
-  ∀ n : ℕ, 0 < n → n.primeFactors.card ≤ k →
-    ∀ a : ℤ, ∃ i : ℕ, i < m ∧ (a + i).natAbs.Coprime n
-
-/-- The least interval length with this uniform coprimality property. -/
-noncomputable def h (k : ℕ) : ℕ := sInf {m : ℕ | IsJacobsthalBound k m}
+open Asymptotics
 
 /-- The maximal covering length has a fixed logarithmic saving beyond the square of the logarithm. -/
 theorem covering_bound :
     (fun x : ℕ ↦ (Y x : ℝ)) =O[atTop]
-      (fun x : ℕ ↦ (x : ℝ)^2 / (Real.log x)^(2 + (1/8 : ℝ))) := LogGain.Verified.one_eighth
+      (fun x : ℕ ↦ (x : ℝ)^2 / (Real.log x)^(2 + (1/8 : ℝ))) :=
+  covering_bound_of IntervalRate.arbitrary_primes
 
 /-- The maximal Jacobsthal function admits the same fixed logarithmic saving. -/
 theorem jacobsthal_bound :
     (fun k : ℕ ↦ (h k : ℝ)) =O[atTop]
-      (fun k : ℕ ↦ (k : ℝ)^2 / (Real.log k)^(1/8 : ℝ)) := LogGain.GeneralK.signed_jacobsthal_log_1_8
+      (fun k : ℕ ↦ (k : ℝ)^2 / (Real.log k)^(1/8 : ℝ)) :=
+  jacobsthal_bound_of IntervalRate.arbitrary_primes
+
+/-- Uniform bound on the greatest interval length covered by all primes up to x. -/
+theorem covering_rate :
+    ∃ c : ℝ, 0 < c ∧ ∀ᶠ x : ℕ in atTop,
+      (Y x : ℝ) ≤ (x : ℝ)^2 * Real.exp (-c * Real.log (Real.log x)^2) :=
+  covering_rate_of IntervalRate.arbitrary_primes
+
+/-- The corresponding estimate with a budget of k distinct prime factors. -/
+theorem jacobsthal_rate :
+    ∃ c : ℝ, 0 < c ∧ ∀ᶠ k : ℕ in atTop,
+      (h k : ℝ) ≤ (k : ℝ)^2 * Real.exp (-c * Real.log (Real.log k)^2) :=
+  jacobsthal_rate_of IntervalRate.arbitrary_primes
 
 end PrimeCovering
