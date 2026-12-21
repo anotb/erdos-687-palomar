@@ -1,6 +1,6 @@
 # How many integers survive a choice of residue classes?
 
-Rahil Banthia · [Paper](paper/rate.pdf) · [Lean statements](Challenge.lean) · [Proofs](Solution.lean) · [Provenance](formalization.yaml)
+Rahil Banthia · [Paper](paper/rate.pdf) · [Lean statements](Challenge.lean) · [Proofs](Solution.lean) · [Provenance](formalization.yaml) · [Registered survivor bounds](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000097&version=1)
 
 Choose a residue class for each prime. Even if you choose the classes to cover as many points as possible, how many integers must you miss?
 
@@ -38,7 +38,9 @@ The [December 15 Jacobsthal proof by xiao-qiu-qiu](https://github.com/xiao-qiu-q
 
 ## Comparison statements
 
-The [root configuration](comparator.json) is unchanged from the [original registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000091&version=1). It selects the two earlier corollaries in the first row. The [survivor configuration](survivors/comparator.json) selects the other eight statements for a separate entry. Both use the same proof module.
+The [root configuration](comparator.json) is unchanged from the [original registration](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000091&version=1). It selects the two earlier corollaries in the first row. The [survivor configuration](survivors/comparator.json) selects the [eight additional statements](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000097&version=1). Both use the same proof module. [Formal Conjectures PR #11070](https://github.com/google-deepmind/formal-conjectures/pull/11070) links the new length bounds for Erdős #687 and #970.
+
+The interval description of `sifted` applies for $y\ge 2$, the range used in the paper. For negative $y$ the natural-number floor in [the definition](Challenge.lean#L74-L78) is zero, so the sieve starts with $\{0\}$. This convention affects neither asymptotic bound.
 
 | Namespace | Declarations | Content |
 | --- | --- | --- |
